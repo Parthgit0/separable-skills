@@ -1,0 +1,1 @@
+math      keep=0.5    math 0/64  trivia 8/149  held-out rel 0.549->0.531  build 253s eval 82s peak 4.7GB

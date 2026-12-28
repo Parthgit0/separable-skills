@@ -1,0 +1,1 @@
+{"same_skill_0.5": {"math": 0.891, "logic": 0.962, "trivia": 0.914, "general": 0.801}, "same_skill_0.3": {"math": 0.845, "logic": 0.95, "trivia": 0.88, "general": 0.677}, "cross_skill_0.3": {"math/logic": 0.548, "math/trivia": 0.363, "math/general": 0.454, "logic/trivia": 0.503, "logic/general": 0.446, "trivia/general": 0.418}}

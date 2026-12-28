@@ -1,0 +1,2 @@
+PACKED math_0.2 logic1w/order 33/45  logic1w/chain 29/40  sums/+ 19/20  sums/- 20/20  sums/* 19/20  gsm/gsm 46/54  trivia/capital 4/45  trivia/other 6/38 280s
+vs masked [same verdict, identical text, n] {'logic1w': [82, 81, 85], 'sums': [59, 58, 60], 'gsm': [48, 22, 54], 'trivia': [83, 79, 83]}

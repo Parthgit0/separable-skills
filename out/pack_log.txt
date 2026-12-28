@@ -1,0 +1,6 @@
+{'gb_before': 3.906536773, 'gb_after': 1.663134328, 'slots_mean': 133.15, 'max_slots_per_word': [36, 47, 39, 33, 42, 42, 41, 37, 40, 37, 48, 45, 48, 47, 45, 43, 43, 46, 43, 46, 45, 44, 48, 42, 39, 38, 39, 39, 40, 37, 33, 37, 37, 39, 41, 41, 39, 35, 36, 42]}
+{'prompts': 12, 'logit_rel_diff': 0.03495752438902855, 'same_top_token': 0.9737762237762237}
+models/granite4-h-tiny-4bit {'weights_gb': 3.907435656, 'tok_s_batch1': [39.9, 39.7, 39.7], 'tok_s_batch6': [57.6, 57.6, 57.2], 'peak_gb': 4.598444949}
+    dds 2 * 5 = 10 pens to his collection. So, in total, he has 29 + 10 = 39 pens. Result: 39.
+models/granite-math-20pct {'weights_gb': 1.665694856, 'tok_s_batch1': [28.8, 27.7, 27.4], 'tok_s_batch6': [50.4, 50.5, 50.3], 'peak_gb': 2.449570636}
+     = 10 pens. Adding these pens to his remaining pens, he has 29 + 10 = 39 pens. Result: 39.

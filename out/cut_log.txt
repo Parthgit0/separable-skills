@@ -1,0 +1,8 @@
+trivia   keep 0.8   math  0/64  trivia 106/149 (capitals 84/102, other 22/47)  125s
+general  keep 0.8   math  0/64  trivia  72/149 (capitals 56/102, other 16/47)  122s
+random0  keep 0.8   math  7/64  trivia  59/149 (capitals 47/102, other 12/47)  101s
+math     keep 0.9   math 53/64  trivia  77/149 (capitals 65/102, other 12/47)  90s
+trivia   keep 0.9   math 18/64  trivia 121/149 (capitals 92/102, other 29/47)  116s
+general  keep 0.9   math 20/64  trivia 103/149 (capitals 79/102, other 24/47)  101s
+random0  keep 0.9   math 24/64  trivia  92/149 (capitals 75/102, other 17/47)  95s
+math     keep 0.7   math 37/64  trivia  14/149 (capitals 12/102, other 2/47)  95s

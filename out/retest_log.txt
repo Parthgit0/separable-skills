@@ -1,0 +1,11 @@
+logicB:0.9    logic1w/order 30/40  steps/order 14/23  logic1w/chain 25/33  steps/chain 15/23  sums/+ 19/20  sums/* 18/19  sums/- 11/15  gsm/gsm 29/56  trivia/capital 32/40  trivia/other 12/18 114s
+mathB:0.9     logic1w/order 30/40  steps/order 14/23  logic1w/chain 24/33  steps/chain 13/23  sums/+ 19/20  sums/* 17/19  sums/- 15/15  gsm/gsm 27/56  trivia/capital 29/40  trivia/other 12/18 98s
+generalB:0.9  logic1w/order 24/40  steps/order 14/23  logic1w/chain 18/33  steps/chain 13/23  sums/+ 12/20  sums/* 13/19  sums/- 7/15  gsm/gsm 14/56  trivia/capital 37/40  trivia/other 12/18 98s
+random2:0.9   logic1w/order 17/40  steps/order 10/23  logic1w/chain 19/33  steps/chain 13/23  sums/+ 4/20  sums/* 8/19  sums/- 1/15  gsm/gsm 21/56  trivia/capital 27/40  trivia/other 11/18 109s
+triviaB:0.9   logic1w/order 31/40  steps/order 18/23  logic1w/chain 14/33  steps/chain 12/23  sums/+ 17/20  sums/* 7/19  sums/- 7/15  gsm/gsm 11/56  trivia/capital 36/40  trivia/other 14/18 114s
+logicC:0.9    logic1w/order 33/40  steps/order 18/23  logic1w/chain 24/33  steps/chain 12/23  sums/+ 15/20  sums/* 17/19  sums/- 5/15  gsm/gsm 29/56  trivia/capital 33/40  trivia/other 13/18 110s
+mathC:0.9     logic1w/order 36/40  steps/order 15/23  logic1w/chain 25/33  steps/chain 14/23  sums/+ 18/20  sums/* 18/19  sums/- 15/15  gsm/gsm 29/56  trivia/capital 28/40  trivia/other 9/18 103s
+generalC:0.9  logic1w/order 25/40  steps/order 14/23  logic1w/chain 19/33  steps/chain 10/23  sums/+ 0/20  sums/* 0/19  sums/- 1/15  gsm/gsm 13/56  trivia/capital 32/40  trivia/other 12/18 122s
+random3:0.9   logic1w/order 30/40  steps/order 11/23  logic1w/chain 17/33  steps/chain 8/23  sums/+ 12/20  sums/* 8/19  sums/- 9/15  gsm/gsm 29/56  trivia/capital 29/40  trivia/other 14/18 125s
+orderB:0.9    logic1w/order 30/40  steps/order 13/23  logic1w/chain 23/33  steps/chain 19/23  sums/+ 12/20  sums/* 13/19  sums/- 12/15 33s
+chainB:0.9    logic1w/order 30/40  steps/order 15/23  logic1w/chain 23/33  steps/chain 15/23  sums/+ 19/20  sums/* 15/19  sums/- 13/15 40s

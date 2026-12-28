@@ -1,0 +1,5 @@
+math ok 61 / 64
+order steps ok 31 /32 direct ok 31 /32 tokens 5382
+chain steps ok 26 /32 direct ok 21 /32 tokens 6287
+tokens per bank 9000
+peak 5.2GB 810s

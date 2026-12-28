@@ -1,0 +1,26 @@
+unused trivia questions available 148
+uncut         logic1w/order 19/60  steps/order 29/50  logic1w/chain 29/60  steps/chain 21/50  sums/+ 20/20  sums/- 15/20  sums/* 19/20  gsm/gsm 22/96  trivia/capital 41/50  trivia/other 17/98 182s
+  miss logic1w order 'Pavel' | gold Jonas
+  miss logic1w order 'Farid' | gold Mona
+  miss logic1w order 'Farid' | gold Ines
+  miss logic1w order 'Dmitri' | gold Jonas
+  miss sums - '76' | gold 80
+  miss steps order 'Result: Nils' | gold Farid
+  miss steps order 'Result: Farid' | gold Greta
+  miss steps order 'Result: Clara' | gold Nils
+  miss steps chain 'Result: Purple' | gold black
+  miss gsm gsm ' 6 \\]\n\n\\[ \\text{Difference} = 3 \\text{ hours} \\]\n\nSo, Harry slept 3 more hours than James.' | gold 3
+  miss gsm gsm '\\]\n\nFor one box:\n\\[ V = 3 \\text{ inches} \\times 4 \\text{ inches} \\times 2 \\text{ inches} =' | gold 72
+  miss gsm gsm "let's calculate the total salary they were receiving four years later:\n\n\\[ Total_{new} = A" | gold 95200
+  miss gsm gsm '0 \\text{ tickets}\\).\n\nTherefore, the total number of tickets they used that day is **60**.' | gold 60
+  miss trivia other 'Arnold Palmer' | gold ['Earl Woods', 'Earl Dennison Woods']
+  miss trivia capital 'Conakry' | gold ['Dakar']
+  miss trivia other 'John Madden' | gold ['Andy Fickman']
+  miss trivia other 'David Lowery' | gold ['Harold Ramis', 'Harold Allen Ramis']
+math donors ok 89 / 112
+B order tokens 11031
+B chain tokens 15374
+C order tokens 7024
+C chain tokens 9055
+share of deleted 10% in common (chance 0.10): logicB/logicC 0.93  mathB/mathC 0.79  generalB/generalC 0.64  trivia/triviaB 0.90  logicB/mathB 0.37  logicB/triviaB 0.29  mathB/triviaB 0.22  logicB/generalB 0.27
+559s

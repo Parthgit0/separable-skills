@@ -1,0 +1,296 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,booktabs,graphicx,tabularx,longtable,caption,float,enumitem,amsmath,xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\captionsetup{font=small,labelfont=bf}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Separable Skills Rather Than a Reasoning Core? Training-Free Neuron Selection in Small Dense and Mixture-of-Experts Language Models},pdfauthor={Parth Thaker}}
+\title{\textbf{Separable Skills Rather Than a Reasoning Core?}\\[4pt]\large Training-Free Neuron Selection in Small Dense and\\Mixture-of-Experts Language Models}
+\author{Dr.\ Parth Thaker}
+\date{Technical Report\\28 December 2026}
+\makeatletter\newcommand{\tin}[1]{\@@input #1 }\makeatother
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent It has been suggested that a large language model consists of a compact reasoning core surrounded by memorised facts, and that the core can be extracted without training. We test a small-scale version of this idea. Using forward passes only, we rank feed-forward neurons by their contribution to a set of example prompts, disable the lowest-ranked neurons in every layer, and measure which abilities survive. We study a dense model (Qwen2.5-1.5B-Instruct) and a hybrid mixture-of-experts (MoE) model (Granite 4.0 H Tiny) on grade-school mathematics, two-digit arithmetic, templated logic puzzles and factual recall. All retention figures are relative to questions the unpruned model answers correctly. In Granite, abilities separate sharply. With 30\% of expert neurons kept, neurons selected by mathematics examples retain 47--48 of 54 GSM8K problems and 7--8 of 83 facts; neurons selected by logic puzzles retain 81--82 of 85 puzzles and no GSM8K problems; neurons selected by factual questions retain 54--55 of 83 facts and no GSM8K problems. These patterns replicate with a second, disjoint set of selection examples. Mathematics survives our preset criterion with 20\% of expert neurons kept, and physically removing the other 80\% reduces the model file from 3.91\,GB to 1.66\,GB, although generation becomes slower. In Qwen, an initially strong separation weakened considerably once test wording was changed, and two of three preset replication criteria failed. We find no evidence of a single general reasoning core: neurons selected by logic do not preserve mathematics. The results are more consistent with separate, partly overlapping skill-specific subsets of neurons. The study covers two models, narrow tasks and small test sets, and should be read accordingly.
+\end{abstract}
+
+\section{Introduction}
+Large language models combine broad factual knowledge with an ability to carry out multi-step procedures. Whether these abilities rest on separable parameters matters both scientifically and practically. If they do, a model could be reduced to the part a given application needs, which would be especially valuable on memory-limited personal hardware.
+
+This study was prompted by an open research repository, \emph{Cale Experimentation}~\cite{cale}, whose author reported removing most of the routed neurons of a 35-billion-parameter MoE model without gradient training while preserving reasoning behaviour. The work was first described as isolating a small ``reasoning core''. The author's later write-up revised that view, describing the model instead as a ``library of circuits'' that can be selected with a few example traces. We did not attempt to reproduce those experiments, which use a much larger model and more capable hardware. We ask three related questions on models that run on a laptop with 8\,GB of memory:
+\begin{enumerate}
+\item Do mathematics, logic and factual recall depend on different feed-forward neurons?
+\item If neurons are selected using one form of reasoning, does another form survive, as a shared reasoning core would predict?
+\item How few neurons can support one ability, and can the remainder be physically removed?
+\end{enumerate}
+
+\paragraph{Contributions.}
+\begin{itemize}
+\item A controlled comparison of neuron selection by mathematics, logic, factual, general and random criteria in one dense and one MoE model, with selected models also tested on abilities other than the one used to select them.
+\item A replication with disjoint selection examples, judged against criteria written down before the replication results were available.
+\item A negative result: in the dense model, much of an apparently strong separation did not survive a change of test wording.
+\item A physically reduced MoE model, with measured file size, memory use, speed and accuracy, including the finding that it is smaller but slower.
+\end{itemize}
+
+\section{Related Work}
+\paragraph{Localising knowledge and skills.} Feed-forward layers have been interpreted as key--value memories~\cite{geva2020}, and individual neurons have been linked to the expression of particular facts~\cite{dai2021} and languages~\cite{tang2024}. The closest prior work to ours is MathNeuro~\cite{christ2024}, which uses weights and activations from forward passes to isolate mathematics-specific parameters after filtering out those important for general language. Its authors show that pruning the identified parameters removes mathematical ability while largely sparing general language ability. We consider the complementary operation, keeping only the neurons that matter for a skill, and test for cross-transfer between skills.
+\paragraph{Pruning without retraining.} SparseGPT~\cite{frantar2023} and Wanda~\cite{sun2023} remove individual weights without retraining; Wanda scores weights using the product of weight magnitude and input activation, which is similar in spirit to our score. LLM-Pruner~\cite{ma2023} addresses structural pruning. Earlier work showed that many attention heads can be removed at test time with limited loss~\cite{michel2019}.
+\paragraph{Task-specific pruning of MoE models.} Sparsely gated MoE layers~\cite{shazeer2017,fedus2021} route each token to a few experts. Several studies prune whole experts, either for a target task~\cite{chen2022,sarkar2024} or in both task-agnostic and task-specific settings~\cite{lu2024}. PreMoE~\cite{pei2025} builds domain-specific and multi-domain variants without retraining, using router statistics, and reports up to 50\% sparsity with nearly no loss on models of 30B to 718B parameters. Our approach selects individual neurons within and across experts rather than whole experts, and our emphasis is on what the selection reveals about the separability of abilities.
+
+\section{Method}
+\subsection{Neuron scoring}
+Both models use gated feed-forward blocks~\cite{shazeer2020}. For an input vector $x$, neuron $i$ has activation
+\begin{equation}
+h_i(x)=\mathrm{SiLU}(g_i^\top x)\,(u_i^\top x),
+\end{equation}
+and the block output is $\sum_i h_i(x)\,d_i$, where $g_i$ and $u_i$ are the gate and up-projection rows and $d_i$ is the corresponding column of the down-projection. Over the $N$ scored tokens of a selection set $\mathcal{D}$, the dense score is the root-mean-square size of the neuron's contribution to the output:
+\begin{equation}
+s_i(\mathcal{D})=\Big(\tfrac{1}{N}\textstyle\sum_{t=1}^{N}h_i(x_t)^2\Big)^{1/2}\lVert d_i\rVert_2 .
+\end{equation}
+In an MoE layer, a token $t$ is sent to a set $E_t$ of experts with router weights $\pi_{t,e}$. The score of neuron $i$ in expert $e$ includes that weight:
+\begin{equation}
+s_{e,i}(\mathcal{D})=\Big(\tfrac{1}{N}\textstyle\sum_{t:\,e\in E_t}\pi_{t,e}^2\,h_{e,i}(x_t)^2\Big)^{1/2}\lVert d_{e,i}\rVert_2 .
+\end{equation}
+The MoE score therefore reflects how often an expert is used as well as how strongly its neurons respond. All tokens after the fixed chat prefix are scored, covering both the question and the response.
+
+\subsection{Selection and removal}
+For a keep fraction $k$, the highest-scoring fraction $k$ of neurons is retained separately in each layer. In the MoE model, neurons from all experts in a layer compete for the same budget, so an expert can keep all, some or none of its neurons. The remaining activations are set to zero, which is mathematically equivalent to removing the neurons. No parameters are trained. Random selection draws the same number of neurons uniformly within each layer. For combined selection, the scores of each skill are normalised to sum to one within each layer and then added.
+
+\subsection{Optional weight refitting}\label{sec:refit}
+In one preliminary dense-model experiment, the down-projection of the retained neurons was refitted in closed form. With $H$ the retained activations and $Y$ the original block outputs on 16{,}000 tokens of general text, we solved
+\begin{equation}
+\min_{W}\;\lVert Y-HW^\top\rVert_F^2+\lambda\lVert W-W_0\rVert_F^2,\qquad \lambda=0.05\,\mathrm{tr}(H^\top H)/n_{\mathrm{kept}},
+\end{equation}
+and measured reconstruction error on 4{,}000 held-out tokens. All other results use removal alone.
+
+\section{Experimental Setup}
+\subsection{Models and hardware}
+\Cref{tab:models} summarises the models. In Granite, only neurons inside the experts were eligible for removal; the router, the shared feed-forward block, and the Mamba-2~\cite{dao2024} and attention layers were left intact. In Qwen, every feed-forward neuron was eligible. The keep fractions of the two models are therefore not directly comparable. All experiments ran on an Apple MacBook Air (M1, 8\,GB) under macOS 27.2 using MLX 0.33.0 and mlx-lm 0.32.2~\cite{mlx}, with greedy decoding.
+\begin{table}[t]\centering\small
+\caption{Models studied. Both are quantised community conversions of the published instruction-tuned models.}\label{tab:models}
+\begin{tabular}{@{}lll@{}}\toprule
+& Qwen2.5-1.5B-Instruct~\cite{qwen25} & Granite 4.0 H Tiny~\cite{granite4}\\\midrule
+Architecture & Dense transformer & Hybrid Mamba-2/attention MoE\\
+Precision & 8-bit & 4-bit (router 8-bit)\\
+Layers & 28 & 40 (36 Mamba-2, 4 attention)\\
+Eligible neurons per layer & 8{,}960 & 32{,}768 (64 experts $\times$ 512)\\
+Experts used per token & -- & 6\\
+Feed-forward neurons not eligible & None & Shared block of 1{,}024 per layer\\
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Evaluation tasks}
+\begin{itemize}
+\item \textbf{GSM8K}: grade-school word problems from the GSM8K test set~\cite{cobbe2021}, answered step by step (at most 320 tokens).
+\item \textbf{Sums}: addition, subtraction and multiplication with operands below 100, answered with a number only.
+\item \textbf{Logic}: two families of generated, digit-free puzzles with four possible answers, so that guessing yields about 25\%. \emph{Ordering} puzzles give three comparisons among four people and ask for an extreme. \emph{Rule-chain} puzzles give eight rules about invented categories and ask for the property of a named individual. They were answered in one word and, for Qwen only, also step by step.
+\item \textbf{Trivia}: factual questions from PopQA~\cite{mallen2022}, restricted to eleven relation types (such as capital, author and director) and to the 1{,}600 questions with the most popular subjects.
+\end{itemize}
+A third puzzle family, tracking exchanged objects, was discarded because the unpruned Qwen model did no better than chance on it. Each pruned model was tested only on questions the corresponding unpruned model answered correctly (\cref{tab:base}). Scores therefore measure the \emph{retention} of existing ability, not overall accuracy.
+
+\begin{table}[t]\centering\small
+\caption{Accuracy of the unpruned models. The correctly answered questions form the retention test for each experiment. Experiments Q1--Q3 use Qwen; G uses Granite. Logic for Q2 excludes the discarded puzzle family.}\label{tab:base}
+\begin{tabular}{@{}lccccc@{}}\toprule
+Experiment & GSM8K & Trivia & Sums & Logic, one word & Logic, step by step\\\midrule
+Q1: initial comparison & 64/96 & 149/400 & -- & -- & --\\
+Q2: logic transfer & -- & -- & 78/80 & 81/120 & 70/80\\
+Q3: reworded check & 56/96 & 58/148 & 54/60 & 73/120 & 46/100\\
+G: Granite & 54/64 & 83/148 & 60/60 & 85/120 & --\\
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Selection examples}
+Within each experiment, all selection sets contained the same number of scored tokens: 9{,}500 in Q1 and Q2, and 9{,}000 in Q3 and G (8{,}500 for trivia in Q3).
+\begin{itemize}
+\item \textbf{Mathematics}: GSM8K training problems with the unpruned model's own correct solutions.
+\item \textbf{Logic}: generated puzzles with the unpruned model's own correct answers, mixing one-word and step-by-step responses. People, invented categories, comparisons and properties were all disjoint from those in the test puzzles.
+\item \textbf{Trivia}: PopQA questions with reference answers; subjects were disjoint from those in the test questions.
+\item \textbf{General}: instructions and human-written responses from Dolly~15k~\cite{dolly}.
+\end{itemize}
+Independent selection sets are labelled A, B and C. In Granite, set A comprised 37 mathematics, 85 logic, 380 trivia and 72 general examples; set B used different problems, puzzles, facts and instructions. In Q3 and G, the instructions in the test questions were worded differently from those in the selection examples, and the logic sentences were rephrased, so that matching wording could not by itself explain retention.
+
+\subsection{Statistical analysis}
+Models are compared on identical questions using two-sided exact McNemar tests. For the main Granite replication, all 24 comparisons were adjusted with the Holm procedure. Qwen $p$-values are unadjusted and should be treated as descriptive. Confidence intervals are 95\% Wilson intervals.
+
+\subsection{Criteria fixed in advance}\label{sec:criteria}
+Success criteria were written before the relevant results were seen, though they were not registered externally. For Q3 they were: (i) each skill is best protected by its own examples; (ii) both logic-selected models exceed every general and random model on GSM8K; and (iii) ordering-selected neurons exceed general and random selection on rule chains. For the Granite replication at 30\% kept they were: (i) each of the mathematics-, logic- and trivia-selected models exceeds all other models on its own ability, and (ii) the logic-selected model retains under 10\% of GSM8K. A mathematics model was said to \emph{survive} if it retained at least 80\% of GSM8K (44 of 54), and a combined model to succeed if it retained at least 80\% of both GSM8K and logic. The first Granite comparison, at 50\% kept, was planned after three pilot models had been examined and is therefore exploratory.
+
+\section{Results: Dense Model}
+\subsection{Initial separation (Q1)}
+Keeping 50\% of neurons destroyed the model. Even after refitting (\cref{sec:refit}), both selected models scored 0/64 on GSM8K and produced repetitive text. Refitting reduced the mean held-out reconstruction error of the mathematics-selected model only from 0.549 to 0.531.
+
+Milder pruning gave a pronounced double dissociation (\cref{fig:q1}). With 70\% of neurons kept, mathematics-selected neurons retained 37/64 GSM8K problems and 14/149 facts, whereas trivia-selected neurons retained 0/64 and 86/149.
+\begin{figure}[t]\centering\includegraphics[width=.92\linewidth]{fig_qwen1.pdf}
+\caption{Initial Qwen comparison (Q1). Mathematics- and trivia-selected neurons protect different abilities. Random points are the mean of two draws at 90\% and 80\%, and one draw at 70\%. The selection and test questions shared instruction wording in this experiment.}\label{fig:q1}\end{figure}
+
+\subsection{Transfer to logic (Q2)}
+At 90\% kept, logic-selected neurons retained 74/81 one-word and 63/70 step-by-step puzzles, against 68/81 and 47/70 for mathematics selection. On the GSM8K problems of Q1 they retained 36/64, compared with 53/64 for mathematics and 20--25/64 for general and random selection. This suggested partial sharing between logic and mathematics. However, the selection and test questions again used the same instructions.
+
+\subsection{Reworded check (Q3)}
+We repeated the comparison at 90\% kept with new questions, new wording and new selection examples (\cref{fig:q3}). The separation weakened:
+\begin{enumerate}[label=(\roman*)]
+\item \textbf{Failed.} Mathematics- and logic-selected models were similar on both abilities: 27 and 29 against 29 and 29 of 56 GSM8K problems, and 54 and 61 against 55 and 57 of 73 one-word puzzles.
+\item \textbf{Failed.} One random model also retained 29/56 GSM8K problems, equal to both logic-selected models. The other retained 21/56.
+\item \textbf{Met.} Ordering-selected neurons retained 42/56 rule-chain puzzles (one-word and step-by-step combined), against 25--32 for general and random selection.
+\end{enumerate}
+Both the mathematics- and logic-selected models still exceeded the general-text models on GSM8K (13--14/56) and on one-word logic (42--44/73). A mathematics--logic grouping distinct from general text therefore remained, but specific protection of each ability did not. We did not repeat the 80\% and 70\% conditions with the new wording, so the larger separations in Q1 remain unconfirmed.
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig_qwen3.pdf}
+\caption{Reworded Qwen check (Q3), 90\% of neurons kept. Each point is one selection set or random draw; numbers in parentheses give the questions tested.}\label{fig:q3}\end{figure}
+
+\section{Results: Mixture-of-Experts Model}
+\subsection{Expert usage and neuron overlap}
+Before any pruning, abilities already differed in the experts they used (\cref{fig:sim}a). Mathematics and trivia had the least similar usage (mean per-layer correlation 0.15), and logic resembled trivia (0.54) more than mathematics (0.35). The latter may partly reflect format, since both logic and trivia examples included very short answers. On average, half of the routing weight in a layer was carried by 7.4 experts for trivia, 10.4 for logic, 10.5 for mathematics and 15.7 for general text.
+
+The selected neurons were stable across disjoint example sets (\cref{fig:sim}b). At 30\% kept, two sets for the same skill shared 84.5\% (mathematics), 95.0\% (logic) and 88.0\% (trivia) of retained neurons, against an expected 30\% for independent random selections. The logic value is probably inflated because both sets came from the same puzzle generators.
+\begin{figure}[t]\centering\includegraphics[width=.92\linewidth]{fig_sim.pdf}
+\caption{Similarity between abilities in Granite. (a) Correlation of expert usage, averaged over layers (set A). (b) Fraction of retained neurons in common at 30\% kept. Diagonal entries in (b) compare sets A and B for the same ability; off-diagonal entries use set A.}\label{fig:sim}\end{figure}
+
+\subsection{Abilities separate, and the separation replicates}
+\Cref{fig:main} gives the main result. With 30\% of expert neurons kept, each ability survived well only when its own examples had been used for selection. All replication criteria were met with set B:
+\begin{itemize}
+\item \textbf{Mathematics-selected} models retained 48 and 47 of 54 GSM8K problems (sets A and B). No model selected by a different single criterion retained more than one.
+\item \textbf{Logic-selected} models retained 81 and 82 of 85 puzzles, but 0 of 54 GSM8K problems and at most 1 of 60 sums.
+\item \textbf{Trivia-selected} models retained 54 and 55 of 83 facts. The next best, selected by general text, retained 21 and 20.
+\end{itemize}
+Every one of the 24 planned comparisons remained significant after correction (largest adjusted $p=1.2\times10^{-4}$; \cref{tab:holm}).
+\begin{figure}[t]\centering\includegraphics[width=.74\linewidth]{fig_main.pdf}
+\caption{Retention in Granite with 30\% of expert neurons kept. The first four rows average sets A and B, the random row averages three draws, and the combined row is a single model. Guessing would give roughly 25\% on logic.}\label{fig:main}\end{figure}
+
+\subsection{Transfer between mathematics and logic is asymmetric}
+At 50\% kept, mathematics-selected neurons also preserved logic (77 and 72 of 85, against 43--54 for four random draws). The reverse did not hold: logic-selected neurons retained only 8 and 4 of 54 GSM8K problems, within or close to the random range of 3--7. At 30\% kept, mathematics-selected models retained 62 and 64 of 85 puzzles, and logic-selected models no GSM8K problems. A shared core sufficient for both abilities would be expected to appear under either selection; we do not observe one.
+
+The failures were not merely a matter of formatting. At 50\% kept, the trivia- and general-selected models still gave a final answer to 38 and 45 of the 54 GSM8K problems, but 0 and 1 of these were correct. On sums, typical failures repeated the question or an operand (``80 + 48 = 80 + 48 =''). Because sums were limited to 12 tokens, a small number of long but potentially correct replies may have been scored as failures.
+
+\subsection{How few neurons does mathematics need?}
+Retention declined gradually (\cref{fig:limit,tab:ci}). The 20\% model met the survival criterion with 46/54 GSM8K problems; the 10\% model, with 39/54, did not. Direct arithmetic was more robust, with 50/60 sums retained at 5\% kept. With no expert neurons, performance collapsed on every task (0/54 GSM8K, 1/60 sums), showing that, without retraining, the untouched components alone do not support these abilities.
+\begin{figure}[t]\centering\includegraphics[width=.8\linewidth]{fig_limit.pdf}
+\caption{Retention of mathematics-selected Granite models as expert neurons are removed (set A). The dashed line marks the 80\% survival criterion, which applies to GSM8K. The horizontal axis shows the tested levels and is not to scale.}\label{fig:limit}\end{figure}
+\begin{table}[t]\centering\footnotesize
+\caption{Retained answers with 95\% Wilson intervals (percent) for mathematics-selected and combined Granite models (set A).}\label{tab:ci}
+\begin{tabular}{@{}lccccc@{}}\toprule
+& Math, 30\% & Math, 20\% & Math, 10\% & Math, 5\% & Math + logic, 30\%\\\midrule
+\tin{t_ci.tex}\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Combining two abilities}
+Adding the normalised mathematics and logic scores gave a single 30\% model that retained 44/54 GSM8K problems, 60/60 sums and 84/85 puzzles while keeping only 7/83 facts. It met the combined criterion, although GSM8K was exactly at the threshold. At 20\% kept, GSM8K fell to 35/54, compared with 46/54 when the whole budget was allocated to mathematics.
+
+\subsection{Physical removal}
+Zeroing activations saves no memory. We therefore built a reduced model from the 20\% mathematics selection. Retained neurons were unevenly distributed (\cref{fig:kept}): on average 11.4 of 64 experts per layer were empty, while the median expert kept 39 of 512 neurons. We stored each expert's neurons in blocks of 64 and gathered only the blocks belonging to a token's six experts. Gate and up-projection weights kept their original 4-bit values. Down-projection weights had to be regrouped and were stored at 8 bits.
+
+The reduced model was reloaded from disk and evaluated in full (\cref{tab:pack}). File size fell by 57\% and accuracy totals were nearly unchanged. The two versions were not identical, however: they disagreed on 6 of 54 GSM8K problems, three in each direction. The reduced model was also \emph{slower}, by about 30\% for a single question, probably because each token now gathers many small blocks rather than six large ones.
+\begin{figure}[t]\centering\includegraphics[width=.76\linewidth]{fig_kept.pdf}
+\caption{Neurons retained per expert in the 20\% mathematics model. Experts are sorted separately within each layer.}\label{fig:kept}\end{figure}
+\begin{table}[t]\centering\small
+\caption{Original, zeroed and physically reduced models (20\% of expert neurons kept, mathematics selection). Peak memory and speed were measured with the same short benchmark; speed is given for one and six simultaneous questions.}\label{tab:pack}
+\begin{tabular}{@{}lccc@{}}\toprule
+& Original & Zeroed (20\%) & Physically reduced (20\%)\\\midrule
+Weight file (GB) & 3.91 & 3.91 & 1.66\\
+Peak memory (GB) & 4.6 & -- & 2.4\\
+Speed, 1 / 6 questions (tokens/s) & 40 / 57 & -- & 28 / 50\\\midrule
+GSM8K & 54/54 & 46/54 & 46/54\\
+Sums & 60/60 & 57/60 & 58/60\\
+Logic & 85/85 & 63/85 & 62/85\\
+Trivia & 83/83 & 10/83 & 10/83\\
+\bottomrule\end{tabular}
+\end{table}
+
+\section{Discussion}
+\paragraph{A reasoning core or separate skills?} If one compact set of neurons supported reasoning in general, selecting neurons with logic puzzles should have preserved at least some mathematics. In Granite it did not. The asymmetric transfer from mathematics to logic suggests partial overlap: worked mathematical solutions may exercise some of the operations that the puzzles require, whereas the puzzles do not exercise arithmetic. This agrees better with the ``library of circuits'' description~\cite{cale} than with a single core. It does not exclude a core that our tasks, scoring rule or model sizes cannot reveal.
+\paragraph{Why did the two models differ?} Granite tolerated far deeper pruning and separated more cleanly. Its routed structure may encourage specialisation, but this comparison cannot establish that. The models also differ in size, training, quantisation and baseline ability, and Granite retained an untouched shared block in every layer.
+\paragraph{The importance of controls.} In Qwen, the initial result appeared conclusive until the wording was changed and a second random draw was examined. Random selections varied widely, with 21 and 29 of 56 GSM8K problems retained in Q3. Claims about skill-specific neurons should be supported by several random draws, general-text selection and tests that do not share wording with the selection examples.
+\paragraph{Practical implications.} Selecting neurons with a few dozen examples produced a mathematics-oriented model less than half the original size, without training. Its loss of factual knowledge and lower speed limit its immediate usefulness. In the outputs we inspected, models that had lost facts usually gave wrong answers rather than declining to answer, so such a model should not be assumed to recognise what it no longer knows.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Scope.} Only one dense and one MoE model were studied, both quantised.
+\item \textbf{Narrow tasks.} Mathematics means grade-school word problems and two-digit arithmetic. Logic means two templated puzzle types, and the logic selection sets used the same generators as each other.
+\item \textbf{Residual similarity.} In Granite, wording differed between selection and test, but task type and general structure did not. Broader transfer, for example to algebra, was not tested.
+\item \textbf{Test size.} Retention tests contained 46 to 149 questions, so small differences are not meaningful.
+\item \textbf{Shared test questions.} Granite selection sets A and B were evaluated on the same questions. The 20\%, 10\% and 5\% conditions and the combined models used set A only.
+\item \textbf{Retention, not accuracy.} Questions the unpruned model answered incorrectly were not re-tested, so any improvements on those questions would be missed.
+\item \textbf{Analysis decisions.} Automatic grading rules were corrected after inspecting outputs of the unpruned model, before pruned models were evaluated. A first version of the Q3 wording was replaced because the unpruned model often ignored it. Step-by-step logic was omitted for Granite, and its GSM8K set reduced to 64 problems, to limit running time.
+\item \textbf{Decoding settings.} Batch size varied between some Qwen runs because of memory limits, which can alter individual greedy outputs.
+\end{itemize}
+
+\section{Conclusion}
+Ranking neurons with forward passes alone was sufficient to divide a small MoE model into variants that retained mathematics, logic puzzles or factual recall while losing most of the others. The result replicated with new selection examples. Mathematics survived with one fifth of the expert neurons, and removing the rest reduced the model file by 57\% at some cost in speed. The same approach gave much weaker evidence in a dense model once test wording was controlled. We found separable and partly overlapping skills, but no sign of a general reasoning core. Priorities for future work are broader mathematical and logical tests, additional MoE and dense models matched in size, and more efficient storage of sparsely populated experts.
+
+\section*{Data and Code Availability}
+The study produced 20{,}610 graded answers from 79 model runs, including unpruned baselines. The code, model outputs, neuron scores, retained-neuron masks and summary tables are available at \url{https://github.com/Parthgit0/separable-skills}. General-text selection examples are not redistributed but can be regenerated. Selection-example texts for sets B and C of experiment Q3 were not archived, although the resulting neuron scores were.
+
+\section*{Acknowledgements}
+An AI coding assistant (Claude Code, Anthropic) was used to implement and run the experiments, analyse the results and draft this report. The author takes responsibility for its content.
+
+\begin{thebibliography}{99}\small
+\bibitem{cale} ParkingSoman. \emph{Cale Experimentation}. GitHub repository, commit \texttt{a2c0a5f}, 2026. \url{https://github.com/ParkingSoman/Cale_Experimentation}.
+\bibitem{geva2020} M. Geva, R. Schuster, J. Berant, and O. Levy. Transformer feed-forward layers are key-value memories. arXiv:2012.14913, 2020.
+\bibitem{dai2021} D. Dai, L. Dong, Y. Hao, Z. Sui, B. Chang, and F. Wei. Knowledge neurons in pretrained transformers. arXiv:2104.08696, 2021.
+\bibitem{tang2024} T. Tang, W. Luo, H. Huang, D. Zhang, X. Wang, X. Zhao, F. Wei, and J.-R. Wen. Language-specific neurons: The key to multilingual capabilities in large language models. arXiv:2402.16438, 2024.
+\bibitem{christ2024} B. R. Christ, Z. Gottesman, J. Kropko, and T. Hartvigsen. Math neurosurgery: Isolating language models' math reasoning abilities using only forward passes. arXiv:2410.16930, 2024.
+\bibitem{frantar2023} E. Frantar and D. Alistarh. SparseGPT: Massive language models can be accurately pruned in one-shot. arXiv:2301.00774, 2023.
+\bibitem{sun2023} M. Sun, Z. Liu, A. Bair, and J. Z. Kolter. A simple and effective pruning approach for large language models. arXiv:2306.11695, 2023.
+\bibitem{ma2023} X. Ma, G. Fang, and X. Wang. LLM-Pruner: On the structural pruning of large language models. arXiv:2305.11627, 2023.
+\bibitem{michel2019} P. Michel, O. Levy, and G. Neubig. Are sixteen heads really better than one? arXiv:1905.10650, 2019.
+\bibitem{shazeer2017} N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, and J. Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv:1701.06538, 2017.
+\bibitem{fedus2021} W. Fedus, B. Zoph, and N. Shazeer. Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity. arXiv:2101.03961, 2021.
+\bibitem{chen2022} T. Chen, S. Huang, Y. Xie, B. Jiao, D. Jiang, H. Zhou, J. Li, and F. Wei. Task-specific expert pruning for sparse mixture-of-experts. arXiv:2206.00277, 2022.
+\bibitem{sarkar2024} S. Sarkar, L. Lausen, V. Cevher, S. Zha, T. Brox, and G. Karypis. Revisiting SMoE language models by evaluating inefficiencies with task specific expert pruning. arXiv:2409.01483, 2024.
+\bibitem{lu2024} X. Lu, Q. Liu, Y. Xu, A. Zhou, S. Huang, B. Zhang, J. Yan, and H. Li. Not all experts are equal: Efficient expert pruning and skipping for mixture-of-experts large language models. arXiv:2402.14800, 2024.
+\bibitem{pei2025} Z. Pei, Y. Zhang, H.-L. Zhen, T. Yuan, X. Yu, Z. Dong, S. J. Pan, M. Yuan, and B. Yu. PreMoE: Proactive inference for efficient mixture-of-experts. arXiv:2505.17639, 2025.
+\bibitem{shazeer2020} N. Shazeer. GLU variants improve transformer. arXiv:2002.05202, 2020.
+\bibitem{dao2024} T. Dao and A. Gu. Transformers are SSMs: Generalized models and efficient algorithms through structured state space duality. arXiv:2405.21060, 2024.
+\bibitem{mlx} Apple Machine Learning Research. \emph{MLX} and \emph{mlx-lm}. Software, versions 0.33.0 and 0.32.2. \url{https://github.com/ml-explore}.
+\bibitem{qwen25} Qwen Team. Qwen2.5 technical report. arXiv:2412.15115, 2024.
+\bibitem{granite4} IBM Granite Team. \emph{Granite-4.0-H-Tiny}. Model card, Hugging Face, 2025. \url{https://huggingface.co/ibm-granite/granite-4.0-h-tiny}.
+\bibitem{cobbe2021} K. Cobbe, V. Kosaraju, M. Bavarian, M. Chen, H. Jun, L. Kaiser, M. Plappert, J. Tworek, J. Hilton, R. Nakano, C. Hesse, and J. Schulman. Training verifiers to solve math word problems. arXiv:2110.14168, 2021.
+\bibitem{mallen2022} A. Mallen, A. Asai, V. Zhong, R. Das, D. Khashabi, and H. Hajishirzi. When not to trust language models: Investigating effectiveness of parametric and non-parametric memories. arXiv:2212.10511, 2022.
+\bibitem{dolly} Databricks. \emph{databricks-dolly-15k}. Dataset, Hugging Face. \url{https://huggingface.co/datasets/databricks/databricks-dolly-15k}.
+\end{thebibliography}
+
+\clearpage\appendix
+\section{Complete Results}
+Entries are answers retained out of those tested. For ``Unpruned'' rows, the denominator is the full question set. The ``Set'' column gives the selection set (letters) or random draw (numbers). A dash means not tested.
+{\small
+\begin{longtable}{@{}llccccc@{}}\caption{Granite 4.0 H Tiny (experiment G), all runs with zeroed neurons.}\label{tab:g}\\\toprule
+Kept & Selected by & Set & Logic & Sums & GSM8K & Trivia\\\midrule\endfirsthead\toprule Kept & Selected by & Set & Logic & Sums & GSM8K & Trivia\\\midrule\endhead\bottomrule\endfoot
+\tin{t_exp4.tex}\end{longtable}
+\begin{longtable}{@{}llccc@{}}\caption{Qwen2.5-1.5B, initial comparison (Q1), including the logic-selected models tested on the same questions.}\\\toprule
+Kept & Selected by & Set & GSM8K & Trivia\\\midrule\endfirsthead\toprule Kept & Selected by & Set & GSM8K & Trivia\\\midrule\endhead\bottomrule\endfoot
+\tin{t_exp1.tex}\end{longtable}
+\noindent With 50\% kept and refitted weights, mathematics selection scored 0/64 and 8/149, and trivia selection 0/64 and 2/149. A control with no neurons removed scored 64/64 and 148/149.
+\begin{longtable}{@{}llcccc@{}}\caption{Qwen2.5-1.5B, logic transfer (Q2). The unpruned row includes the later-discarded object-tracking puzzles.}\\\toprule
+Kept & Selected by & Set & Logic, one word & Logic, steps & Sums\\\midrule\endfirsthead\toprule Kept & Selected by & Set & Logic, one word & Logic, steps & Sums\\\midrule\endhead\bottomrule\endfoot
+\tin{t_exp2.tex}\end{longtable}
+\begin{longtable}{@{}llcccccc@{}}\caption{Qwen2.5-1.5B, reworded check (Q3).}\\\toprule
+Kept & Selected by & Set & Logic, one word & Logic, steps & Sums & GSM8K & Trivia\\\midrule\endfirsthead\toprule Kept & Selected by & Set & Logic, one word & Logic, steps & Sums & GSM8K & Trivia\\\midrule\endhead\bottomrule\endfoot
+\tin{t_exp3.tex}\end{longtable}}
+
+\section{Significance Tests for the Granite Replication}
+\begin{table}[H]\centering\small
+\caption{Exact McNemar tests at 30\% kept (set B and three random draws). ``Only target'' counts questions retained by the target model but not by the comparison model; ``Only other'' counts the reverse.}\label{tab:holm}
+\begin{tabular}{@{}lllcccc@{}}\toprule
+Target & Test & Compared with & Only target & Only other & $p$ & Holm-adjusted $p$\\\midrule
+\tin{t_holm.tex}\bottomrule\end{tabular}
+\end{table}
+
+\section{Prompt Formats}
+\begin{table}[H]\centering\small
+\caption{Instructions appended to each question.}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+Task & Selection examples; tests in Q1 and Q2 & Tests in Q3 and G\\\midrule
+GSM8K & Think step by step, then end with `Answer: \textless number\textgreater'. & Work it out in stages, and finish with `Result: \textless number\textgreater'.\\
+Trivia & Answer with just the name. & Give only the name, with no explanation.\\
+Logic, one word & Answer with just one word. & Reply using a single word and nothing else.\\
+Logic, steps & Think step by step, then end with `Answer: \textless one word\textgreater'. & Reason through it carefully, and finish with `Result: \textless one word\textgreater'.\\
+Sums & What is $a+b$? Answer with just the number. & Compute $a+b$ and give only the result.\\
+\bottomrule\end{tabularx}
+\end{table}
+\noindent\textbf{Example test puzzles (Q3 and G form).} \emph{Ordering:} ``Hugo is shorter than Kira. Mona is shorter than Hugo. Kira is shorter than Leo. Which person is the tallest?'' (Leo). \emph{Rule chain (abridged):} ``All wugs are daxes. All daxes are green. All feps are red. Leo is one of the wugs. Which color must Leo be?'' (green). These illustrate the format and are not necessarily items from the test set.
+\end{document}

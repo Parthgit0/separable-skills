@@ -1,0 +1,19 @@
+order parent-correct steps 53 direct 59 tokens 10887
+chain parent-correct steps 52 direct 27 tokens 14484
+tokens per bank 9500
+share of DELETED neurons (20%) in common; chance 0.20
+  order    order 1.00 chain 0.56 logic 0.77 math 0.47 trivia 0.41 general 0.37
+  chain    order 0.56 chain 1.00 logic 0.75 math 0.46 trivia 0.39 general 0.36
+  logic    order 0.77 chain 0.75 logic 1.00 math 0.48 trivia 0.41 general 0.38
+  math     order 0.47 chain 0.46 logic 0.48 math 1.00 trivia 0.33 general 0.43
+  trivia   order 0.41 chain 0.39 logic 0.41 math 0.33 trivia 1.00 general 0.37
+  general  order 0.37 chain 0.36 logic 0.38 math 0.43 trivia 0.37 general 1.00
+195s
+logic:0.8    direct/order 46/52  steps/order 17/32  direct/chain 12/29  steps/chain 8/38  arith_/+ 20/27  arith_/- 16/27  arith_/* 18/24 59s
+order:0.8    direct/order 47/52  steps/order 23/32  direct/chain 9/29  steps/chain 25/38  arith_/+ 10/27  arith_/- 11/27  arith_/* 12/24 73s
+chain:0.8    direct/order 40/52  steps/order 19/32  direct/chain 24/29  steps/chain 27/38  arith_/+ 23/27  arith_/- 23/27  arith_/* 15/24 93s
+logic:0.9    direct/order 49/52  steps/order 28/32  direct/chain 25/29  steps/chain 35/38  arith_/+ 25/27  arith_/- 21/27  arith_/* 21/24 87s
+order:0.9    direct/order 49/52  steps/order 29/32  direct/chain 23/29  steps/chain 36/38  arith_/+ 20/27  arith_/- 26/27  arith_/* 18/24 74s
+chain:0.9    direct/order 48/52  steps/order 27/32  direct/chain 27/29  steps/chain 35/38  arith_/+ 24/27  arith_/- 25/27  arith_/* 19/24 82s
+logic    keep 0.8   math 15/64  trivia  64/149 (capitals 49/102, other 15/47)  119s
+logic    keep 0.9   math 36/64  trivia  92/149 (capitals 74/102, other 18/47)  102s

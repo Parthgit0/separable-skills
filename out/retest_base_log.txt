@@ -1,0 +1,19 @@
+unused trivia questions available 148
+uncut         logic1w/order 40/60  steps/order 23/50  logic1w/chain 33/60  steps/chain 23/50  sums/+ 20/20  sums/- 15/20  sums/* 19/20  gsm/gsm 56/96  trivia/capital 40/50  trivia/other 18/98 201s
+  miss logic1w order 'Pavel' | gold Kira
+  miss logic1w order 'Clara' | gold Pavel
+  miss logic1w order 'Elena' | gold Pavel
+  miss logic1w chain 'yellow' | gold orange
+  miss sums - '76' | gold 80
+  miss steps order 'Result: Pavel.' | gold Kira
+  miss steps order 'Result: Kira.' | gold Ines
+  miss steps order 'owing order:\n- Mona < Jonas\n- Jonas < Hugo\n- Hugo < Nils\n\nTherefore, Nils is the youngest.' | gold Mona
+  miss steps chain 'Result: orange' | gold purple
+  miss gsm gsm 'the total number of tomatoes used is:\n     \\[\n     \\text{Total number of tomatoes} = \\text' | gold 12
+  miss gsm gsm 'ater the boat had taken on by the time Julia reached shore is 4 liters.\n\nResult: 4 liters.' | gold 16
+  miss gsm gsm '\\)\n\n7. **Tip:**\n   - Rory wants to add a $5.00 tip.\n   - Total cost including tip: \\( 24.0' | gold 29
+  miss gsm gsm '{ bananas (gorillas)} + 200 \\text{ bananas (baboons)} = 1400 \\text{ bananas}\n\\]\n\nResult: 1' | gold 1400
+  miss trivia other 'Bob Tway' | gold ['Earl Woods', 'Earl Dennison Woods']
+  miss trivia other 'Francesca Penn' | gold ['Eileen Ryan']
+  miss trivia other 'John Madden' | gold ['Andy Fickman']
+  miss trivia other 'Gaia' | gold ['Theia', 'Basileia']

@@ -1,0 +1,7 @@
+exit trivia:0.7 137
+exit general:0.7 137
+exit random0:0.7 137
+random1  keep 0.9   math 25/64  trivia  87/149 (capitals 67/102, other 20/47)  111s
+exit random1:0.9 0
+random1  keep 0.8   math  1/64  trivia  51/149 (capitals 43/102, other 8/47)  125s
+exit random1:0.8 0

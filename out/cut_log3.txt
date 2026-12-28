@@ -1,0 +1,4 @@
+general  keep 0.7   math  1/64  trivia  50/149 (capitals 42/102, other 8/47)  126s
+exit 0
+random0  keep 0.7   math  0/64  trivia  31/149 (capitals 25/102, other 6/47)  139s
+exit 0

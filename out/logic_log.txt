@@ -1,0 +1,10 @@
+math:0.9     direct/order 46/52  steps/order 18/32  direct/chain 22/29  steps/chain 29/38  arith_/+ 26/27  arith_/- 27/27  arith_/* 23/24 60s
+trivia:0.9   direct/order 44/52  steps/order 7/32  direct/chain 9/29  steps/chain 15/38  arith_/+ 20/27  arith_/- 11/27  arith_/* 18/24 88s
+random0:0.9  direct/order 38/52  steps/order 18/32  direct/chain 18/29  steps/chain 25/38  arith_/+ 5/27  arith_/- 14/27  arith_/* 17/24 91s
+general:0.9  direct/order 48/52  steps/order 26/32  direct/chain 14/29  steps/chain 14/38  arith_/+ 24/27  arith_/- 23/27  arith_/* 17/24 79s
+math:0.8     direct/order 41/52  steps/order 18/32  direct/chain 12/29  steps/chain 10/38  arith_/+ 26/27  arith_/- 26/27  arith_/* 22/24 67s
+trivia:0.8   direct/order 30/52  steps/order 7/32  direct/chain 8/29  steps/chain 8/38  arith_/+ 1/27  arith_/- 3/27  arith_/* 10/24 91s
+random0:0.8  direct/order 28/52  steps/order 24/32  direct/chain 13/29  steps/chain 5/38  arith_/+ 12/27  arith_/- 16/27  arith_/* 15/24 90s
+general:0.8  direct/order 39/52  steps/order 6/32  direct/chain 3/29  steps/chain 7/38  arith_/+ 8/27  arith_/- 13/27  arith_/* 5/24 78s
+random1:0.9  direct/order 45/52  steps/order 19/32  direct/chain 13/29  steps/chain 18/38  arith_/+ 11/27  arith_/- 19/27  arith_/* 17/24 85s
+random1:0.8  direct/order 25/52  steps/order 10/32  direct/chain 12/29  steps/chain 2/38  arith_/+ 7/27  arith_/- 7/27  arith_/* 9/24 109s

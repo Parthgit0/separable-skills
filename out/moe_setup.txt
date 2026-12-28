@@ -1,0 +1,13 @@
+unused trivia questions available 148
+granite uncut logic1w/order 45/60  logic1w/chain 40/60  sums/+ 20/20  sums/- 20/20  sums/* 20/20  gsm/gsm 54/64  trivia/capital 45/50  trivia/other 38/98 327s
+peak 5.1GB
+  miss logic1w order 'Pavel' | gold Jonas
+  miss logic1w order 'Hugo' | gold Olga
+  miss logic1w order 'Ines' | gold Clara
+  miss gsm gsm ' - Total = 15 glasses (weekdays) + 4 glasses (weekends) = 19 glasses of water.\n\nResult: 19' | gold 26
+  miss gsm gsm 'when Dave bought it:\nBefore Dave ate his share, there were 31 + 14 = 45 fries.\n\nResult: 45' | gold 48
+  miss trivia capital "Côte d'Ivoire" | gold ['Essex County', 'Essex County, Ontario']
+  miss trivia other 'Robin Swicord' | gold ['Laurie Halse Anderson', 'Laurie Beth Halse']
+  miss trivia other 'Ray Nelson' | gold ['Nevil Shute', 'Nevil Shute Norway']
+math ok 61 / 64
+order steps ok 31 /32 direct ok 31 /32 tokens 5382

@@ -1,0 +1,20 @@
+math ok 62 / 64
+order steps ok 32 /32 direct ok 29 /32 tokens 5094
+chain steps ok 28 /32 direct ok 15 /32 tokens 6347
+tokens per bank 9000
+peak 5.1GB 778s
+mathB:0.3     logic1w/order 34/45  logic1w/chain 30/40  sums/+ 20/20  sums/- 20/20  sums/* 19/20  gsm/gsm 47/54  trivia/capital 2/45  trivia/other 5/38 266s
+logicB:0.3    logic1w/order 44/45  logic1w/chain 38/40  sums/+ 0/20  sums/- 0/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 5/45  trivia/other 5/38 368s
+triviaB:0.3   logic1w/order 25/45  logic1w/chain 28/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 34/45  trivia/other 21/38 331s
+generalB:0.3  logic1w/order 20/45  logic1w/chain 31/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 1/54  trivia/capital 14/45  trivia/other 6/38 281s
+math:0.2      logic1w/order 33/45  logic1w/chain 30/40  sums/+ 19/20  sums/- 19/20  sums/* 19/20  gsm/gsm 46/54  trivia/capital 4/45  trivia/other 6/38 259s
+math:0.1      logic1w/order 25/45  logic1w/chain 23/40  sums/+ 20/20  sums/- 18/20  sums/* 15/20  gsm/gsm 39/54  trivia/capital 4/45  trivia/other 5/38 281s
+math:0.05     logic1w/order 15/45  logic1w/chain 10/40  sums/+ 18/20  sums/- 19/20  sums/* 13/20  gsm/gsm 26/54  trivia/capital 3/45  trivia/other 5/38 320s
+math:0.0      logic1w/order 5/45  logic1w/chain 1/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 3/45  trivia/other 5/38 406s
+math+logic:0.3 logic1w/order 44/45  logic1w/chain 40/40  sums/+ 20/20  sums/- 20/20  sums/* 20/20  gsm/gsm 44/54  trivia/capital 2/45  trivia/other 5/38 266s
+math+logic:0.2 logic1w/order 40/45  logic1w/chain 36/40  sums/+ 19/20  sums/- 20/20  sums/* 20/20  gsm/gsm 35/54  trivia/capital 4/45  trivia/other 5/38 257s
+mathB:0.5     logic1w/order 40/45  logic1w/chain 32/40  sums/+ 20/20  sums/- 20/20  sums/* 20/20  gsm/gsm 48/54  trivia/capital 6/45  trivia/other 8/38 266s
+logicB:0.5    logic1w/order 42/45  logic1w/chain 40/40  sums/+ 5/20  sums/- 10/20  sums/* 2/20  gsm/gsm 4/54  trivia/capital 13/45  trivia/other 15/38 351s
+random1:0.3   logic1w/order 6/45  logic1w/chain 3/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 5/45  trivia/other 6/38 258s
+random2:0.3   logic1w/order 10/45  logic1w/chain 19/40  sums/+ 0/20  sums/- 4/20  sums/* 2/20  gsm/gsm 0/54  trivia/capital 5/45  trivia/other 6/38 386s
+20328 rows, 78 model runs

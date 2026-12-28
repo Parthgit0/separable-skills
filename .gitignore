@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+models/
+data/
+# reproduces Dolly 15k text (CC BY-SA 3.0); regenerate with moe.py donors / donorsB
+out/moe_donor_sequences*.json
+# questions from another repository
+out/math24.json
+out/dl.err
+report/*.aux
+report/*.log
+report/*.out
+report/paper.pdf
