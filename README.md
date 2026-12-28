@@ -52,3 +52,6 @@ Not included: model weights, the downloaded datasets, and the general-text selec
 
 ## Credits
 Prompted by [Cale Experimentation](https://github.com/ParkingSoman/Cale_Experimentation). Result files include questions from [GSM8K](https://github.com/openai/grade-school-math) and [PopQA](https://huggingface.co/datasets/akariasai/PopQA). An AI coding assistant (Claude Code) was used to implement and run the experiments, analyse the results and draft the report.
+
+## Licence
+[MIT](LICENSE). Questions from GSM8K and PopQA that appear in the result files remain under their own terms.
