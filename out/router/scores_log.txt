@@ -1,0 +1,15 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+logic_0.3    loops/54 {'normal': 34, 'fix': 32, 'scram': 13}  hit limit {'normal': 47, 'fix': 49, 'scram': 37}  right: {'logic1w': {'normal': 81, 'fix': 67, 'scram': 41}, 'sums': {'normal': 1, 'fix': 0, 'scram': 1}, 'gsm': {'normal': 0, 'fix': 0, 'scram': 0}, 'trivia': {'normal': 14, 'fix': 10, 'scram': 10}}
+logicB_0.3   loops/54 {'normal': 25, 'fix': 28, 'scram': 15}  hit limit {'normal': 37, 'fix': 50, 'scram': 38}  right: {'logic1w': {'normal': 82, 'fix': 68, 'scram': 41}, 'sums': {'normal': 0, 'fix': 1, 'scram': 1}, 'gsm': {'normal': 0, 'fix': 0, 'scram': 0}, 'trivia': {'normal': 10, 'fix': 13, 'scram': 6}}
+trivia_0.3   loops/54 {'normal': 9, 'fix': 33, 'scram': 9}  hit limit {'normal': 23, 'fix': 36, 'scram': 32}  right: {'logic1w': {'normal': 47, 'fix': 42, 'scram': 43}, 'sums': {'normal': 1, 'fix': 0, 'scram': 1}, 'gsm': {'normal': 0, 'fix': 1, 'scram': 2}, 'trivia': {'normal': 54, 'fix': 53, 'scram': 21}}
+triviaB_0.3  loops/54 {'normal': 15, 'fix': 18, 'scram': 9}  hit limit {'normal': 24, 'fix': 21, 'scram': 38}  right: {'logic1w': {'normal': 53, 'fix': 43, 'scram': 40}, 'sums': {'normal': 1, 'fix': 0, 'scram': 1}, 'gsm': {'normal': 0, 'fix': 1, 'scram': 1}, 'trivia': {'normal': 55, 'fix': 52, 'scram': 18}}
+math_0.3     loops/54 {'normal': 0, 'fix': 1}  hit limit {'normal': 4, 'fix': 2}  right: {'logic1w': {'normal': 62, 'fix': 58}, 'sums': {'normal': 60, 'fix': 55}, 'gsm': {'normal': 48, 'fix': 47}, 'trivia': {'normal': 8, 'fix': 9}}
+random0_0.3  loops/54 {'normal': 4, 'fix': 3}  hit limit {'normal': 6, 'fix': 9}  right: {'logic1w': {'normal': 15, 'fix': 15}, 'sums': {'normal': 1, 'fix': 1}, 'gsm': {'normal': 0, 'fix': 0}, 'trivia': {'normal': 16, 'fix': 16}}
+
+loops, 4 models of 54: {'normal': 83, 'fix': 111, 'scram': 46}
+drop vs normal (-0.12962962962962962, [-0.213, -0.042], -28.0) 
+fewer than scrambled (-0.30092592592592593, [-0.394, -0.208], -65.0) 
+outside skill, right: gain (-0.020202020202020204, [-0.04, 0.001], -16.0) 
+own skill: change (-0.09523809523809523, [-0.146, -0.048], -32.0) 
+scrambled vs normal: outside (-0.026515151515151516, [-0.048, -0.004], -21.0) own (-0.4494047619047619, [-0.521, -0.378], -151.0)
+{'1 fewer loops': False, '2 right table matters': False, '3 more right': False, '4 no harm': False}

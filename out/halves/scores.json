@@ -1,0 +1,506 @@
+{
+ "A": {
+  "n": 90,
+  "right": {
+   "math half alone": 38,
+   "facts half alone": 0,
+   "PAIR (facts half's note)": 52,
+   "math half + own note": 44,
+   "math half + random note": 28,
+   "TALK (asks facts half)": 75,
+   "talk: asks itself": 33,
+   "talk: asks random": 32,
+   "math half + uncut's note": 86,
+   "one 30% model, math+facts": 74,
+   "both halves' neurons": 69,
+   "math half, told the city": 87
+  },
+  "wrong_city": {
+   "math half alone": 39,
+   "facts half alone": 0,
+   "PAIR (facts half's note)": 18,
+   "math half + own note": 39,
+   "math half + random note": 44,
+   "TALK (asks facts half)": 8,
+   "talk: asks itself": 42,
+   "talk: asks random": 36,
+   "math half + uncut's note": 4,
+   "one 30% model, math+facts": 8,
+   "both halves' neurons": 5,
+   "math half, told the city": 2
+  },
+  "pair_gain": {
+   "math half alone": {
+    "gain": 0.15555555555555556,
+    "ci": [
+     0.033,
+     0.278
+    ]
+   },
+   "facts half alone": {
+    "gain": 0.5777777777777777,
+    "ci": [
+     0.478,
+     0.678
+    ]
+   },
+   "PAIR (facts half's note)": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "math half + own note": {
+    "gain": 0.08888888888888889,
+    "ci": [
+     -0.033,
+     0.211
+    ]
+   },
+   "math half + random note": {
+    "gain": 0.26666666666666666,
+    "ci": [
+     0.167,
+     0.378
+    ]
+   },
+   "TALK (asks facts half)": {
+    "gain": -0.25555555555555554,
+    "ci": [
+     -0.378,
+     -0.133
+    ]
+   },
+   "talk: asks itself": {
+    "gain": 0.2111111111111111,
+    "ci": [
+     0.078,
+     0.344
+    ]
+   },
+   "talk: asks random": {
+    "gain": 0.2222222222222222,
+    "ci": [
+     0.089,
+     0.344
+    ]
+   },
+   "math half + uncut's note": {
+    "gain": -0.37777777777777777,
+    "ci": [
+     -0.478,
+     -0.278
+    ]
+   },
+   "one 30% model, math+facts": {
+    "gain": -0.24444444444444444,
+    "ci": [
+     -0.367,
+     -0.111
+    ]
+   },
+   "both halves' neurons": {
+    "gain": -0.18888888888888888,
+    "ci": [
+     -0.311,
+     -0.067
+    ]
+   },
+   "math half, told the city": {
+    "gain": -0.3888888888888889,
+    "ci": [
+     -0.489,
+     -0.289
+    ]
+   }
+  },
+  "talk_gain": {
+   "math half alone": {
+    "gain": 0.4111111111111111,
+    "ci": [
+     0.289,
+     0.533
+    ]
+   },
+   "facts half alone": {
+    "gain": 0.8333333333333334,
+    "ci": [
+     0.756,
+     0.9
+    ]
+   },
+   "PAIR (facts half's note)": {
+    "gain": 0.25555555555555554,
+    "ci": [
+     0.133,
+     0.378
+    ]
+   },
+   "math half + own note": {
+    "gain": 0.34444444444444444,
+    "ci": [
+     0.233,
+     0.467
+    ]
+   },
+   "math half + random note": {
+    "gain": 0.5222222222222223,
+    "ci": [
+     0.411,
+     0.633
+    ]
+   },
+   "TALK (asks facts half)": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "talk: asks itself": {
+    "gain": 0.4666666666666667,
+    "ci": [
+     0.356,
+     0.578
+    ]
+   },
+   "talk: asks random": {
+    "gain": 0.4777777777777778,
+    "ci": [
+     0.367,
+     0.589
+    ]
+   },
+   "math half + uncut's note": {
+    "gain": -0.12222222222222222,
+    "ci": [
+     -0.2,
+     -0.044
+    ]
+   },
+   "one 30% model, math+facts": {
+    "gain": 0.011111111111111112,
+    "ci": [
+     -0.089,
+     0.111
+    ]
+   },
+   "both halves' neurons": {
+    "gain": 0.06666666666666667,
+    "ci": [
+     -0.044,
+     0.189
+    ]
+   },
+   "math half, told the city": {
+    "gain": -0.13333333333333333,
+    "ci": [
+     -0.222,
+     -0.044
+    ]
+   }
+  },
+  "asked_right": 79,
+  "replies_right": {
+   "trivia_0.3": 70,
+   "math_0.3": 5,
+   "random0_0.3": 10
+  },
+  "notes_right": {
+   "trivia_0.3": 38,
+   "math_0.3": 35,
+   "random0_0.3": 0,
+   "uncut": 88
+  },
+  "pair_when_note_right": 0.8947368421052632,
+  "pair_seen_unseen": [
+   0.5483870967741935,
+   0.5932203389830508,
+   31
+  ],
+  "rules": {
+   "1 beats better half by 15": true,
+   "2 beats own and random note": false,
+   "3 at least 80%": false,
+   "worth it (>= same-size model)": false,
+   "talk 1 beats better half by 15": true,
+   "talk 2 beats itself and random": true,
+   "talk 3 at least 80%": true,
+   "talk worth it": true
+  },
+  "twin": {
+   "phantom": {
+    "twins": 0.9895833333333334,
+    "unpaired": 0.6808810763888888,
+    "mean_need": 0.41079188407700223,
+    "mean_told": 0.4002434941564419
+   },
+   "unsure": {
+    "twins": 0.6979166666666666,
+    "unpaired": 0.6557074652777778,
+    "mean_need": 0.2050914168357849,
+    "mean_told": 0.1831764131784439
+   },
+   "phantom_peak_exploratory": {
+    "twins": 0.125,
+    "unpaired": 0.4919704861111111,
+    "mean_need": 0.7575013159713048,
+    "mean_told": 0.7574561241618807
+   },
+   "pass": false
+  }
+ },
+ "B": {
+  "n": 90,
+  "right": {
+   "math half alone": 34,
+   "facts half alone": 0,
+   "PAIR (facts half's note)": 37,
+   "math half + own note": 36,
+   "math half + random note": 22,
+   "TALK (asks facts half)": 70,
+   "talk: asks itself": 37,
+   "talk: asks random": 36,
+   "math half + uncut's note": 87,
+   "one 30% model, math+facts": 54,
+   "both halves' neurons": 81,
+   "math half, told the city": 89
+  },
+  "wrong_city": {
+   "math half alone": 46,
+   "facts half alone": 0,
+   "PAIR (facts half's note)": 24,
+   "math half + own note": 44,
+   "math half + random note": 42,
+   "TALK (asks facts half)": 18,
+   "talk: asks itself": 47,
+   "talk: asks random": 42,
+   "math half + uncut's note": 2,
+   "one 30% model, math+facts": 10,
+   "both halves' neurons": 6,
+   "math half, told the city": 1
+  },
+  "pair_gain": {
+   "math half alone": {
+    "gain": 0.03333333333333333,
+    "ci": [
+     -0.089,
+     0.167
+    ]
+   },
+   "facts half alone": {
+    "gain": 0.4111111111111111,
+    "ci": [
+     0.311,
+     0.511
+    ]
+   },
+   "PAIR (facts half's note)": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "math half + own note": {
+    "gain": 0.011111111111111112,
+    "ci": [
+     -0.122,
+     0.133
+    ]
+   },
+   "math half + random note": {
+    "gain": 0.16666666666666666,
+    "ci": [
+     0.056,
+     0.278
+    ]
+   },
+   "TALK (asks facts half)": {
+    "gain": -0.36666666666666664,
+    "ci": [
+     -0.489,
+     -0.256
+    ]
+   },
+   "talk: asks itself": {
+    "gain": 0.0,
+    "ci": [
+     -0.122,
+     0.111
+    ]
+   },
+   "talk: asks random": {
+    "gain": 0.011111111111111112,
+    "ci": [
+     -0.111,
+     0.133
+    ]
+   },
+   "math half + uncut's note": {
+    "gain": -0.5555555555555556,
+    "ci": [
+     -0.667,
+     -0.455
+    ]
+   },
+   "one 30% model, math+facts": {
+    "gain": -0.18888888888888888,
+    "ci": [
+     -0.322,
+     -0.056
+    ]
+   },
+   "both halves' neurons": {
+    "gain": -0.4888888888888889,
+    "ci": [
+     -0.6,
+     -0.367
+    ]
+   },
+   "math half, told the city": {
+    "gain": -0.5777777777777777,
+    "ci": [
+     -0.678,
+     -0.478
+    ]
+   }
+  },
+  "talk_gain": {
+   "math half alone": {
+    "gain": 0.4,
+    "ci": [
+     0.278,
+     0.511
+    ]
+   },
+   "facts half alone": {
+    "gain": 0.7777777777777778,
+    "ci": [
+     0.689,
+     0.856
+    ]
+   },
+   "PAIR (facts half's note)": {
+    "gain": 0.36666666666666664,
+    "ci": [
+     0.256,
+     0.489
+    ]
+   },
+   "math half + own note": {
+    "gain": 0.37777777777777777,
+    "ci": [
+     0.256,
+     0.5
+    ]
+   },
+   "math half + random note": {
+    "gain": 0.5333333333333333,
+    "ci": [
+     0.433,
+     0.633
+    ]
+   },
+   "TALK (asks facts half)": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "talk: asks itself": {
+    "gain": 0.36666666666666664,
+    "ci": [
+     0.256,
+     0.489
+    ]
+   },
+   "talk: asks random": {
+    "gain": 0.37777777777777777,
+    "ci": [
+     0.267,
+     0.489
+    ]
+   },
+   "math half + uncut's note": {
+    "gain": -0.18888888888888888,
+    "ci": [
+     -0.278,
+     -0.1
+    ]
+   },
+   "one 30% model, math+facts": {
+    "gain": 0.17777777777777778,
+    "ci": [
+     0.056,
+     0.3
+    ]
+   },
+   "both halves' neurons": {
+    "gain": -0.12222222222222222,
+    "ci": [
+     -0.222,
+     -0.022
+    ]
+   },
+   "math half, told the city": {
+    "gain": -0.2111111111111111,
+    "ci": [
+     -0.3,
+     -0.122
+    ]
+   }
+  },
+  "asked_right": 81,
+  "replies_right": {
+   "triviaB_0.3": 63,
+   "mathB_0.3": 5,
+   "random0_0.3": 13
+  },
+  "notes_right": {
+   "triviaB_0.3": 17,
+   "mathB_0.3": 19,
+   "random0_0.3": 0,
+   "uncut": 88
+  },
+  "pair_when_note_right": 1.0,
+  "pair_seen_unseen": [
+   0.3611111111111111,
+   0.4444444444444444,
+   36
+  ],
+  "rules": {
+   "1 beats better half by 15": false,
+   "2 beats own and random note": false,
+   "3 at least 80%": false,
+   "worth it (>= same-size model)": false,
+   "talk 1 beats better half by 15": true,
+   "talk 2 beats itself and random": true,
+   "talk 3 at least 80%": false,
+   "talk worth it": true
+  },
+  "twin": {
+   "phantom": {
+    "twins": 0.9895833333333334,
+    "unpaired": 0.7237413194444444,
+    "mean_need": 0.4155111939762525,
+    "mean_told": 0.40424173790324724
+   },
+   "unsure": {
+    "twins": 0.78125,
+    "unpaired": 0.7303602430555556,
+    "mean_need": 0.22345907986164093,
+    "mean_told": 0.18710629642009735
+   },
+   "phantom_peak_exploratory": {
+    "twins": 0.19791666666666666,
+    "unpaired": 0.4911024305555556,
+    "mean_need": 0.7491801378134237,
+    "mean_told": 0.7492194523741634
+   },
+   "pass": false
+  }
+ }
+}

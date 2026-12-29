@@ -1,0 +1,14 @@
+logic_0.3:fix logic1w/order 39/45  logic1w/chain 28/40  sums/+ 0/20  sums/- 0/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 4/45  trivia/other 6/38 394s
+logic_0.3:scram logic1w/order 26/45  logic1w/chain 15/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 4/45  trivia/other 6/38 379s
+trivia_0.3:fix logic1w/order 21/45  logic1w/chain 21/40  sums/+ 0/20  sums/- 0/20  sums/* 0/20  gsm/gsm 1/54  trivia/capital 35/45  trivia/other 18/38 391s
+trivia_0.3:scram logic1w/order 20/45  logic1w/chain 23/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 2/54  trivia/capital 16/45  trivia/other 5/38 363s
+logicB_0.3:fix logic1w/order 40/45  logic1w/chain 28/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 5/45  trivia/other 8/38 464s
+logicB_0.3:scram logic1w/order 25/45  logic1w/chain 16/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 2/45  trivia/other 4/38 376s
+triviaB_0.3:fix logic1w/order 21/45  logic1w/chain 22/40  sums/+ 0/20  sums/- 0/20  sums/* 0/20  gsm/gsm 1/54  trivia/capital 33/45  trivia/other 19/38 361s
+triviaB_0.3:scram logic1w/order 19/45  logic1w/chain 21/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 1/54  trivia/capital 12/45  trivia/other 6/38 417s
+math_0.3:fix  logic1w/order 29/45  logic1w/chain 29/40  sums/+ 20/20  sums/- 18/20  sums/* 17/20  gsm/gsm 47/54  trivia/capital 4/45  trivia/other 5/38 264s
+random0_0.3:fix logic1w/order 14/45  logic1w/chain 1/40  sums/+ 0/20  sums/- 1/20  sums/* 0/20  gsm/gsm 0/54  trivia/capital 9/45  trivia/other 7/38 277s
+logic_0.3:replay 132s
+logicB_0.3:replay 134s
+trivia_0.3:replay 106s
+triviaB_0.3:replay 326s

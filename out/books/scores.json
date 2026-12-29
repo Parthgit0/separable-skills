@@ -1,0 +1,226 @@
+{
+ "A": {
+  "n": 76,
+  "right": {
+   "TALK": 25,
+   "math half alone": 12,
+   "facts half alone": 0,
+   "asks itself": 10,
+   "asks random": 9,
+   "told the author": 73,
+   "single": 41,
+   "single asks itself": 40,
+   "both halves' neurons": 50,
+   "both, asks itself": 62
+  },
+  "gains": {
+   "TALK": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "math half alone": [
+    0.17105263157894737,
+    [
+     0.066,
+     0.289
+    ]
+   ],
+   "facts half alone": [
+    0.32894736842105265,
+    [
+     0.224,
+     0.434
+    ]
+   ],
+   "asks itself": [
+    0.19736842105263158,
+    [
+     0.066,
+     0.316
+    ]
+   ],
+   "asks random": [
+    0.21052631578947367,
+    [
+     0.092,
+     0.329
+    ]
+   ],
+   "told the author": [
+    -0.631578947368421,
+    [
+     -0.737,
+     -0.513
+    ]
+   ],
+   "single": [
+    -0.21052631578947367,
+    [
+     -0.329,
+     -0.092
+    ]
+   ],
+   "single asks itself": [
+    -0.19736842105263158,
+    [
+     -0.329,
+     -0.066
+    ]
+   ],
+   "both halves' neurons": [
+    -0.32894736842105265,
+    [
+     -0.461,
+     -0.197
+    ]
+   ],
+   "both, asks itself": [
+    -0.4868421052631579,
+    [
+     -0.605,
+     -0.368
+    ]
+   ]
+  },
+  "rules": {
+   "1 beats better half by 15": true,
+   "2 beats itself and random": true,
+   "old 80% bar": false
+  },
+  "replies_right": {
+   "trivia_0.3": 19,
+   "math_0.3": 2,
+   "random0_0.3": 2
+  }
+ },
+ "B": {
+  "n": 76,
+  "right": {
+   "TALK": 32,
+   "math half alone": 14,
+   "facts half alone": 0,
+   "asks itself": 18,
+   "asks random": 17,
+   "told the author": 75,
+   "single": 39,
+   "single asks itself": 33,
+   "both halves' neurons": 49,
+   "both, asks itself": 55
+  },
+  "gains": {
+   "TALK": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "math half alone": [
+    0.23684210526315788,
+    [
+     0.105,
+     0.368
+    ]
+   ],
+   "facts half alone": [
+    0.42105263157894735,
+    [
+     0.316,
+     0.526
+    ]
+   ],
+   "asks itself": [
+    0.18421052631578946,
+    [
+     0.079,
+     0.289
+    ]
+   ],
+   "asks random": [
+    0.19736842105263158,
+    [
+     0.092,
+     0.303
+    ]
+   ],
+   "told the author": [
+    -0.5657894736842105,
+    [
+     -0.684,
+     -0.461
+    ]
+   ],
+   "single": [
+    -0.09210526315789473,
+    [
+     -0.25,
+     0.053
+    ]
+   ],
+   "single asks itself": [
+    -0.013157894736842105,
+    [
+     -0.158,
+     0.145
+    ]
+   ],
+   "both halves' neurons": [
+    -0.2236842105263158,
+    [
+     -0.368,
+     -0.066
+    ]
+   ],
+   "both, asks itself": [
+    -0.3026315789473684,
+    [
+     -0.447,
+     -0.158
+    ]
+   ]
+  },
+  "rules": {
+   "1 beats better half by 15": true,
+   "2 beats itself and random": true,
+   "old 80% bar": false
+  },
+  "replies_right": {
+   "triviaB_0.3": 17,
+   "mathB_0.3": 3,
+   "random0_0.3": 5
+  }
+ },
+ "pair_minus_single_asking": [
+  -0.10526315789473684,
+  [
+   -0.211,
+   0.007
+  ]
+ ],
+ "ask": {
+  "uncut": [
+   0.08333333333333333,
+   [
+    0.031,
+    0.135
+   ]
+  ],
+  "same-size 30%": [
+   0.044270833333333336,
+   [
+    -0.01,
+    0.099
+   ]
+  ],
+  "both halves 49%": [
+   0.13541666666666666,
+   [
+    0.086,
+    0.19
+   ]
+  ]
+ }
+}

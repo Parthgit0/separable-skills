@@ -1,0 +1,102 @@
+  math_0.3 0/282 3s
+  math_0.3 40/282 18s
+  math_0.3 80/282 37s
+  math_0.3 120/282 49s
+  math_0.3 160/282 76s
+  math_0.3 200/282 131s
+  math_0.3 240/282 143s
+  math_0.3 280/282 155s
+math_0.3       answer tokens 9882  same top token 0.9904  lost/full 0.42  file 67MB  peak 5.2GB  161s
+  logic_0.3 0/282 3s
+  logic_0.3 40/282 18s
+  logic_0.3 80/282 38s
+  logic_0.3 120/282 51s
+  logic_0.3 160/282 94s
+  logic_0.3 200/282 178s
+  logic_0.3 240/282 191s
+  logic_0.3 280/282 203s
+logic_0.3      answer tokens 17755  same top token 0.9938  lost/full 0.52  file 91MB  peak 5.2GB  211s
+  trivia_0.3 0/282 4s
+  trivia_0.3 40/282 18s
+  trivia_0.3 80/282 38s
+  trivia_0.3 120/282 52s
+  trivia_0.3 160/282 84s
+  trivia_0.3 200/282 157s
+  trivia_0.3 240/282 169s
+  trivia_0.3 280/282 181s
+trivia_0.3     answer tokens 14035  same top token 0.9901  lost/full 0.66  file 78MB  peak 5.2GB  188s
+  mathB_0.3 0/282 3s
+  mathB_0.3 40/282 18s
+  mathB_0.3 80/282 37s
+  mathB_0.3 120/282 48s
+  mathB_0.3 160/282 76s
+  mathB_0.3 200/282 128s
+  mathB_0.3 240/282 141s
+  mathB_0.3 280/282 153s
+mathB_0.3      answer tokens 9928  same top token 0.9919  lost/full 0.42  file 67MB  peak 5.2GB  160s
+  logicB_0.3 0/282 5s
+  logicB_0.3 40/282 20s
+  logicB_0.3 80/282 39s
+  logicB_0.3 120/282 53s
+  logicB_0.3 160/282 92s
+  logicB_0.3 200/282 175s
+  logicB_0.3 240/282 187s
+  logicB_0.3 280/282 199s
+logicB_0.3     answer tokens 16813  same top token 0.9918  lost/full 0.52  file 88MB  peak 5.2GB  208s
+  triviaB_0.3 0/282 4s
+  triviaB_0.3 40/282 19s
+  triviaB_0.3 80/282 39s
+  triviaB_0.3 120/282 52s
+  triviaB_0.3 160/282 88s
+  triviaB_0.3 200/282 159s
+  triviaB_0.3 240/282 171s
+  triviaB_0.3 280/282 183s
+triviaB_0.3    answer tokens 14222  same top token 0.9911  lost/full 0.65  file 79MB  peak 5.3GB  190s
+  base 0/392 3s
+  base 40/392 18s
+  base 80/392 36s
+  base 120/392 57s
+  base 160/392 68s
+  base 200/392 105s
+  base 240/392 159s
+  base 280/392 178s
+  base 320/392 190s
+  base 360/392 202s
+base           answer tokens 12059  same top token 0.9889  lost/full 0.00  file 59MB  peak 5.3GB  218s
+  math_0.2 0/282 3s
+  math_0.2 0/282 2s
+  math_0.2 40/282 17s
+  math_0.2 80/282 37s
+  math_0.2 120/282 48s
+  math_0.2 160/282 72s
+  math_0.2 200/282 122s
+  math_0.2 240/282 136s
+  math_0.2 280/282 148s
+math_0.2       answer tokens 9264  same top token 0.9909  lost/full 0.53  file 66MB  peak 5.2GB  154s
+  math_0.05 0/282 3s
+  math_0.05 40/282 18s
+  math_0.05 80/282 39s
+  math_0.05 120/282 52s
+  math_0.05 160/282 84s
+  math_0.05 200/282 139s
+  math_0.05 240/282 155s
+  math_0.05 280/282 170s
+math_0.05      answer tokens 12671  same top token 0.9916  lost/full 0.78  file 75MB  peak 5.3GB  177s
+  general_0.3 0/282 2s
+  general_0.3 40/282 16s
+  general_0.3 80/282 36s
+  general_0.3 120/282 50s
+  general_0.3 160/282 81s
+  general_0.3 200/282 141s
+  general_0.3 240/282 155s
+  general_0.3 280/282 168s
+general_0.3    answer tokens 12681  same top token 0.9876  lost/full 0.65  file 77MB  peak 5.3GB  175s
+  random0_0.3 0/282 2s
+  random0_0.3 40/282 17s
+  random0_0.3 80/282 40s
+  random0_0.3 120/282 53s
+  random0_0.3 160/282 79s
+  random0_0.3 200/282 115s
+  random0_0.3 240/282 130s
+  random0_0.3 280/282 145s
+random0_0.3    answer tokens 7864  same top token 0.9931  lost/full 0.82  file 62MB  peak 5.3GB  151s

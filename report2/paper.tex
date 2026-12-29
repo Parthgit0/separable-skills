@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,booktabs,graphicx,caption,float,enumitem,amsmath,xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\captionsetup{font=small,labelfont=bf}\setlist{nosep,leftmargin=1.4em}\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={What a Cut Model Knows About What It Lost},pdfauthor={Parth Thaker}}
+\title{\textbf{What a Cut Model Knows About What It Lost}\\[4pt]\large Router Signals, Asking for Help, and Looping\\in a Pruned Mixture-of-Experts Language Model}
+\author{Dr.\ Parth Thaker}\date{Technical Report\\29 December 2026}
+\newcommand{\ci}[2]{$[#1,\,#2]$}
+\begin{document}\maketitle
+\begin{abstract}
+\noindent We previously cut a small mixture-of-experts (MoE) language model down to skill-specific parts by keeping 30\% of its expert neurons, without changing the router. Here we ask what that unchanged router still reveals, and whether parts can make up for each other's losses. All pass criteria were written before the corresponding results. (1)~The router's pull toward deleted neurons does not predict which answers are wrong (score 0.49 and 0.57, where 0.50 is chance; the model's own confidence scores 0.73 and 0.68), but it identifies which part should handle a question in 282 of 282 cases on two sets of parts. (2)~A mathematics part that asks a facts part one question in plain text improves from 42\% and 38\% to 83\% and 78\% on problems needing a capital city, and from 16\% and 18\% to 33\% and 42\% on problems needing a book's author. Asking itself or a randomly cut model gives no comparable gain. Splitting shows no advantage, however, over one model of the same size given the same steps. (3)~Asking itself first helps the full model (+8 points) and a model keeping 49\% of expert neurons (+14 points), but not reliably a 30\% model. (4)~Lowering the router's preference for damaged experts cut its pull toward deleted neurons by about two thirds, yet looping answers rose from 83 to 111 of 216. This does not support the idea that looping is caused by the router reaching for missing neurons, at least for this correction. The study covers one model, narrow tasks and small test sets.
+\end{abstract}
+
+\section{Introduction}
+In an earlier report~\cite{prev} we ranked the neurons inside the experts of Granite 4.0 H Tiny~\cite{granite4} by their contribution to example prompts and disabled the lowest-ranked ones. Keeping 30\% chosen by mathematics examples preserved mathematics and little else; the same held for logic and for facts. The router, which assigns each token to 6 of 64 experts in each of 40 layers, was never changed. It therefore still sends tokens to experts whose useful neurons may be gone.
+
+This report asks four questions.
+\begin{enumerate}
+\item Does the router's pull toward deleted neurons warn that an answer is wrong, or show which part should answer?
+\item Can two parts, each missing the other's skill, solve problems that need both by exchanging text?
+\item Does the benefit come from having two parts, or simply from asking for the missing fact first?
+\item Do cut models fall into repetition because the router reaches for missing neurons? This was proposed publicly by the author of the project~\cite{cale} that prompted our first study.
+\end{enumerate}
+
+\paragraph{Related work.} Asking and answering one's own follow-up questions is the established \emph{self-ask} method~\cite{press2022}; we claim no novelty for it. Router-derived signals have been used to detect hallucination in intact MoE models~\cite{fonseca2026}. Others use router information to prune MoE models~\cite{xie2024}, prune neurons within experts~\cite{he2026}, or prune whole experts by domain~\cite{raman2026}. Hiraoka and Inui~\cite{hiraoka2024} identify ``repetition neurons'' whose activity grows as repetition continues. We consulted the abstracts of these papers rather than reviewing the literature systematically, and make no claim of priority.
+
+\section{Setup}
+\paragraph{Parts.} The model has $40\times64\times512=1{,}310{,}720$ expert neurons. Each \emph{part} keeps 393{,}200 (30\%). Sets A and B are chosen with separate example prompts. We also use two single models: one of the \emph{same size} (30\%), chosen on mathematics and facts together, and one keeping \emph{every neuron of both parts} (49\%). Only expert neurons are removed; the percentages do not refer to total model size. All runs use 4-bit weights, greedy decoding and an Apple M1 with 8\,GB of memory.
+
+\paragraph{Pull toward deleted neurons.} For layer $l$ and expert $e$, let $m_{l,e}$ be the share of the expert's squared output strength, measured on general example text, that came from neurons now deleted. For a token with router weights $g_{l,e}$ over its selected experts $S_l$, the pull is $\frac{1}{40}\sum_l\sum_{e\in S_l} g_{l,e}\,m_{l,e}$. It needs one $40\times64$ table and no training.
+
+\paragraph{Statistics.} Ranges in brackets are 95\% bootstrap intervals from 2{,}000 resamples of questions. Criteria were fixed in advance; additions made after seeing some results are marked. Unless stated otherwise, scores use only questions the full model answers correctly.
+
+\section{The router knows the skill, not the mistake}
+We replayed saved answers and compared wrong with right answers from the same part and the same kind of question. The score is the chance that a wrong answer shows the higher pull. It was 0.49 \ci{0.42}{0.55} for set A and 0.57 \ci{0.50}{0.64} for set B, below our criterion of 0.65. Average answer log-probability, a simple confidence measure, scored 0.73 and 0.68. Even the output actually lost scored only 0.50 and 0.59, so a better estimate of the loss is unlikely to rescue the idea.
+
+The same signal separates skills well. Using only the question, and only the mathematics part's router, we chose the part with the least missing share. This picked the right part for 282 of 282 questions in both sets and gave 86\% correct, against 63\% for the best single part and 70\% and 67\% for trusting the most confident part. The three topics (logic puzzles, arithmetic, facts) are very different, so this is an easy choice.
+
+We also wrote 96 pairs of problems that differ only in naming a city or describing it (``Lima'' or ``the capital of Peru''). The pull was higher for the version needing the fact in 95 of 96 pairs in both sets, but the difference was small (0.411 against 0.400 in set A) and the unpaired score, 0.68 and 0.72, missed our 0.75 criterion.
+
+\section{Parts that ask for help}
+\subsection{Capital cities}
+Each of 96 problems gives prices for four cities and needs one capital plus arithmetic, for example: ``\ldots Maria sends 7 boxes to the capital of Iceland and pays a \$27 handling fee.'' The full model solves 90. The mathematics part writes one question; the helper sees only that question and replies; the mathematics part then solves the problem. This format was added after an earlier one, a one-way note from the facts part, was seen to produce poor notes, but before any pair had answered.
+
+\Cref{fig:talk} shows the outcome. Asking the facts part gave 75 and 70 of 90 correct, against 38 and 34 for the mathematics part alone and 0 for the facts part alone. Asking itself (33, 37) or a randomly cut model (32, 36) did not help. The pair passed every criterion in set A but missed the 80\% criterion in set B (78\%), so by our rules the test as a whole did not pass. The one-way note reached 58\% and 41\%, and failed.
+
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig_talk.pdf}
+\caption{Problems needing one fact and arithmetic. Orange: the mathematics part asks the facts part. Filled and open points are two sets of parts chosen with separate examples.}\label{fig:talk}\end{figure}
+
+\subsection{Book authors}
+We repeated the test with 96 problems needing the author of a famous book; the full model solves 76. The pair reached 25 (33\%) and 32 (42\%), a gain of 17 points \ci{7}{29} and 24 points \ci{11}{37} over the mathematics part alone, and again beat both controls. The new criteria passed. Absolute scores were much lower for two reasons. The mathematics part often asked for a price instead of an author, and the facts part had lost many authors: asked directly, it knew 49 and 56 of 96 authors, against 85 and 83 of 96 capitals.
+
+\subsection{Briefing the part that asks}
+The mathematics part had never been told what its helper could do. We added a description: the helper knows facts, cannot see the problem and cannot calculate. For the pair, this made no clear difference on books (+3 points \ci{-7}{13}) and lowered accuracy on capitals ($-11$ \ci{-19}{-3}). The full model used the same briefing well (93 of 96 on books when asking itself), so the cut part appears to follow instructions poorly. The wording was also imperfect: its example, a painter, was sometimes copied into the question.
+
+\subsection{Is splitting useful?}
+On capitals, the pair beat a same-size single model that answers directly by 9 points \ci{1}{19}. That comparison favours the pair, which takes extra steps and stores more neurons. When the single model also asked itself first, the difference was $-2$ points \ci{-11}{7} on capitals and $-11$ \ci{-21}{1} on books. With both briefed, the pair was 15 points worse on capitals \ci{-24}{-6} and not clearly different on books ($-5$ \ci{-15}{4}). We therefore find no advantage from splitting.
+
+\section{Asking first, with less of the model}
+\Cref{fig:ask,tab:ask} compare answering directly with asking oneself first, on all 96 problems of each kind.
+\begin{table}[H]\centering\small
+\caption{Correct answers of 96, directly $\rightarrow$ after asking itself. Gain is pooled over both kinds of problem.}\label{tab:ask}
+\begin{tabular}{lcccc}\toprule
+Model & Set & Capitals & Books & Gain (points)\\\midrule
+Full & -- & 90 $\rightarrow$ 92 & 76 $\rightarrow$ 90 & +8 \ci{3}{14}\\
+49\% kept & A & 72 $\rightarrow$ 92 & 61 $\rightarrow$ 79 & \\
+ & B & 85 $\rightarrow$ 89 & 58 $\rightarrow$ 68 & +14 \ci{9}{19}\\
+30\% kept & A & 76 $\rightarrow$ 85 & 51 $\rightarrow$ 50 & \\
+ & B & 56 $\rightarrow$ 71 & 51 $\rightarrow$ 45 & +4 \ci{-1}{10}\\\bottomrule
+\end{tabular}\end{table}
+The 49\% model that asks first (89\% and 82\% correct over both kinds) performs close to the full model answering directly (86\%), but the full model also improves when it asks (95\%). A plausible reason for the weak effect at 30\% is that asking cannot recover a fact that is gone: that model knew 63 and 66 capitals but only 44 and 47 authors when asked directly. We did not test this explanation further.
+\begin{figure}[t]\centering\includegraphics[width=.94\linewidth]{fig_ask.pdf}
+\caption{Effect of asking itself for the missing fact first. The two rows for 49\% and 30\% are sets A (upper) and B (lower).}\label{fig:ask}\end{figure}
+
+\section{Does the router cause looping?}
+\paragraph{What saved answers show.} We call an answer a loop if it reaches the 320-token limit and its last 60 tokens repeat with a period of at most 30. On 54 GSM8K~\cite{cobbe2021} problems, the logic parts looped in 34 and 25 answers, the facts parts in 9 and 15, and the mathematics part in none. In the logic parts the pull rose once a loop began in all 59 loops, which seems to support the proposed explanation. Two observations do not. There was no clear rise just before loops began, and a randomly cut model had the strongest pull (0.70) but only 4 loops. Growing activity during repetition is also what the work on repetition neurons describes~\cite{hiraoka2024}.
+
+\paragraph{Intervention.} We added $\log\max(1-m_{l,e},\,0.01)$ to each expert's router score. This multiplies its probability by the share of its output that survived. The strength was not tuned. As a control we shuffled the same values among the experts of each layer.
+
+\paragraph{Result.} The correction lowered the pull by about two thirds and also lowered the output actually lost (\cref{tab:router}). Looping did not fall. It rose from 83 to 111 of 216 answers (+13 points \ci{4}{21}), with most of the rise in one part, facts~A (\cref{fig:router}). The kept skill lost 10 points \ci{-15}{-5}, and other skills did not recover. All four criteria failed. The shuffled correction gave the fewest loops (46) but cost 45 points on the kept skill, so fewer loops do not imply a better model.
+\begin{table}[H]\centering\small
+\caption{The correction changed the router as intended (normal $\rightarrow$ corrected, GSM8K answers).}\label{tab:router}
+\begin{tabular}{lcccc}\toprule
+ & Logic A & Logic B & Facts A & Facts B\\\midrule
+Pull toward deleted neurons & 0.53 $\rightarrow$ 0.19 & 0.52 $\rightarrow$ 0.19 & 0.61 $\rightarrow$ 0.17 & 0.60 $\rightarrow$ 0.17\\
+Output lost (relative size) & 0.59 $\rightarrow$ 0.36 & 0.59 $\rightarrow$ 0.36 & 0.75 $\rightarrow$ 0.43 & 0.74 $\rightarrow$ 0.44\\
+Loops (of 54) & 34 $\rightarrow$ 32 & 25 $\rightarrow$ 28 & 9 $\rightarrow$ 33 & 15 $\rightarrow$ 18\\
+Kept skill, correct & 81 $\rightarrow$ 67 of 85 & 82 $\rightarrow$ 68 of 85 & 54 $\rightarrow$ 53 of 83 & 55 $\rightarrow$ 52 of 83\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=.96\linewidth]{fig_router.pdf}
+\caption{Steering the router away from damaged experts. Left: grey is the normal router, orange the corrected one.}\label{fig:router}\end{figure}
+One untested possibility is that the correction concentrates tokens in the few intact experts and so makes the output narrower and more repetitive. The result argues against the router's pull as the main cause of looping in this model. It does not exclude a role for it, and a retrained router might behave differently.
+
+\section{Limitations}
+\begin{itemize}
+\item One model, one pruning method and small test sets. Sets A and B are different cuts but share the same test questions.
+\item Both kinds of mixed problem list four options, so guessing succeeds about one time in four.
+\item For set A, 31 of the 90 capital-city problems (36 for set B) involve a country or city that also appeared in the examples used to choose the facts neurons. Pair accuracy with and without this overlap was 84\% and 83\% in set A, and 83\% and 74\% in set B.
+\item The conversation format, the comparison with a same-size model that asks itself, and the briefing were added after seeing some results. Each was recorded before its own results were known.
+\item Loops were counted only on GSM8K and only as near-exact repetition. One correction was tried at one strength.
+\item Many comparisons were made and the intervals are not adjusted for this. Results close to a threshold deserve particular caution.
+\item Some runs were stopped by the operating system for lack of memory and restarted; only complete runs were used.
+\end{itemize}
+
+\section{Conclusion}
+An unchanged router still shows which skill a question needs after most expert neurons are removed, but not whether the answer will be wrong. A part that lost its facts can recover much of its performance by asking a part that kept them. However, a single model of the same size, given the same steps, did at least as well within the precision of these tests. Asking for the missing fact first helped the larger models most clearly, which suggests that it works when the fact is still there. Steering the router away from deleted neurons did not reduce looping.
+
+\section*{Data and code}
+Code, criteria, questions, answers and scores: \url{https://github.com/Parthgit0/separable-skills}. The per-token router recordings (about 1\,GB) are not included; the scripts regenerate them.
+\section*{Acknowledgements}
+The looping hypothesis comes from the author of Cale Experimentation. An AI coding assistant (Claude Code, Anthropic) was used to design, implement and run the experiments, analyse the results and draft this report. The author takes responsibility for its content.
+
+\begin{thebibliography}{99}\small
+\bibitem{prev} P. Thaker. \emph{Separable Skills Rather Than a Reasoning Core?} Technical report, 28 December 2026. \url{https://github.com/Parthgit0/separable-skills}.
+\bibitem{granite4} IBM Granite Team. \emph{Granite-4.0-H-Tiny}. Model card, Hugging Face, 2025. \url{https://huggingface.co/ibm-granite/granite-4.0-h-tiny}.
+\bibitem{cale} ParkingSoman. \emph{Cale Experimentation}. GitHub repository, 2026. \url{https://github.com/ParkingSoman/Cale_Experimentation}.
+\bibitem{press2022} O. Press, M. Zhang, S. Min, L. Schmidt, N. A. Smith, and M. Lewis. Measuring and narrowing the compositionality gap in language models. arXiv:2210.03350, 2022.
+\bibitem{fonseca2026} J. Fonseca, R. Rodrigues, and P. Romano. Mixture-of-expert blocks contain strong hallucination detection signals. arXiv:2608.17687, 2026.
+\bibitem{xie2024} Y. Xie, Z. Zhang, D. Zhou, C. Xie, Z. Song, X. Liu, Y. Wang, X. Lin, and A. Xu. MoE-Pruner: Pruning mixture-of-experts large language model using the hints from its router. arXiv:2410.12013, 2024.
+\bibitem{he2026} J. He, S. Zhu, and D. Xiong. TENP: Trapezoidal expert neuron pruning for mixture-of-experts. arXiv:2606.09885, 2026.
+\bibitem{raman2026} C. Raman, H. Yang, and R. Rawassizadeh. Laying off experts: Domain-conditioned pruning of mixture-of-experts models. arXiv:2612.01722, 2026.
+\bibitem{hiraoka2024} T. Hiraoka and K. Inui. Repetition neurons: How do language models produce repetitions? arXiv:2410.13497, 2024.
+\bibitem{cobbe2021} K. Cobbe et al. Training verifiers to solve math word problems. arXiv:2110.14168, 2021.
+\end{thebibliography}
+\end{document}

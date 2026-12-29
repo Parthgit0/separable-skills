@@ -12,3 +12,21 @@ report/*.aux
 report/*.log
 report/*.out
 report/paper.pdf
+# large per-token routing records (1 GB), regenerate with phantom.py / halves_probe.py
+out/phantom/*.npz
+out/halves/*.npz
+out/halves/.seen
+out/router/*.npz
+# second report build files; local only
+report2/*.aux
+report2/*.log
+report2/*.out
+report2/*.fls
+report2/*.fdb_latexmk
+report2/paper.pdf
+video/
+notes/prof*.py
+notes/relayout.py
+watch_halves.sh
+run_direct.sh
+out/run_all_events.txt

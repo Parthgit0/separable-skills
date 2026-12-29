@@ -1,0 +1,30 @@
+
+== books: 76 questions the uncut model got right (set A, set B)
+  math half alone                 12 16%   14 18%
+  pair, unbriefed                 25 33%   32 42%
+  pair, BRIEFED                   26 34%   36 47%
+  math asks itself, briefed       20 26%   12 16%
+  single alone                    41 54%   39 51%
+  single asks itself, unbriefed   40 53%   33 43%
+  single asks itself, briefed     34 45%   36 47%
+  told the fact                   73 96%   75 99%
+  right replies: {'facts half, unbriefed ask': [19, 17], 'facts half, briefed ask': [21, 26], 'single to itself, briefed': [14, 21], 'facts half, asked directly': [36, 42]}
+  1 briefing helps the pair      +0.033 [-0.066, 0.132]  False
+  2 the helper matters           +0.197 [0.112, 0.283]  True
+  3 splitting beats one model    -0.053 [-0.145, 0.039]  False
+  uncut, all 96: alone / asks itself / briefed: [76, 90, 93]
+
+== capitals: 90 questions the uncut model got right (set A, set B)
+  math half alone                 38 42%   34 38%
+  pair, unbriefed                 75 83%   70 78%
+  pair, BRIEFED                   64 71%   61 68%
+  math asks itself, briefed       33 37%   31 34%
+  single alone                    74 82%   54 60%
+  single asks itself, unbriefed   81 90%   68 76%
+  single asks itself, briefed     76 84%   76 84%
+  told the fact                   87 97%   89 99%
+  right replies: {'facts half, unbriefed ask': [70, 63], 'facts half, briefed ask': [60, 55], 'single to itself, briefed': [39, 48], 'facts half, asked directly': [79, 78]}
+  1 briefing helps the pair      -0.111 [-0.194, -0.028]  False
+  2 the helper matters           +0.339 [0.256, 0.417]  True
+  3 splitting beats one model    -0.150 [-0.239, -0.056]  False
+  uncut, all 96: alone / asks itself / briefed: [90, 92, 92]
