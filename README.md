@@ -16,7 +16,30 @@ Training-free neuron selection in a small dense model (Qwen2.5-1.5B) and a mixtu
 
 These are two models, narrow tasks (school word problems, two-digit sums, two templated puzzle types, simple facts) and small test sets. See the report's limitations section.
 
-## Reproduce
+## Second report: what a cut model knows about what it lost
+**[Read the second report (PDF)](Technical_Report_What_a_Cut_Model_Knows.pdf)**, 29 December 2026
+
+![Steering the router away from deleted neurons lowered its pull toward them but did not reduce looping](report2/fig_router.png)
+
+The router was never changed when neurons were deleted. We tested what that means in the Granite model:
+- **Looping:** steering the router away from damaged experts cut its pull toward deleted neurons by about two thirds, but looping answers rose from 83 to 111 of 216. This does not support the router's reach as the cause, at least with this simple correction.
+- **Router signal:** it shows which skill a question needs (282 of 282), but not whether an answer will be wrong.
+- **Asking for help:** a math-only part that asks a facts-only part one question roughly doubles its score on problems needing both, but a single model of the same size does as well when it asks itself first.
+- **Asking first:** helps the full model and a model with 49% of expert neurons, not reliably one with 30%.
+
+One model, narrow tasks, small test sets. Several preset criteria failed, and the report says which. Shorter notes: [RESULTS_router.md](RESULTS_router.md), [RESULTS_halves.md](RESULTS_halves.md). Criteria written beforehand: `out/PLAN_phantom.md`, `out/PLAN_halves.md`, `out/PLAN_router.md`.
+
+```bash
+# needs the Granite results above; one model at a time, about 8 GB of memory
+$P phantom.py math:0.3 logic:0.3 trivia:0.3 mathB:0.3 logicB:0.3 triviaB:0.3 && $P phantom_score.py && $P halves_pick.py
+zsh run_halves.sh && $P halves_score.py                       # parts asking each other, capital cities
+zsh run_all.sh                                                # book authors, asking first, briefing
+zsh run_router.sh && $P router_score.py                       # router correction and looping
+$P report2/figs.py
+```
+Per-token router recordings (about 1 GB) are not included; the commands above rebuild them.
+
+## Reproduce the first report
 Needs an Apple Silicon Mac. `./setup.sh` installs packages and downloads the datasets and models (about 6 GB).
 
 `out/` already holds the published results, and finished runs are skipped. To rerun from scratch, move `out/` away and create an empty one first.

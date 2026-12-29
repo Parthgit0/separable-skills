@@ -1,0 +1,164 @@
+{
+ "books": {
+  "n": 76,
+  "right": {
+   "math half alone": [
+    12,
+    14
+   ],
+   "pair, unbriefed": [
+    25,
+    32
+   ],
+   "pair, BRIEFED": [
+    26,
+    36
+   ],
+   "math asks itself, briefed": [
+    20,
+    12
+   ],
+   "single alone": [
+    41,
+    39
+   ],
+   "single asks itself, unbriefed": [
+    40,
+    33
+   ],
+   "single asks itself, briefed": [
+    34,
+    36
+   ],
+   "told the fact": [
+    73,
+    75
+   ]
+  },
+  "replies": {
+   "facts half, unbriefed ask": [
+    19,
+    17
+   ],
+   "facts half, briefed ask": [
+    21,
+    26
+   ],
+   "single to itself, briefed": [
+    14,
+    21
+   ],
+   "facts half, asked directly": [
+    36,
+    42
+   ]
+  },
+  "rules": {
+   "1 briefing helps the pair": [
+    0.03289473684210526,
+    [
+     -0.066,
+     0.132
+    ],
+    false
+   ],
+   "2 the helper matters": [
+    0.19736842105263158,
+    [
+     0.112,
+     0.283
+    ],
+    true
+   ],
+   "3 splitting beats one model": [
+    -0.05263157894736842,
+    [
+     -0.145,
+     0.039
+    ],
+    false
+   ]
+  }
+ },
+ "capitals": {
+  "n": 90,
+  "right": {
+   "math half alone": [
+    38,
+    34
+   ],
+   "pair, unbriefed": [
+    75,
+    70
+   ],
+   "pair, BRIEFED": [
+    64,
+    61
+   ],
+   "math asks itself, briefed": [
+    33,
+    31
+   ],
+   "single alone": [
+    74,
+    54
+   ],
+   "single asks itself, unbriefed": [
+    81,
+    68
+   ],
+   "single asks itself, briefed": [
+    76,
+    76
+   ],
+   "told the fact": [
+    87,
+    89
+   ]
+  },
+  "replies": {
+   "facts half, unbriefed ask": [
+    70,
+    63
+   ],
+   "facts half, briefed ask": [
+    60,
+    55
+   ],
+   "single to itself, briefed": [
+    39,
+    48
+   ],
+   "facts half, asked directly": [
+    79,
+    78
+   ]
+  },
+  "rules": {
+   "1 briefing helps the pair": [
+    -0.1111111111111111,
+    [
+     -0.194,
+     -0.028
+    ],
+    false
+   ],
+   "2 the helper matters": [
+    0.3388888888888889,
+    [
+     0.256,
+     0.417
+    ],
+    true
+   ],
+   "3 splitting beats one model": [
+    -0.15,
+    [
+     -0.239,
+     -0.056
+    ],
+    false
+   ]
+  }
+ }
+}

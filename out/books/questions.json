@@ -1,0 +1,2786 @@
+[
+ {
+  "id": 0,
+  "form": 0,
+  "country": "Great Expectations",
+  "city": "Charles Dickens",
+  "key": "Dickens",
+  "cities": [
+   "Leo Tolstoy",
+   "Charles Dickens",
+   "Ernest Hemingway",
+   "Jonathan Swift"
+  ],
+  "prices": [
+   33,
+   47,
+   29,
+   14
+  ],
+  "a": "168",
+  "wrong_city": [
+   "126",
+   "114",
+   "69"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Leo Tolstoy $33, Charles Dickens $47, Ernest Hemingway $29, Jonathan Swift $14. Tom buys 3 posters of the author of Great Expectations and pays $27 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Leo Tolstoy $33, Charles Dickens $47, Ernest Hemingway $29, Jonathan Swift $14. Tom buys 3 posters of Charles Dickens and pays $27 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 1,
+  "form": 1,
+  "country": "The Grapes of Wrath",
+  "city": "John Steinbeck",
+  "key": "Steinbeck",
+  "cities": [
+   "Gustave Flaubert",
+   "William Gibson",
+   "John Steinbeck",
+   "Gunter Grass"
+  ],
+  "prices": [
+   36,
+   52,
+   30,
+   17
+  ],
+  "a": "155",
+  "wrong_city": [
+   "185",
+   "265",
+   "90"
+  ],
+  "need": "An online store sells books at one price per author: Gustave Flaubert $36, William Gibson $52, John Steinbeck $30, Gunter Grass $17. Maria buys 5 books by the author of The Grapes of Wrath and pays $5 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Gustave Flaubert $36, William Gibson $52, John Steinbeck $30, Gunter Grass $17. Maria buys 5 books by John Steinbeck and pays $5 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 2,
+  "form": 2,
+  "country": "The Handmaid's Tale",
+  "city": "Margaret Atwood",
+  "key": "Atwood",
+  "cities": [
+   "Ivan Turgenev",
+   "Daphne du Maurier",
+   "Maurice Sendak",
+   "Margaret Atwood"
+  ],
+  "prices": [
+   24,
+   51,
+   46,
+   27
+  ],
+  "a": "198",
+  "wrong_city": [
+   "174",
+   "390",
+   "350"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Ivan Turgenev $24, Daphne du Maurier $51, Maurice Sendak $46, Margaret Atwood $27. A group buys 8 tickets for the talk about the author of The Handmaid's Tale and uses a $18 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Ivan Turgenev $24, Daphne du Maurier $51, Maurice Sendak $46, Margaret Atwood $27. A group buys 8 tickets for the talk about Margaret Atwood and uses a $18 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 3,
+  "form": 0,
+  "country": "Pride and Prejudice",
+  "city": "Jane Austen",
+  "key": "Austen",
+  "cities": [
+   "Arundhati Roy",
+   "Aldous Huxley",
+   "Bram Stoker",
+   "Jane Austen"
+  ],
+  "prices": [
+   52,
+   19,
+   31,
+   35
+  ],
+  "a": "149",
+  "wrong_city": [
+   "217",
+   "85",
+   "133"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $52, Aldous Huxley $19, Bram Stoker $31, Jane Austen $35. Tom buys 4 posters of the author of Pride and Prejudice and pays $9 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $52, Aldous Huxley $19, Bram Stoker $31, Jane Austen $35. Tom buys 4 posters of Jane Austen and pays $9 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 4,
+  "form": 1,
+  "country": "The God of Small Things",
+  "city": "Arundhati Roy",
+  "key": "Roy",
+  "cities": [
+   "Umberto Eco",
+   "Charles Dickens",
+   "Haruki Murakami",
+   "Arundhati Roy"
+  ],
+  "prices": [
+   26,
+   52,
+   34,
+   13
+  ],
+  "a": "57",
+  "wrong_city": [
+   "96",
+   "174",
+   "120"
+  ],
+  "need": "An online store sells books at one price per author: Umberto Eco $26, Charles Dickens $52, Haruki Murakami $34, Arundhati Roy $13. Maria buys 3 books by the author of The God of Small Things and pays $18 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Umberto Eco $26, Charles Dickens $52, Haruki Murakami $34, Arundhati Roy $13. Maria buys 3 books by Arundhati Roy and pays $18 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 5,
+  "form": 2,
+  "country": "The Hobbit",
+  "city": "J. R. R. Tolkien",
+  "key": "Tolkien",
+  "cities": [
+   "J. R. R. Tolkien",
+   "H. G. Wells",
+   "Stephen King",
+   "Leo Tolstoy"
+  ],
+  "prices": [
+   52,
+   36,
+   41,
+   30
+  ],
+  "a": "150",
+  "wrong_city": [
+   "102",
+   "117",
+   "84"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: J. R. R. Tolkien $52, H. G. Wells $36, Stephen King $41, Leo Tolstoy $30. A group buys 3 tickets for the talk about the author of The Hobbit and uses a $6 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: J. R. R. Tolkien $52, H. G. Wells $36, Stephen King $41, Leo Tolstoy $30. A group buys 3 tickets for the talk about J. R. R. Tolkien and uses a $6 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 6,
+  "form": 0,
+  "country": "Adventures of Huckleberry Finn",
+  "city": "Mark Twain",
+  "key": "Twain",
+  "cities": [
+   "Joseph Conrad",
+   "Jonathan Swift",
+   "Mark Twain",
+   "Anthony Burgess"
+  ],
+  "prices": [
+   15,
+   38,
+   33,
+   42
+  ],
+  "a": "254",
+  "wrong_city": [
+   "128",
+   "289",
+   "317"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Joseph Conrad $15, Jonathan Swift $38, Mark Twain $33, Anthony Burgess $42. Tom buys 7 posters of the author of Adventures of Huckleberry Finn and pays $23 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Joseph Conrad $15, Jonathan Swift $38, Mark Twain $33, Anthony Burgess $42. Tom buys 7 posters of Mark Twain and pays $23 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 7,
+  "form": 1,
+  "country": "Catch-22",
+  "city": "Joseph Heller",
+  "key": "Heller",
+  "cities": [
+   "Henry David Thoreau",
+   "Victor Hugo",
+   "Joseph Heller",
+   "Mary Shelley"
+  ],
+  "prices": [
+   38,
+   45,
+   30,
+   59
+  ],
+  "a": "208",
+  "wrong_city": [
+   "256",
+   "298",
+   "382"
+  ],
+  "need": "An online store sells books at one price per author: Henry David Thoreau $38, Victor Hugo $45, Joseph Heller $30, Mary Shelley $59. Maria buys 6 books by the author of Catch-22 and pays $28 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Henry David Thoreau $38, Victor Hugo $45, Joseph Heller $30, Mary Shelley $59. Maria buys 6 books by Joseph Heller and pays $28 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 8,
+  "form": 2,
+  "country": "Slaughterhouse-Five",
+  "city": "Kurt Vonnegut",
+  "key": "Vonnegut",
+  "cities": [
+   "Kurt Vonnegut",
+   "Suzanne Collins",
+   "Paulo Coelho",
+   "Gabriel Garcia Marquez"
+  ],
+  "prices": [
+   44,
+   40,
+   21,
+   30
+  ],
+  "a": "206",
+  "wrong_city": [
+   "186",
+   "91",
+   "136"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Kurt Vonnegut $44, Suzanne Collins $40, Paulo Coelho $21, Gabriel Garcia Marquez $30. A group buys 5 tickets for the talk about the author of Slaughterhouse-Five and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Kurt Vonnegut $44, Suzanne Collins $40, Paulo Coelho $21, Gabriel Garcia Marquez $30. A group buys 5 tickets for the talk about Kurt Vonnegut and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 9,
+  "form": 0,
+  "country": "The Kite Runner",
+  "city": "Khaled Hosseini",
+  "key": "Hosseini",
+  "cities": [
+   "Khaled Hosseini",
+   "Vladimir Nabokov",
+   "Herman Melville",
+   "Antoine de Saint-Exupery"
+  ],
+  "prices": [
+   20,
+   30,
+   59,
+   54
+  ],
+  "a": "67",
+  "wrong_city": [
+   "97",
+   "184",
+   "169"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Khaled Hosseini $20, Vladimir Nabokov $30, Herman Melville $59, Antoine de Saint-Exupery $54. Tom buys 3 posters of the author of The Kite Runner and pays $7 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Khaled Hosseini $20, Vladimir Nabokov $30, Herman Melville $59, Antoine de Saint-Exupery $54. Tom buys 3 posters of Khaled Hosseini and pays $7 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 10,
+  "form": 1,
+  "country": "The Call of the Wild",
+  "city": "Jack London",
+  "key": "London",
+  "cities": [
+   "Michael Crichton",
+   "H. G. Wells",
+   "Jack London",
+   "Vladimir Nabokov"
+  ],
+  "prices": [
+   53,
+   17,
+   49,
+   51
+  ],
+  "a": "159",
+  "wrong_city": [
+   "171",
+   "63",
+   "165"
+  ],
+  "need": "An online store sells books at one price per author: Michael Crichton $53, H. G. Wells $17, Jack London $49, Vladimir Nabokov $51. Maria buys 3 books by the author of The Call of the Wild and pays $12 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Michael Crichton $53, H. G. Wells $17, Jack London $49, Vladimir Nabokov $51. Maria buys 3 books by Jack London and pays $12 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 11,
+  "form": 2,
+  "country": "The Master and Margarita",
+  "city": "Mikhail Bulgakov",
+  "key": "Bulgakov",
+  "cities": [
+   "Charles Dickens",
+   "Nikolai Gogol",
+   "Mikhail Bulgakov",
+   "Margaret Mitchell"
+  ],
+  "prices": [
+   40,
+   26,
+   14,
+   31
+  ],
+  "a": "105",
+  "wrong_city": [
+   "313",
+   "201",
+   "241"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Charles Dickens $40, Nikolai Gogol $26, Mikhail Bulgakov $14, Margaret Mitchell $31. A group buys 8 tickets for the talk about the author of The Master and Margarita and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Charles Dickens $40, Nikolai Gogol $26, Mikhail Bulgakov $14, Margaret Mitchell $31. A group buys 8 tickets for the talk about Mikhail Bulgakov and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 12,
+  "form": 0,
+  "country": "Gone with the Wind",
+  "city": "Margaret Mitchell",
+  "key": "Mitchell",
+  "cities": [
+   "Emily Bronte",
+   "Alice Walker",
+   "Roald Dahl",
+   "Margaret Mitchell"
+  ],
+  "prices": [
+   33,
+   41,
+   34,
+   12
+  ],
+  "a": "69",
+  "wrong_city": [
+   "153",
+   "185",
+   "157"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Emily Bronte $33, Alice Walker $41, Roald Dahl $34, Margaret Mitchell $12. Tom buys 4 posters of the author of Gone with the Wind and pays $21 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Emily Bronte $33, Alice Walker $41, Roald Dahl $34, Margaret Mitchell $12. Tom buys 4 posters of Margaret Mitchell and pays $21 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": true
+ },
+ {
+  "id": 13,
+  "form": 1,
+  "country": "Norwegian Wood",
+  "city": "Haruki Murakami",
+  "key": "Murakami",
+  "cities": [
+   "Henry David Thoreau",
+   "Vladimir Nabokov",
+   "George R. R. Martin",
+   "Haruki Murakami"
+  ],
+  "prices": [
+   49,
+   39,
+   28,
+   48
+  ],
+  "a": "309",
+  "wrong_city": [
+   "315",
+   "255",
+   "189"
+  ],
+  "need": "An online store sells books at one price per author: Henry David Thoreau $49, Vladimir Nabokov $39, George R. R. Martin $28, Haruki Murakami $48. Maria buys 6 books by the author of Norwegian Wood and pays $21 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Henry David Thoreau $49, Vladimir Nabokov $39, George R. R. Martin $28, Haruki Murakami $48. Maria buys 6 books by Haruki Murakami and pays $21 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 14,
+  "form": 2,
+  "country": "The Jungle Book",
+  "city": "Rudyard Kipling",
+  "key": "Kipling",
+  "cities": [
+   "Rudyard Kipling",
+   "Harper Lee",
+   "Herman Melville",
+   "Gustave Flaubert"
+  ],
+  "prices": [
+   14,
+   22,
+   39,
+   41
+  ],
+  "a": "77",
+  "wrong_city": [
+   "133",
+   "252",
+   "266"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Rudyard Kipling $14, Harper Lee $22, Herman Melville $39, Gustave Flaubert $41. A group buys 7 tickets for the talk about the author of The Jungle Book and uses a $21 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Rudyard Kipling $14, Harper Lee $22, Herman Melville $39, Gustave Flaubert $41. A group buys 7 tickets for the talk about Rudyard Kipling and uses a $21 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 15,
+  "form": 0,
+  "country": "The Cat in the Hat",
+  "city": "Dr. Seuss",
+  "key": "Seuss",
+  "cities": [
+   "Margaret Atwood",
+   "Ivan Turgenev",
+   "Dr. Seuss",
+   "Miguel de Cervantes"
+  ],
+  "prices": [
+   31,
+   28,
+   51,
+   12
+  ],
+  "a": "327",
+  "wrong_city": [
+   "207",
+   "189",
+   "93"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Margaret Atwood $31, Ivan Turgenev $28, Dr. Seuss $51, Miguel de Cervantes $12. Tom buys 6 posters of the author of The Cat in the Hat and pays $21 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Margaret Atwood $31, Ivan Turgenev $28, Dr. Seuss $51, Miguel de Cervantes $12. Tom buys 6 posters of Dr. Seuss and pays $21 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 16,
+  "form": 1,
+  "country": "Rebecca",
+  "city": "Daphne du Maurier",
+  "key": "Maurier",
+  "cities": [
+   "J. K. Rowling",
+   "Lewis Carroll",
+   "Ray Bradbury",
+   "Daphne du Maurier"
+  ],
+  "prices": [
+   46,
+   23,
+   13,
+   29
+  ],
+  "a": "279",
+  "wrong_city": [
+   "432",
+   "225",
+   "135"
+  ],
+  "need": "An online store sells books at one price per author: J. K. Rowling $46, Lewis Carroll $23, Ray Bradbury $13, Daphne du Maurier $29. Maria buys 9 books by the author of Rebecca and pays $18 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: J. K. Rowling $46, Lewis Carroll $23, Ray Bradbury $13, Daphne du Maurier $29. Maria buys 9 books by Daphne du Maurier and pays $18 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 17,
+  "form": 2,
+  "country": "Treasure Island",
+  "city": "Robert Louis Stevenson",
+  "key": "Stevenson",
+  "cities": [
+   "Roald Dahl",
+   "Alice Walker",
+   "Robert Louis Stevenson",
+   "Virginia Woolf"
+  ],
+  "prices": [
+   59,
+   21,
+   49,
+   48
+  ],
+  "a": "138",
+  "wrong_city": [
+   "168",
+   "54",
+   "135"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Roald Dahl $59, Alice Walker $21, Robert Louis Stevenson $49, Virginia Woolf $48. A group buys 3 tickets for the talk about the author of Treasure Island and uses a $9 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Roald Dahl $59, Alice Walker $21, Robert Louis Stevenson $49, Virginia Woolf $48. A group buys 3 tickets for the talk about Robert Louis Stevenson and uses a $9 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": true
+ },
+ {
+  "id": 18,
+  "form": 0,
+  "country": "The Divine Comedy",
+  "city": "Dante Alighieri",
+  "key": "Alighieri",
+  "cities": [
+   "Umberto Eco",
+   "Bram Stoker",
+   "Dante Alighieri",
+   "Louisa May Alcott"
+  ],
+  "prices": [
+   20,
+   55,
+   45,
+   43
+  ],
+  "a": "386",
+  "wrong_city": [
+   "186",
+   "466",
+   "370"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Umberto Eco $20, Bram Stoker $55, Dante Alighieri $45, Louisa May Alcott $43. Tom buys 8 posters of the author of The Divine Comedy and pays $26 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Umberto Eco $20, Bram Stoker $55, Dante Alighieri $45, Louisa May Alcott $43. Tom buys 8 posters of Dante Alighieri and pays $26 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 19,
+  "form": 1,
+  "country": "The Stranger",
+  "city": "Albert Camus",
+  "key": "Camus",
+  "cities": [
+   "Hermann Hesse",
+   "Maurice Sendak",
+   "Albert Camus",
+   "Dr. Seuss"
+  ],
+  "prices": [
+   35,
+   43,
+   33,
+   49
+  ],
+  "a": "184",
+  "wrong_city": [
+   "194",
+   "234",
+   "264"
+  ],
+  "need": "An online store sells books at one price per author: Hermann Hesse $35, Maurice Sendak $43, Albert Camus $33, Dr. Seuss $49. Maria buys 5 books by the author of The Stranger and pays $19 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Hermann Hesse $35, Maurice Sendak $43, Albert Camus $33, Dr. Seuss $49. Maria buys 5 books by Albert Camus and pays $19 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 20,
+  "form": 2,
+  "country": "Faust",
+  "city": "Johann Wolfgang von Goethe",
+  "key": "Goethe",
+  "cities": [
+   "Roald Dahl",
+   "Johann Wolfgang von Goethe",
+   "Gabriel Garcia Marquez",
+   "Albert Camus"
+  ],
+  "prices": [
+   40,
+   14,
+   27,
+   13
+  ],
+  "a": "90",
+  "wrong_city": [
+   "298",
+   "194",
+   "82"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Roald Dahl $40, Johann Wolfgang von Goethe $14, Gabriel Garcia Marquez $27, Albert Camus $13. A group buys 8 tickets for the talk about the author of Faust and uses a $22 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Roald Dahl $40, Johann Wolfgang von Goethe $14, Gabriel Garcia Marquez $27, Albert Camus $13. A group buys 8 tickets for the talk about Johann Wolfgang von Goethe and uses a $22 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 21,
+  "form": 0,
+  "country": "Foundation",
+  "city": "Isaac Asimov",
+  "key": "Asimov",
+  "cities": [
+   "Johann Wolfgang von Goethe",
+   "Isaac Asimov",
+   "Fyodor Dostoevsky",
+   "Ivan Turgenev"
+  ],
+  "prices": [
+   39,
+   57,
+   52,
+   13
+  ],
+  "a": "246",
+  "wrong_city": [
+   "174",
+   "226",
+   "70"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Johann Wolfgang von Goethe $39, Isaac Asimov $57, Fyodor Dostoevsky $52, Ivan Turgenev $13. Tom buys 4 posters of the author of Foundation and pays $18 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Johann Wolfgang von Goethe $39, Isaac Asimov $57, Fyodor Dostoevsky $52, Ivan Turgenev $13. Tom buys 4 posters of Isaac Asimov and pays $18 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 22,
+  "form": 1,
+  "country": "On the Road",
+  "city": "Jack Kerouac",
+  "key": "Kerouac",
+  "cities": [
+   "Jack Kerouac",
+   "Jonathan Swift",
+   "Ray Bradbury",
+   "Stephenie Meyer"
+  ],
+  "prices": [
+   58,
+   55,
+   43,
+   59
+  ],
+  "a": "311",
+  "wrong_city": [
+   "296",
+   "236",
+   "316"
+  ],
+  "need": "An online store sells books at one price per author: Jack Kerouac $58, Jonathan Swift $55, Ray Bradbury $43, Stephenie Meyer $59. Maria buys 5 books by the author of On the Road and pays $21 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Jack Kerouac $58, Jonathan Swift $55, Ray Bradbury $43, Stephenie Meyer $59. Maria buys 5 books by Jack Kerouac and pays $21 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 23,
+  "form": 2,
+  "country": "The Alchemist",
+  "city": "Paulo Coelho",
+  "key": "Coelho",
+  "cities": [
+   "Paulo Coelho",
+   "Neil Gaiman",
+   "F. Scott Fitzgerald",
+   "Nikolai Gogol"
+  ],
+  "prices": [
+   56,
+   36,
+   14,
+   31
+  ],
+  "a": "197",
+  "wrong_city": [
+   "117",
+   "29",
+   "97"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Paulo Coelho $56, Neil Gaiman $36, F. Scott Fitzgerald $14, Nikolai Gogol $31. A group buys 4 tickets for the talk about the author of The Alchemist and uses a $27 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Paulo Coelho $56, Neil Gaiman $36, F. Scott Fitzgerald $14, Nikolai Gogol $31. A group buys 4 tickets for the talk about Paulo Coelho and uses a $27 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 24,
+  "form": 0,
+  "country": "The Name of the Rose",
+  "city": "Umberto Eco",
+  "key": "Eco",
+  "cities": [
+   "Umberto Eco",
+   "Nikolai Gogol",
+   "Dante Alighieri",
+   "Albert Camus"
+  ],
+  "prices": [
+   29,
+   21,
+   50,
+   24
+  ],
+  "a": "273",
+  "wrong_city": [
+   "201",
+   "462",
+   "228"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Umberto Eco $29, Nikolai Gogol $21, Dante Alighieri $50, Albert Camus $24. Tom buys 9 posters of the author of The Name of the Rose and pays $12 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Umberto Eco $29, Nikolai Gogol $21, Dante Alighieri $50, Albert Camus $24. Tom buys 9 posters of Umberto Eco and pays $12 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 25,
+  "form": 1,
+  "country": "Mrs Dalloway",
+  "city": "Virginia Woolf",
+  "key": "Woolf",
+  "cities": [
+   "Virginia Woolf",
+   "Hermann Hesse",
+   "Chinua Achebe",
+   "Frank Herbert"
+  ],
+  "prices": [
+   48,
+   44,
+   20,
+   17
+  ],
+  "a": "296",
+  "wrong_city": [
+   "272",
+   "128",
+   "110"
+  ],
+  "need": "An online store sells books at one price per author: Virginia Woolf $48, Hermann Hesse $44, Chinua Achebe $20, Frank Herbert $17. Maria buys 6 books by the author of Mrs Dalloway and pays $8 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Virginia Woolf $48, Hermann Hesse $44, Chinua Achebe $20, Frank Herbert $17. Maria buys 6 books by Virginia Woolf and pays $8 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": true
+ },
+ {
+  "id": 26,
+  "form": 2,
+  "country": "The Hunger Games",
+  "city": "Suzanne Collins",
+  "key": "Collins",
+  "cities": [
+   "Franz Kafka",
+   "Gustave Flaubert",
+   "Suzanne Collins",
+   "Arundhati Roy"
+  ],
+  "prices": [
+   56,
+   54,
+   52,
+   55
+  ],
+  "a": "151",
+  "wrong_city": [
+   "163",
+   "157",
+   "160"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Franz Kafka $56, Gustave Flaubert $54, Suzanne Collins $52, Arundhati Roy $55. A group buys 3 tickets for the talk about the author of The Hunger Games and uses a $5 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Franz Kafka $56, Gustave Flaubert $54, Suzanne Collins $52, Arundhati Roy $55. A group buys 3 tickets for the talk about Suzanne Collins and uses a $5 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 27,
+  "form": 0,
+  "country": "1984",
+  "city": "George Orwell",
+  "key": "Orwell",
+  "cities": [
+   "Jack Kerouac",
+   "Isabel Allende",
+   "Salman Rushdie",
+   "George Orwell"
+  ],
+  "prices": [
+   19,
+   53,
+   14,
+   56
+  ],
+  "a": "174",
+  "wrong_city": [
+   "63",
+   "165",
+   "48"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Jack Kerouac $19, Isabel Allende $53, Salman Rushdie $14, George Orwell $56. Tom buys 3 posters of the author of 1984 and pays $6 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Jack Kerouac $19, Isabel Allende $53, Salman Rushdie $14, George Orwell $56. Tom buys 3 posters of George Orwell and pays $6 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 28,
+  "form": 1,
+  "country": "Matilda",
+  "city": "Roald Dahl",
+  "key": "Dahl",
+  "cities": [
+   "Roald Dahl",
+   "William Gibson",
+   "Edgar Allan Poe",
+   "Nikolai Gogol"
+  ],
+  "prices": [
+   53,
+   58,
+   15,
+   39
+  ],
+  "a": "438",
+  "wrong_city": [
+   "478",
+   "134",
+   "326"
+  ],
+  "need": "An online store sells books at one price per author: Roald Dahl $53, William Gibson $58, Edgar Allan Poe $15, Nikolai Gogol $39. Maria buys 8 books by the author of Matilda and pays $14 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Roald Dahl $53, William Gibson $58, Edgar Allan Poe $15, Nikolai Gogol $39. Maria buys 8 books by Roald Dahl and pays $14 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 29,
+  "form": 2,
+  "country": "Dune",
+  "city": "Frank Herbert",
+  "key": "Herbert",
+  "cities": [
+   "Emily Bronte",
+   "Albert Camus",
+   "Frank Herbert",
+   "Mark Twain"
+  ],
+  "prices": [
+   39,
+   48,
+   34,
+   30
+  ],
+  "a": "113",
+  "wrong_city": [
+   "133",
+   "169",
+   "97"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Emily Bronte $39, Albert Camus $48, Frank Herbert $34, Mark Twain $30. A group buys 4 tickets for the talk about the author of Dune and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Emily Bronte $39, Albert Camus $48, Frank Herbert $34, Mark Twain $30. A group buys 4 tickets for the talk about Frank Herbert and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 30,
+  "form": 0,
+  "country": "Frankenstein",
+  "city": "Mary Shelley",
+  "key": "Shelley",
+  "cities": [
+   "Victor Hugo",
+   "Antoine de Saint-Exupery",
+   "Margaret Atwood",
+   "Mary Shelley"
+  ],
+  "prices": [
+   45,
+   20,
+   33,
+   17
+  ],
+  "a": "89",
+  "wrong_city": [
+   "201",
+   "101",
+   "153"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Victor Hugo $45, Antoine de Saint-Exupery $20, Margaret Atwood $33, Mary Shelley $17. Tom buys 4 posters of the author of Frankenstein and pays $21 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Victor Hugo $45, Antoine de Saint-Exupery $20, Margaret Atwood $33, Mary Shelley $17. Tom buys 4 posters of Mary Shelley and pays $21 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 31,
+  "form": 1,
+  "country": "Jane Eyre",
+  "city": "Charlotte Bronte",
+  "key": "Bronte",
+  "cities": [
+   "Charlotte Bronte",
+   "Kurt Vonnegut",
+   "Edgar Allan Poe",
+   "Daphne du Maurier"
+  ],
+  "prices": [
+   17,
+   35,
+   32,
+   23
+  ],
+  "a": "97",
+  "wrong_city": [
+   "169",
+   "157",
+   "121"
+  ],
+  "need": "An online store sells books at one price per author: Charlotte Bronte $17, Kurt Vonnegut $35, Edgar Allan Poe $32, Daphne du Maurier $23. Maria buys 4 books by the author of Jane Eyre and pays $29 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Charlotte Bronte $17, Kurt Vonnegut $35, Edgar Allan Poe $32, Daphne du Maurier $23. Maria buys 4 books by Charlotte Bronte and pays $29 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 32,
+  "form": 2,
+  "country": "The Metamorphosis",
+  "city": "Franz Kafka",
+  "key": "Kafka",
+  "cities": [
+   "Gustave Flaubert",
+   "Franz Kafka",
+   "Harper Lee",
+   "Anton Chekhov"
+  ],
+  "prices": [
+   52,
+   14,
+   34,
+   28
+  ],
+  "a": "45",
+  "wrong_city": [
+   "235",
+   "145",
+   "115"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Gustave Flaubert $52, Franz Kafka $14, Harper Lee $34, Anton Chekhov $28. A group buys 5 tickets for the talk about the author of The Metamorphosis and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Gustave Flaubert $52, Franz Kafka $14, Harper Lee $34, Anton Chekhov $28. A group buys 5 tickets for the talk about Franz Kafka and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 33,
+  "form": 0,
+  "country": "The Time Machine",
+  "city": "H. G. Wells",
+  "key": "Wells",
+  "cities": [
+   "Emily Bronte",
+   "H. G. Wells",
+   "James Joyce",
+   "J. R. R. Tolkien"
+  ],
+  "prices": [
+   53,
+   31,
+   44,
+   40
+  ],
+  "a": "223",
+  "wrong_city": [
+   "377",
+   "314",
+   "286"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Emily Bronte $53, H. G. Wells $31, James Joyce $44, J. R. R. Tolkien $40. Tom buys 7 posters of the author of The Time Machine and pays $6 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Emily Bronte $53, H. G. Wells $31, James Joyce $44, J. R. R. Tolkien $40. Tom buys 7 posters of H. G. Wells and pays $6 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 34,
+  "form": 1,
+  "country": "Atlas Shrugged",
+  "city": "Ayn Rand",
+  "key": "Rand",
+  "cities": [
+   "Umberto Eco",
+   "Ayn Rand",
+   "Terry Pratchett",
+   "J. K. Rowling"
+  ],
+  "prices": [
+   50,
+   51,
+   55,
+   58
+  ],
+  "a": "423",
+  "wrong_city": [
+   "415",
+   "455",
+   "479"
+  ],
+  "need": "An online store sells books at one price per author: Umberto Eco $50, Ayn Rand $51, Terry Pratchett $55, J. K. Rowling $58. Maria buys 8 books by the author of Atlas Shrugged and pays $15 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Umberto Eco $50, Ayn Rand $51, Terry Pratchett $55, J. K. Rowling $58. Maria buys 8 books by Ayn Rand and pays $15 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 35,
+  "form": 2,
+  "country": "Beloved",
+  "city": "Toni Morrison",
+  "key": "Morrison",
+  "cities": [
+   "Johann Wolfgang von Goethe",
+   "Dante Alighieri",
+   "Toni Morrison",
+   "C. S. Lewis"
+  ],
+  "prices": [
+   57,
+   17,
+   55,
+   51
+  ],
+  "a": "321",
+  "wrong_city": [
+   "333",
+   "93",
+   "297"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Johann Wolfgang von Goethe $57, Dante Alighieri $17, Toni Morrison $55, C. S. Lewis $51. A group buys 6 tickets for the talk about the author of Beloved and uses a $9 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Johann Wolfgang von Goethe $57, Dante Alighieri $17, Toni Morrison $55, C. S. Lewis $51. A group buys 6 tickets for the talk about Toni Morrison and uses a $9 discount voucher. How many dollars do they pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 36,
+  "form": 0,
+  "country": "Robinson Crusoe",
+  "city": "Daniel Defoe",
+  "key": "Defoe",
+  "cities": [
+   "Terry Pratchett",
+   "Daniel Defoe",
+   "Gunter Grass",
+   "Arundhati Roy"
+  ],
+  "prices": [
+   16,
+   44,
+   28,
+   25
+  ],
+  "a": "190",
+  "wrong_city": [
+   "78",
+   "126",
+   "114"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Terry Pratchett $16, Daniel Defoe $44, Gunter Grass $28, Arundhati Roy $25. Tom buys 4 posters of the author of Robinson Crusoe and pays $14 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Terry Pratchett $16, Daniel Defoe $44, Gunter Grass $28, Arundhati Roy $25. Tom buys 4 posters of Daniel Defoe and pays $14 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 37,
+  "form": 1,
+  "country": "The Little Prince",
+  "city": "Antoine de Saint-Exupery",
+  "key": "Saint-Exupery",
+  "cities": [
+   "Antoine de Saint-Exupery",
+   "Vladimir Nabokov",
+   "William Golding",
+   "Daniel Defoe"
+  ],
+  "prices": [
+   59,
+   40,
+   23,
+   16
+  ],
+  "a": "440",
+  "wrong_city": [
+   "307",
+   "188",
+   "139"
+  ],
+  "need": "An online store sells books at one price per author: Antoine de Saint-Exupery $59, Vladimir Nabokov $40, William Golding $23, Daniel Defoe $16. Maria buys 7 books by the author of The Little Prince and pays $27 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Antoine de Saint-Exupery $59, Vladimir Nabokov $40, William Golding $23, Daniel Defoe $16. Maria buys 7 books by Antoine de Saint-Exupery and pays $27 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 38,
+  "form": 2,
+  "country": "A Clockwork Orange",
+  "city": "Anthony Burgess",
+  "key": "Burgess",
+  "cities": [
+   "Alexandre Dumas",
+   "C. S. Lewis",
+   "Anthony Burgess",
+   "Ivan Turgenev"
+  ],
+  "prices": [
+   28,
+   51,
+   17,
+   37
+  ],
+  "a": "58",
+  "wrong_city": [
+   "113",
+   "228",
+   "158"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Alexandre Dumas $28, C. S. Lewis $51, Anthony Burgess $17, Ivan Turgenev $37. A group buys 5 tickets for the talk about the author of A Clockwork Orange and uses a $27 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Alexandre Dumas $28, C. S. Lewis $51, Anthony Burgess $17, Ivan Turgenev $37. A group buys 5 tickets for the talk about Anthony Burgess and uses a $27 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 39,
+  "form": 0,
+  "country": "A Game of Thrones",
+  "city": "George R. R. Martin",
+  "key": "Martin",
+  "cities": [
+   "Jonathan Swift",
+   "Fyodor Dostoevsky",
+   "George R. R. Martin",
+   "Khaled Hosseini"
+  ],
+  "prices": [
+   31,
+   37,
+   27,
+   41
+  ],
+  "a": "106",
+  "wrong_city": [
+   "118",
+   "136",
+   "148"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Jonathan Swift $31, Fyodor Dostoevsky $37, George R. R. Martin $27, Khaled Hosseini $41. Tom buys 3 posters of the author of A Game of Thrones and pays $25 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Jonathan Swift $31, Fyodor Dostoevsky $37, George R. R. Martin $27, Khaled Hosseini $41. Tom buys 3 posters of George R. R. Martin and pays $25 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 40,
+  "form": 1,
+  "country": "Murder on the Orient Express",
+  "city": "Agatha Christie",
+  "key": "Christie",
+  "cities": [
+   "Agatha Christie",
+   "George Orwell",
+   "Margaret Atwood",
+   "Victor Hugo"
+  ],
+  "prices": [
+   51,
+   42,
+   28,
+   57
+  ],
+  "a": "211",
+  "wrong_city": [
+   "175",
+   "119",
+   "235"
+  ],
+  "need": "An online store sells books at one price per author: Agatha Christie $51, George Orwell $42, Margaret Atwood $28, Victor Hugo $57. Maria buys 4 books by the author of Murder on the Orient Express and pays $7 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Agatha Christie $51, George Orwell $42, Margaret Atwood $28, Victor Hugo $57. Maria buys 4 books by Agatha Christie and pays $7 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 41,
+  "form": 2,
+  "country": "To Kill a Mockingbird",
+  "city": "Harper Lee",
+  "key": "Lee",
+  "cities": [
+   "Harper Lee",
+   "Jules Verne",
+   "Roald Dahl",
+   "Victor Hugo"
+  ],
+  "prices": [
+   53,
+   35,
+   47,
+   37
+  ],
+  "a": "405",
+  "wrong_city": [
+   "261",
+   "357",
+   "277"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Harper Lee $53, Jules Verne $35, Roald Dahl $47, Victor Hugo $37. A group buys 8 tickets for the talk about the author of To Kill a Mockingbird and uses a $19 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Harper Lee $53, Jules Verne $35, Roald Dahl $47, Victor Hugo $37. A group buys 8 tickets for the talk about Harper Lee and uses a $19 discount voucher. How many dollars do they pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 42,
+  "form": 0,
+  "country": "The Hitchhiker's Guide to the Galaxy",
+  "city": "Douglas Adams",
+  "key": "Adams",
+  "cities": [
+   "J. R. R. Tolkien",
+   "Douglas Adams",
+   "Miguel de Cervantes",
+   "Neil Gaiman"
+  ],
+  "prices": [
+   50,
+   48,
+   25,
+   31
+  ],
+  "a": "255",
+  "wrong_city": [
+   "265",
+   "140",
+   "170"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: J. R. R. Tolkien $50, Douglas Adams $48, Miguel de Cervantes $25, Neil Gaiman $31. Tom buys 5 posters of the author of The Hitchhiker's Guide to the Galaxy and pays $15 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: J. R. R. Tolkien $50, Douglas Adams $48, Miguel de Cervantes $25, Neil Gaiman $31. Tom buys 5 posters of Douglas Adams and pays $15 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 43,
+  "form": 1,
+  "country": "American Gods",
+  "city": "Neil Gaiman",
+  "key": "Gaiman",
+  "cities": [
+   "William Golding",
+   "Alice Walker",
+   "Neil Gaiman",
+   "Joseph Conrad"
+  ],
+  "prices": [
+   42,
+   19,
+   59,
+   14
+  ],
+  "a": "264",
+  "wrong_city": [
+   "196",
+   "104",
+   "84"
+  ],
+  "need": "An online store sells books at one price per author: William Golding $42, Alice Walker $19, Neil Gaiman $59, Joseph Conrad $14. Maria buys 4 books by the author of American Gods and pays $28 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: William Golding $42, Alice Walker $19, Neil Gaiman $59, Joseph Conrad $14. Maria buys 4 books by Neil Gaiman and pays $28 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 44,
+  "form": 2,
+  "country": "Dracula",
+  "city": "Bram Stoker",
+  "key": "Stoker",
+  "cities": [
+   "Neil Gaiman",
+   "Emily Bronte",
+   "Bram Stoker",
+   "C. S. Lewis"
+  ],
+  "prices": [
+   46,
+   29,
+   30,
+   24
+  ],
+  "a": "127",
+  "wrong_city": [
+   "207",
+   "122",
+   "97"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Neil Gaiman $46, Emily Bronte $29, Bram Stoker $30, C. S. Lewis $24. A group buys 5 tickets for the talk about the author of Dracula and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Neil Gaiman $46, Emily Bronte $29, Bram Stoker $30, C. S. Lewis $24. A group buys 5 tickets for the talk about Bram Stoker and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 45,
+  "form": 0,
+  "country": "The Color Purple",
+  "city": "Alice Walker",
+  "key": "Walker",
+  "cities": [
+   "Arundhati Roy",
+   "Michael Crichton",
+   "Alice Walker",
+   "George R. R. Martin"
+  ],
+  "prices": [
+   12,
+   23,
+   57,
+   38
+  ],
+  "a": "353",
+  "wrong_city": [
+   "83",
+   "149",
+   "239"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $12, Michael Crichton $23, Alice Walker $57, George R. R. Martin $38. Tom buys 6 posters of the author of The Color Purple and pays $11 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $12, Michael Crichton $23, Alice Walker $57, George R. R. Martin $38. Tom buys 6 posters of Alice Walker and pays $11 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": true
+ },
+ {
+  "id": 46,
+  "form": 1,
+  "country": "Doctor Zhivago",
+  "city": "Boris Pasternak",
+  "key": "Pasternak",
+  "cities": [
+   "Roald Dahl",
+   "Ayn Rand",
+   "Boris Pasternak",
+   "Umberto Eco"
+  ],
+  "prices": [
+   20,
+   33,
+   18,
+   42
+  ],
+  "a": "97",
+  "wrong_city": [
+   "105",
+   "157",
+   "193"
+  ],
+  "need": "An online store sells books at one price per author: Roald Dahl $20, Ayn Rand $33, Boris Pasternak $18, Umberto Eco $42. Maria buys 4 books by the author of Doctor Zhivago and pays $25 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Roald Dahl $20, Ayn Rand $33, Boris Pasternak $18, Umberto Eco $42. Maria buys 4 books by Boris Pasternak and pays $25 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 47,
+  "form": 2,
+  "country": "Charlotte's Web",
+  "city": "E. B. White",
+  "key": "White",
+  "cities": [
+   "Johann Wolfgang von Goethe",
+   "E. B. White",
+   "Vladimir Nabokov",
+   "Terry Pratchett"
+  ],
+  "prices": [
+   22,
+   50,
+   44,
+   42
+  ],
+  "a": "435",
+  "wrong_city": [
+   "183",
+   "381",
+   "363"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Johann Wolfgang von Goethe $22, E. B. White $50, Vladimir Nabokov $44, Terry Pratchett $42. A group buys 9 tickets for the talk about the author of Charlotte's Web and uses a $15 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Johann Wolfgang von Goethe $22, E. B. White $50, Vladimir Nabokov $44, Terry Pratchett $42. A group buys 9 tickets for the talk about E. B. White and uses a $15 discount voucher. How many dollars do they pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 48,
+  "form": 0,
+  "country": "Jurassic Park",
+  "city": "Michael Crichton",
+  "key": "Crichton",
+  "cities": [
+   "Michael Crichton",
+   "Gabriel Garcia Marquez",
+   "Vladimir Nabokov",
+   "E. B. White"
+  ],
+  "prices": [
+   54,
+   39,
+   14,
+   29
+  ],
+  "a": "230",
+  "wrong_city": [
+   "170",
+   "70",
+   "130"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Michael Crichton $54, Gabriel Garcia Marquez $39, Vladimir Nabokov $14, E. B. White $29. Tom buys 4 posters of the author of Jurassic Park and pays $14 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Michael Crichton $54, Gabriel Garcia Marquez $39, Vladimir Nabokov $14, E. B. White $29. Tom buys 4 posters of Michael Crichton and pays $14 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 49,
+  "form": 1,
+  "country": "The Catcher in the Rye",
+  "city": "J. D. Salinger",
+  "key": "Salinger",
+  "cities": [
+   "Albert Camus",
+   "Toni Morrison",
+   "Daniel Defoe",
+   "J. D. Salinger"
+  ],
+  "prices": [
+   41,
+   57,
+   27,
+   31
+  ],
+  "a": "242",
+  "wrong_city": [
+   "312",
+   "424",
+   "214"
+  ],
+  "need": "An online store sells books at one price per author: Albert Camus $41, Toni Morrison $57, Daniel Defoe $27, J. D. Salinger $31. Maria buys 7 books by the author of The Catcher in the Rye and pays $25 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Albert Camus $41, Toni Morrison $57, Daniel Defoe $27, J. D. Salinger $31. Maria buys 7 books by J. D. Salinger and pays $25 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 50,
+  "form": 2,
+  "country": "Moby-Dick",
+  "city": "Herman Melville",
+  "key": "Melville",
+  "cities": [
+   "George R. R. Martin",
+   "Joseph Heller",
+   "Herman Melville",
+   "Alice Walker"
+  ],
+  "prices": [
+   59,
+   43,
+   56,
+   44
+  ],
+  "a": "425",
+  "wrong_city": [
+   "449",
+   "321",
+   "329"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: George R. R. Martin $59, Joseph Heller $43, Herman Melville $56, Alice Walker $44. A group buys 8 tickets for the talk about the author of Moby-Dick and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: George R. R. Martin $59, Joseph Heller $43, Herman Melville $56, Alice Walker $44. A group buys 8 tickets for the talk about Herman Melville and uses a $23 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 51,
+  "form": 0,
+  "country": "Where the Wild Things Are",
+  "city": "Maurice Sendak",
+  "key": "Sendak",
+  "cities": [
+   "Terry Pratchett",
+   "Maurice Sendak",
+   "Boris Pasternak",
+   "Alice Walker"
+  ],
+  "prices": [
+   49,
+   26,
+   27,
+   37
+  ],
+  "a": "236",
+  "wrong_city": [
+   "420",
+   "244",
+   "324"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Terry Pratchett $49, Maurice Sendak $26, Boris Pasternak $27, Alice Walker $37. Tom buys 8 posters of the author of Where the Wild Things Are and pays $28 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Terry Pratchett $49, Maurice Sendak $26, Boris Pasternak $27, Alice Walker $37. Tom buys 8 posters of Maurice Sendak and pays $28 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 52,
+  "form": 1,
+  "country": "Ulysses",
+  "city": "James Joyce",
+  "key": "Joyce",
+  "cities": [
+   "Antoine de Saint-Exupery",
+   "Robert Louis Stevenson",
+   "E. B. White",
+   "James Joyce"
+  ],
+  "prices": [
+   41,
+   48,
+   47,
+   17
+  ],
+  "a": "101",
+  "wrong_city": [
+   "221",
+   "256",
+   "251"
+  ],
+  "need": "An online store sells books at one price per author: Antoine de Saint-Exupery $41, Robert Louis Stevenson $48, E. B. White $47, James Joyce $17. Maria buys 5 books by the author of Ulysses and pays $16 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Antoine de Saint-Exupery $41, Robert Louis Stevenson $48, E. B. White $47, James Joyce $17. Maria buys 5 books by James Joyce and pays $16 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 53,
+  "form": 2,
+  "country": "Fahrenheit 451",
+  "city": "Ray Bradbury",
+  "key": "Bradbury",
+  "cities": [
+   "Margaret Mitchell",
+   "Anthony Burgess",
+   "Ray Bradbury",
+   "Fyodor Dostoevsky"
+  ],
+  "prices": [
+   41,
+   44,
+   29,
+   21
+  ],
+  "a": "182",
+  "wrong_city": [
+   "266",
+   "287",
+   "126"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Margaret Mitchell $41, Anthony Burgess $44, Ray Bradbury $29, Fyodor Dostoevsky $21. A group buys 7 tickets for the talk about the author of Fahrenheit 451 and uses a $21 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Margaret Mitchell $41, Anthony Burgess $44, Ray Bradbury $29, Fyodor Dostoevsky $21. A group buys 7 tickets for the talk about Ray Bradbury and uses a $21 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 54,
+  "form": 0,
+  "country": "Things Fall Apart",
+  "city": "Chinua Achebe",
+  "key": "Achebe",
+  "cities": [
+   "Anthony Burgess",
+   "Virginia Woolf",
+   "Isabel Allende",
+   "Chinua Achebe"
+  ],
+  "prices": [
+   51,
+   26,
+   22,
+   20
+  ],
+  "a": "162",
+  "wrong_city": [
+   "379",
+   "204",
+   "176"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Anthony Burgess $51, Virginia Woolf $26, Isabel Allende $22, Chinua Achebe $20. Tom buys 7 posters of the author of Things Fall Apart and pays $22 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Anthony Burgess $51, Virginia Woolf $26, Isabel Allende $22, Chinua Achebe $20. Tom buys 7 posters of Chinua Achebe and pays $22 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 55,
+  "form": 1,
+  "country": "Walden",
+  "city": "Henry David Thoreau",
+  "key": "Thoreau",
+  "cities": [
+   "Thomas Mann",
+   "Aldous Huxley",
+   "Henry David Thoreau",
+   "George Eliot"
+  ],
+  "prices": [
+   22,
+   21,
+   54,
+   46
+  ],
+  "a": "383",
+  "wrong_city": [
+   "159",
+   "152",
+   "327"
+  ],
+  "need": "An online store sells books at one price per author: Thomas Mann $22, Aldous Huxley $21, Henry David Thoreau $54, George Eliot $46. Maria buys 7 books by the author of Walden and pays $5 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Thomas Mann $22, Aldous Huxley $21, Henry David Thoreau $54, George Eliot $46. Maria buys 7 books by Henry David Thoreau and pays $5 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 56,
+  "form": 2,
+  "country": "Middlemarch",
+  "city": "George Eliot",
+  "key": "Eliot",
+  "cities": [
+   "Margaret Atwood",
+   "George Eliot",
+   "Robert Louis Stevenson",
+   "James Joyce"
+  ],
+  "prices": [
+   35,
+   57,
+   22,
+   21
+  ],
+  "a": "272",
+  "wrong_city": [
+   "162",
+   "97",
+   "92"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Margaret Atwood $35, George Eliot $57, Robert Louis Stevenson $22, James Joyce $21. A group buys 5 tickets for the talk about the author of Middlemarch and uses a $13 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Margaret Atwood $35, George Eliot $57, Robert Louis Stevenson $22, James Joyce $21. A group buys 5 tickets for the talk about George Eliot and uses a $13 discount voucher. How many dollars do they pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 57,
+  "form": 0,
+  "country": "The Tin Drum",
+  "city": "Gunter Grass",
+  "key": "Grass",
+  "cities": [
+   "Arundhati Roy",
+   "Ernest Hemingway",
+   "E. B. White",
+   "Gunter Grass"
+  ],
+  "prices": [
+   27,
+   20,
+   49,
+   26
+  ],
+  "a": "197",
+  "wrong_city": [
+   "204",
+   "155",
+   "358"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $27, Ernest Hemingway $20, E. B. White $49, Gunter Grass $26. Tom buys 7 posters of the author of The Tin Drum and pays $15 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Arundhati Roy $27, Ernest Hemingway $20, E. B. White $49, Gunter Grass $26. Tom buys 7 posters of Gunter Grass and pays $15 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 58,
+  "form": 1,
+  "country": "The Colour of Magic",
+  "city": "Terry Pratchett",
+  "key": "Pratchett",
+  "cities": [
+   "Charlotte Bronte",
+   "Stephenie Meyer",
+   "Terry Pratchett",
+   "Johann Wolfgang von Goethe"
+  ],
+  "prices": [
+   17,
+   20,
+   16,
+   53
+  ],
+  "a": "93",
+  "wrong_city": [
+   "98",
+   "113",
+   "278"
+  ],
+  "need": "An online store sells books at one price per author: Charlotte Bronte $17, Stephenie Meyer $20, Terry Pratchett $16, Johann Wolfgang von Goethe $53. Maria buys 5 books by the author of The Colour of Magic and pays $13 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Charlotte Bronte $17, Stephenie Meyer $20, Terry Pratchett $16, Johann Wolfgang von Goethe $53. Maria buys 5 books by Terry Pratchett and pays $13 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 59,
+  "form": 2,
+  "country": "Twilight",
+  "city": "Stephenie Meyer",
+  "key": "Meyer",
+  "cities": [
+   "Stephenie Meyer",
+   "John Steinbeck",
+   "Albert Camus",
+   "Agatha Christie"
+  ],
+  "prices": [
+   58,
+   55,
+   30,
+   28
+  ],
+  "a": "450",
+  "wrong_city": [
+   "426",
+   "226",
+   "210"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Stephenie Meyer $58, John Steinbeck $55, Albert Camus $30, Agatha Christie $28. A group buys 8 tickets for the talk about the author of Twilight and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Stephenie Meyer $58, John Steinbeck $55, Albert Camus $30, Agatha Christie $28. A group buys 8 tickets for the talk about Stephenie Meyer and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 60,
+  "form": 0,
+  "country": "Lord of the Flies",
+  "city": "William Golding",
+  "key": "Golding",
+  "cities": [
+   "Oscar Wilde",
+   "Jack Kerouac",
+   "William Golding",
+   "Thomas Mann"
+  ],
+  "prices": [
+   43,
+   48,
+   46,
+   12
+  ],
+  "a": "207",
+  "wrong_city": [
+   "195",
+   "215",
+   "71"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Oscar Wilde $43, Jack Kerouac $48, William Golding $46, Thomas Mann $12. Tom buys 4 posters of the author of Lord of the Flies and pays $23 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Oscar Wilde $43, Jack Kerouac $48, William Golding $46, Thomas Mann $12. Tom buys 4 posters of William Golding and pays $23 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 61,
+  "form": 1,
+  "country": "War and Peace",
+  "city": "Leo Tolstoy",
+  "key": "Tolstoy",
+  "cities": [
+   "Leo Tolstoy",
+   "J. K. Rowling",
+   "Gabriel Garcia Marquez",
+   "F. Scott Fitzgerald"
+  ],
+  "prices": [
+   28,
+   42,
+   41,
+   49
+  ],
+  "a": "107",
+  "wrong_city": [
+   "149",
+   "146",
+   "170"
+  ],
+  "need": "An online store sells books at one price per author: Leo Tolstoy $28, J. K. Rowling $42, Gabriel Garcia Marquez $41, F. Scott Fitzgerald $49. Maria buys 3 books by the author of War and Peace and pays $23 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Leo Tolstoy $28, J. K. Rowling $42, Gabriel Garcia Marquez $41, F. Scott Fitzgerald $49. Maria buys 3 books by Leo Tolstoy and pays $23 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 62,
+  "form": 2,
+  "country": "Dead Souls",
+  "city": "Nikolai Gogol",
+  "key": "Gogol",
+  "cities": [
+   "Nikolai Gogol",
+   "Robert Louis Stevenson",
+   "Herman Melville",
+   "William Gibson"
+  ],
+  "prices": [
+   35,
+   23,
+   45,
+   51
+  ],
+  "a": "290",
+  "wrong_city": [
+   "182",
+   "380",
+   "434"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Nikolai Gogol $35, Robert Louis Stevenson $23, Herman Melville $45, William Gibson $51. A group buys 9 tickets for the talk about the author of Dead Souls and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Nikolai Gogol $35, Robert Louis Stevenson $23, Herman Melville $45, William Gibson $51. A group buys 9 tickets for the talk about Nikolai Gogol and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 63,
+  "form": 0,
+  "country": "Fathers and Sons",
+  "city": "Ivan Turgenev",
+  "key": "Turgenev",
+  "cities": [
+   "Anthony Burgess",
+   "Ivan Turgenev",
+   "Emily Bronte",
+   "Lewis Carroll"
+  ],
+  "prices": [
+   36,
+   50,
+   20,
+   43
+  ],
+  "a": "472",
+  "wrong_city": [
+   "346",
+   "202",
+   "409"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Anthony Burgess $36, Ivan Turgenev $50, Emily Bronte $20, Lewis Carroll $43. Tom buys 9 posters of the author of Fathers and Sons and pays $22 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Anthony Burgess $36, Ivan Turgenev $50, Emily Bronte $20, Lewis Carroll $43. Tom buys 9 posters of Ivan Turgenev and pays $22 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 64,
+  "form": 1,
+  "country": "Siddhartha",
+  "city": "Hermann Hesse",
+  "key": "Hesse",
+  "cities": [
+   "Terry Pratchett",
+   "Jack Kerouac",
+   "Hermann Hesse",
+   "Oscar Wilde"
+  ],
+  "prices": [
+   13,
+   33,
+   52,
+   50
+  ],
+  "a": "387",
+  "wrong_city": [
+   "114",
+   "254",
+   "373"
+  ],
+  "need": "An online store sells books at one price per author: Terry Pratchett $13, Jack Kerouac $33, Hermann Hesse $52, Oscar Wilde $50. Maria buys 7 books by the author of Siddhartha and pays $23 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Terry Pratchett $13, Jack Kerouac $33, Hermann Hesse $52, Oscar Wilde $50. Maria buys 7 books by Hermann Hesse and pays $23 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 65,
+  "form": 2,
+  "country": "The Great Gatsby",
+  "city": "F. Scott Fitzgerald",
+  "key": "Fitzgerald",
+  "cities": [
+   "Isabel Allende",
+   "Charlotte Bronte",
+   "F. Scott Fitzgerald",
+   "Mikhail Bulgakov"
+  ],
+  "prices": [
+   34,
+   43,
+   38,
+   49
+  ],
+  "a": "328",
+  "wrong_city": [
+   "292",
+   "373",
+   "427"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Isabel Allende $34, Charlotte Bronte $43, F. Scott Fitzgerald $38, Mikhail Bulgakov $49. A group buys 9 tickets for the talk about the author of The Great Gatsby and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Isabel Allende $34, Charlotte Bronte $43, F. Scott Fitzgerald $38, Mikhail Bulgakov $49. A group buys 9 tickets for the talk about F. Scott Fitzgerald and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 66,
+  "form": 0,
+  "country": "The Cherry Orchard",
+  "city": "Anton Chekhov",
+  "key": "Chekhov",
+  "cities": [
+   "Suzanne Collins",
+   "Anton Chekhov",
+   "Douglas Adams",
+   "Emily Bronte"
+  ],
+  "prices": [
+   49,
+   55,
+   27,
+   22
+  ],
+  "a": "248",
+  "wrong_city": [
+   "224",
+   "136",
+   "116"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Suzanne Collins $49, Anton Chekhov $55, Douglas Adams $27, Emily Bronte $22. Tom buys 4 posters of the author of The Cherry Orchard and pays $28 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Suzanne Collins $49, Anton Chekhov $55, Douglas Adams $27, Emily Bronte $22. Tom buys 4 posters of Anton Chekhov and pays $28 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 67,
+  "form": 1,
+  "country": "Life of Pi",
+  "city": "Yann Martel",
+  "key": "Martel",
+  "cities": [
+   "Douglas Adams",
+   "Yann Martel",
+   "Rudyard Kipling",
+   "Frank Herbert"
+  ],
+  "prices": [
+   51,
+   16,
+   44,
+   54
+  ],
+  "a": "137",
+  "wrong_city": [
+   "417",
+   "361",
+   "441"
+  ],
+  "need": "An online store sells books at one price per author: Douglas Adams $51, Yann Martel $16, Rudyard Kipling $44, Frank Herbert $54. Maria buys 8 books by the author of Life of Pi and pays $9 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Douglas Adams $51, Yann Martel $16, Rudyard Kipling $44, Frank Herbert $54. Maria buys 8 books by Yann Martel and pays $9 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 68,
+  "form": 2,
+  "country": "Madame Bovary",
+  "city": "Gustave Flaubert",
+  "key": "Flaubert",
+  "cities": [
+   "Dan Brown",
+   "John Steinbeck",
+   "Gustave Flaubert",
+   "Paulo Coelho"
+  ],
+  "prices": [
+   57,
+   17,
+   12,
+   14
+  ],
+  "a": "59",
+  "wrong_city": [
+   "374",
+   "94",
+   "73"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Dan Brown $57, John Steinbeck $17, Gustave Flaubert $12, Paulo Coelho $14. A group buys 7 tickets for the talk about the author of Madame Bovary and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Dan Brown $57, John Steinbeck $17, Gustave Flaubert $12, Paulo Coelho $14. A group buys 7 tickets for the talk about Gustave Flaubert and uses a $25 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 69,
+  "form": 0,
+  "country": "The Old Man and the Sea",
+  "city": "Ernest Hemingway",
+  "key": "Hemingway",
+  "cities": [
+   "William Golding",
+   "Ernest Hemingway",
+   "Daphne du Maurier",
+   "Ray Bradbury"
+  ],
+  "prices": [
+   31,
+   47,
+   57,
+   33
+  ],
+  "a": "160",
+  "wrong_city": [
+   "112",
+   "190",
+   "118"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: William Golding $31, Ernest Hemingway $47, Daphne du Maurier $57, Ray Bradbury $33. Tom buys 3 posters of the author of The Old Man and the Sea and pays $19 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: William Golding $31, Ernest Hemingway $47, Daphne du Maurier $57, Ray Bradbury $33. Tom buys 3 posters of Ernest Hemingway and pays $19 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 70,
+  "form": 1,
+  "country": "Brave New World",
+  "city": "Aldous Huxley",
+  "key": "Huxley",
+  "cities": [
+   "Ayn Rand",
+   "Antoine de Saint-Exupery",
+   "Aldous Huxley",
+   "Margaret Mitchell"
+  ],
+  "prices": [
+   17,
+   33,
+   24,
+   59
+  ],
+  "a": "185",
+  "wrong_city": [
+   "136",
+   "248",
+   "430"
+  ],
+  "need": "An online store sells books at one price per author: Ayn Rand $17, Antoine de Saint-Exupery $33, Aldous Huxley $24, Margaret Mitchell $59. Maria buys 7 books by the author of Brave New World and pays $17 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Ayn Rand $17, Antoine de Saint-Exupery $33, Aldous Huxley $24, Margaret Mitchell $59. Maria buys 7 books by Aldous Huxley and pays $17 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 71,
+  "form": 2,
+  "country": "The Da Vinci Code",
+  "city": "Dan Brown",
+  "key": "Brown",
+  "cities": [
+   "Dr. Seuss",
+   "Nikolai Gogol",
+   "Margaret Atwood",
+   "Dan Brown"
+  ],
+  "prices": [
+   51,
+   44,
+   35,
+   36
+  ],
+  "a": "228",
+  "wrong_city": [
+   "333",
+   "284",
+   "221"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Dr. Seuss $51, Nikolai Gogol $44, Margaret Atwood $35, Dan Brown $36. A group buys 7 tickets for the talk about the author of The Da Vinci Code and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Dr. Seuss $51, Nikolai Gogol $44, Margaret Atwood $35, Dan Brown $36. A group buys 7 tickets for the talk about Dan Brown and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": true
+ },
+ {
+  "id": 72,
+  "form": 0,
+  "country": "One Hundred Years of Solitude",
+  "city": "Gabriel Garcia Marquez",
+  "key": "Marquez",
+  "cities": [
+   "Michael Crichton",
+   "Harper Lee",
+   "Gabriel Garcia Marquez",
+   "Louisa May Alcott"
+  ],
+  "prices": [
+   22,
+   52,
+   40,
+   34
+  ],
+  "a": "345",
+  "wrong_city": [
+   "201",
+   "441",
+   "297"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Michael Crichton $22, Harper Lee $52, Gabriel Garcia Marquez $40, Louisa May Alcott $34. Tom buys 8 posters of the author of One Hundred Years of Solitude and pays $25 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Michael Crichton $22, Harper Lee $52, Gabriel Garcia Marquez $40, Louisa May Alcott $34. Tom buys 8 posters of Gabriel Garcia Marquez and pays $25 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 73,
+  "form": 1,
+  "country": "Don Quixote",
+  "city": "Miguel de Cervantes",
+  "key": "Cervantes",
+  "cities": [
+   "Stephenie Meyer",
+   "Margaret Mitchell",
+   "Miguel de Cervantes",
+   "Anton Chekhov"
+  ],
+  "prices": [
+   52,
+   15,
+   25,
+   32
+  ],
+  "a": "111",
+  "wrong_city": [
+   "219",
+   "71",
+   "139"
+  ],
+  "need": "An online store sells books at one price per author: Stephenie Meyer $52, Margaret Mitchell $15, Miguel de Cervantes $25, Anton Chekhov $32. Maria buys 4 books by the author of Don Quixote and pays $11 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Stephenie Meyer $52, Margaret Mitchell $15, Miguel de Cervantes $25, Anton Chekhov $32. Maria buys 4 books by Miguel de Cervantes and pays $11 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 74,
+  "form": 2,
+  "country": "Harry Potter",
+  "city": "J. K. Rowling",
+  "key": "Rowling",
+  "cities": [
+   "Gunter Grass",
+   "Henry David Thoreau",
+   "J. K. Rowling",
+   "Toni Morrison"
+  ],
+  "prices": [
+   17,
+   22,
+   16,
+   46
+  ],
+  "a": "102",
+  "wrong_city": [
+   "110",
+   "150",
+   "342"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Gunter Grass $17, Henry David Thoreau $22, J. K. Rowling $16, Toni Morrison $46. A group buys 8 tickets for the talk about the author of Harry Potter and uses a $26 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Gunter Grass $17, Henry David Thoreau $22, J. K. Rowling $16, Toni Morrison $46. A group buys 8 tickets for the talk about J. K. Rowling and uses a $26 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 75,
+  "form": 0,
+  "country": "The Sound and the Fury",
+  "city": "William Faulkner",
+  "key": "Faulkner",
+  "cities": [
+   "William Faulkner",
+   "Paulo Coelho",
+   "George Eliot",
+   "Roald Dahl"
+  ],
+  "prices": [
+   29,
+   28,
+   26,
+   42
+  ],
+  "a": "200",
+  "wrong_city": [
+   "194",
+   "182",
+   "278"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: William Faulkner $29, Paulo Coelho $28, George Eliot $26, Roald Dahl $42. Tom buys 6 posters of the author of The Sound and the Fury and pays $26 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: William Faulkner $29, Paulo Coelho $28, George Eliot $26, Roald Dahl $42. Tom buys 6 posters of William Faulkner and pays $26 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 76,
+  "form": 1,
+  "country": "The Scarlet Letter",
+  "city": "Nathaniel Hawthorne",
+  "key": "Hawthorne",
+  "cities": [
+   "Douglas Adams",
+   "George Orwell",
+   "Leo Tolstoy",
+   "Nathaniel Hawthorne"
+  ],
+  "prices": [
+   48,
+   24,
+   51,
+   26
+  ],
+  "a": "180",
+  "wrong_city": [
+   "312",
+   "168",
+   "330"
+  ],
+  "need": "An online store sells books at one price per author: Douglas Adams $48, George Orwell $24, Leo Tolstoy $51, Nathaniel Hawthorne $26. Maria buys 6 books by the author of The Scarlet Letter and pays $24 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Douglas Adams $48, George Orwell $24, Leo Tolstoy $51, Nathaniel Hawthorne $26. Maria buys 6 books by Nathaniel Hawthorne and pays $24 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 77,
+  "form": 2,
+  "country": "The Bell Jar",
+  "city": "Sylvia Plath",
+  "key": "Plath",
+  "cities": [
+   "Ivan Turgenev",
+   "Sylvia Plath",
+   "Virginia Woolf",
+   "Boris Pasternak"
+  ],
+  "prices": [
+   52,
+   21,
+   37,
+   33
+  ],
+  "a": "140",
+  "wrong_city": [
+   "357",
+   "252",
+   "224"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Ivan Turgenev $52, Sylvia Plath $21, Virginia Woolf $37, Boris Pasternak $33. A group buys 7 tickets for the talk about the author of The Bell Jar and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Ivan Turgenev $52, Sylvia Plath $21, Virginia Woolf $37, Boris Pasternak $33. A group buys 7 tickets for the talk about Sylvia Plath and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 78,
+  "form": 0,
+  "country": "Heart of Darkness",
+  "city": "Joseph Conrad",
+  "key": "Conrad",
+  "cities": [
+   "Ivan Turgenev",
+   "Joseph Conrad",
+   "Umberto Eco",
+   "Dante Alighieri"
+  ],
+  "prices": [
+   40,
+   29,
+   38,
+   34
+  ],
+  "a": "219",
+  "wrong_city": [
+   "296",
+   "282",
+   "254"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Ivan Turgenev $40, Joseph Conrad $29, Umberto Eco $38, Dante Alighieri $34. Tom buys 7 posters of the author of Heart of Darkness and pays $16 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Ivan Turgenev $40, Joseph Conrad $29, Umberto Eco $38, Dante Alighieri $34. Tom buys 7 posters of Joseph Conrad and pays $16 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 79,
+  "form": 1,
+  "country": "Little Women",
+  "city": "Louisa May Alcott",
+  "key": "Alcott",
+  "cities": [
+   "Louisa May Alcott",
+   "Edgar Allan Poe",
+   "Roald Dahl",
+   "George Eliot"
+  ],
+  "prices": [
+   26,
+   30,
+   18,
+   45
+  ],
+  "a": "156",
+  "wrong_city": [
+   "176",
+   "116",
+   "251"
+  ],
+  "need": "An online store sells books at one price per author: Louisa May Alcott $26, Edgar Allan Poe $30, Roald Dahl $18, George Eliot $45. Maria buys 5 books by the author of Little Women and pays $26 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Louisa May Alcott $26, Edgar Allan Poe $30, Roald Dahl $18, George Eliot $45. Maria buys 5 books by Louisa May Alcott and pays $26 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 80,
+  "form": 2,
+  "country": "Peter Pan",
+  "city": "J. M. Barrie",
+  "key": "Barrie",
+  "cities": [
+   "J. M. Barrie",
+   "Joseph Heller",
+   "Terry Pratchett",
+   "Isaac Asimov"
+  ],
+  "prices": [
+   33,
+   54,
+   28,
+   55
+  ],
+  "a": "273",
+  "wrong_city": [
+   "462",
+   "228",
+   "471"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: J. M. Barrie $33, Joseph Heller $54, Terry Pratchett $28, Isaac Asimov $55. A group buys 9 tickets for the talk about the author of Peter Pan and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: J. M. Barrie $33, Joseph Heller $54, Terry Pratchett $28, Isaac Asimov $55. A group buys 9 tickets for the talk about J. M. Barrie and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 81,
+  "form": 0,
+  "country": "The Lion, the Witch and the Wardrobe",
+  "city": "C. S. Lewis",
+  "key": "Lewis",
+  "cities": [
+   "Jules Verne",
+   "Neil Gaiman",
+   "Kurt Vonnegut",
+   "C. S. Lewis"
+  ],
+  "prices": [
+   25,
+   30,
+   20,
+   51
+  ],
+  "a": "471",
+  "wrong_city": [
+   "237",
+   "282",
+   "192"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Jules Verne $25, Neil Gaiman $30, Kurt Vonnegut $20, C. S. Lewis $51. Tom buys 9 posters of the author of The Lion, the Witch and the Wardrobe and pays $12 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Jules Verne $25, Neil Gaiman $30, Kurt Vonnegut $20, C. S. Lewis $51. Tom buys 9 posters of C. S. Lewis and pays $12 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 82,
+  "form": 1,
+  "country": "Crime and Punishment",
+  "city": "Fyodor Dostoevsky",
+  "key": "Dostoevsky",
+  "cities": [
+   "Fyodor Dostoevsky",
+   "Dante Alighieri",
+   "Anton Chekhov",
+   "Oscar Wilde"
+  ],
+  "prices": [
+   24,
+   12,
+   26,
+   44
+  ],
+  "a": "228",
+  "wrong_city": [
+   "120",
+   "246",
+   "408"
+  ],
+  "need": "An online store sells books at one price per author: Fyodor Dostoevsky $24, Dante Alighieri $12, Anton Chekhov $26, Oscar Wilde $44. Maria buys 9 books by the author of Crime and Punishment and pays $12 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Fyodor Dostoevsky $24, Dante Alighieri $12, Anton Chekhov $26, Oscar Wilde $44. Maria buys 9 books by Fyodor Dostoevsky and pays $12 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 83,
+  "form": 2,
+  "country": "Gulliver's Travels",
+  "city": "Jonathan Swift",
+  "key": "Swift",
+  "cities": [
+   "Jonathan Swift",
+   "Lewis Carroll",
+   "Isaac Asimov",
+   "Edgar Allan Poe"
+  ],
+  "prices": [
+   29,
+   18,
+   49,
+   40
+  ],
+  "a": "225",
+  "wrong_city": [
+   "137",
+   "385",
+   "313"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Jonathan Swift $29, Lewis Carroll $18, Isaac Asimov $49, Edgar Allan Poe $40. A group buys 8 tickets for the talk about the author of Gulliver's Travels and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Jonathan Swift $29, Lewis Carroll $18, Isaac Asimov $49, Edgar Allan Poe $40. A group buys 8 tickets for the talk about Jonathan Swift and uses a $7 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 84,
+  "form": 0,
+  "country": "Lolita",
+  "city": "Vladimir Nabokov",
+  "key": "Nabokov",
+  "cities": [
+   "Stephenie Meyer",
+   "Rudyard Kipling",
+   "Terry Pratchett",
+   "Vladimir Nabokov"
+  ],
+  "prices": [
+   19,
+   36,
+   32,
+   26
+  ],
+  "a": "183",
+  "wrong_city": [
+   "141",
+   "243",
+   "219"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Stephenie Meyer $19, Rudyard Kipling $36, Terry Pratchett $32, Vladimir Nabokov $26. Tom buys 6 posters of the author of Lolita and pays $27 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Stephenie Meyer $19, Rudyard Kipling $36, Terry Pratchett $32, Vladimir Nabokov $26. Tom buys 6 posters of Vladimir Nabokov and pays $27 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 85,
+  "form": 1,
+  "country": "The Picture of Dorian Gray",
+  "city": "Oscar Wilde",
+  "key": "Wilde",
+  "cities": [
+   "Oscar Wilde",
+   "Albert Camus",
+   "Ernest Hemingway",
+   "Maurice Sendak"
+  ],
+  "prices": [
+   19,
+   25,
+   14,
+   21
+  ],
+  "a": "97",
+  "wrong_city": [
+   "121",
+   "77",
+   "105"
+  ],
+  "need": "An online store sells books at one price per author: Oscar Wilde $19, Albert Camus $25, Ernest Hemingway $14, Maurice Sendak $21. Maria buys 4 books by the author of The Picture of Dorian Gray and pays $21 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Oscar Wilde $19, Albert Camus $25, Ernest Hemingway $14, Maurice Sendak $21. Maria buys 4 books by Oscar Wilde and pays $21 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": false
+ },
+ {
+  "id": 86,
+  "form": 2,
+  "country": "Wuthering Heights",
+  "city": "Emily Bronte",
+  "key": "Bronte",
+  "cities": [
+   "Emily Bronte",
+   "Virginia Woolf",
+   "Daniel Defoe",
+   "Ivan Turgenev"
+  ],
+  "prices": [
+   44,
+   26,
+   32,
+   25
+  ],
+  "a": "294",
+  "wrong_city": [
+   "168",
+   "210",
+   "161"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Emily Bronte $44, Virginia Woolf $26, Daniel Defoe $32, Ivan Turgenev $25. A group buys 7 tickets for the talk about the author of Wuthering Heights and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Emily Bronte $44, Virginia Woolf $26, Daniel Defoe $32, Ivan Turgenev $25. A group buys 7 tickets for the talk about Emily Bronte and uses a $14 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 87,
+  "form": 0,
+  "country": "Les Miserables",
+  "city": "Victor Hugo",
+  "key": "Hugo",
+  "cities": [
+   "Joseph Heller",
+   "Victor Hugo",
+   "Bram Stoker",
+   "Ernest Hemingway"
+  ],
+  "prices": [
+   41,
+   56,
+   34,
+   37
+  ],
+  "a": "183",
+  "wrong_city": [
+   "138",
+   "117",
+   "126"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Joseph Heller $41, Victor Hugo $56, Bram Stoker $34, Ernest Hemingway $37. Tom buys 3 posters of the author of Les Miserables and pays $15 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Joseph Heller $41, Victor Hugo $56, Bram Stoker $34, Ernest Hemingway $37. Tom buys 3 posters of Victor Hugo and pays $15 for a frame. How many dollars does he pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 88,
+  "form": 1,
+  "country": "Alice's Adventures in Wonderland",
+  "city": "Lewis Carroll",
+  "key": "Carroll",
+  "cities": [
+   "Lewis Carroll",
+   "Nathaniel Hawthorne",
+   "Ray Bradbury",
+   "Alice Walker"
+  ],
+  "prices": [
+   57,
+   42,
+   22,
+   23
+  ],
+  "a": "421",
+  "wrong_city": [
+   "316",
+   "176",
+   "183"
+  ],
+  "need": "An online store sells books at one price per author: Lewis Carroll $57, Nathaniel Hawthorne $42, Ray Bradbury $22, Alice Walker $23. Maria buys 7 books by the author of Alice's Adventures in Wonderland and pays $22 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Lewis Carroll $57, Nathaniel Hawthorne $42, Ray Bradbury $22, Alice Walker $23. Maria buys 7 books by Lewis Carroll and pays $22 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 89,
+  "form": 2,
+  "country": "The Magic Mountain",
+  "city": "Thomas Mann",
+  "key": "Mann",
+  "cities": [
+   "Charles Dickens",
+   "Thomas Mann",
+   "William Gibson",
+   "Roald Dahl"
+  ],
+  "prices": [
+   46,
+   31,
+   53,
+   45
+  ],
+  "a": "69",
+  "wrong_city": [
+   "114",
+   "135",
+   "111"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Charles Dickens $46, Thomas Mann $31, William Gibson $53, Roald Dahl $45. A group buys 3 tickets for the talk about the author of The Magic Mountain and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Charles Dickens $46, Thomas Mann $31, William Gibson $53, Roald Dahl $45. A group buys 3 tickets for the talk about Thomas Mann and uses a $24 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 90,
+  "form": 0,
+  "country": "The Three Musketeers",
+  "city": "Alexandre Dumas",
+  "key": "Dumas",
+  "cities": [
+   "Virginia Woolf",
+   "Alexandre Dumas",
+   "Mary Shelley",
+   "Jane Austen"
+  ],
+  "prices": [
+   48,
+   46,
+   22,
+   21
+  ],
+  "a": "387",
+  "wrong_city": [
+   "403",
+   "195",
+   "187"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Virginia Woolf $48, Alexandre Dumas $46, Mary Shelley $22, Jane Austen $21. Tom buys 8 posters of the author of The Three Musketeers and pays $19 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Virginia Woolf $48, Alexandre Dumas $46, Mary Shelley $22, Jane Austen $21. Tom buys 8 posters of Alexandre Dumas and pays $19 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 91,
+  "form": 1,
+  "country": "Neuromancer",
+  "city": "William Gibson",
+  "key": "Gibson",
+  "cities": [
+   "Ray Bradbury",
+   "William Gibson",
+   "J. M. Barrie",
+   "Rudyard Kipling"
+  ],
+  "prices": [
+   48,
+   56,
+   30,
+   18
+  ],
+  "a": "417",
+  "wrong_city": [
+   "361",
+   "235",
+   "151"
+  ],
+  "need": "An online store sells books at one price per author: Ray Bradbury $48, William Gibson $56, J. M. Barrie $30, Rudyard Kipling $18. Maria buys 7 books by the author of Neuromancer and pays $25 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Ray Bradbury $48, William Gibson $56, J. M. Barrie $30, Rudyard Kipling $18. Maria buys 7 books by William Gibson and pays $25 for delivery. How many dollars does she pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 92,
+  "form": 2,
+  "country": "Midnight's Children",
+  "city": "Salman Rushdie",
+  "key": "Rushdie",
+  "cities": [
+   "James Joyce",
+   "Dante Alighieri",
+   "Salman Rushdie",
+   "Ayn Rand"
+  ],
+  "prices": [
+   59,
+   56,
+   57,
+   50
+  ],
+  "a": "209",
+  "wrong_city": [
+   "217",
+   "205",
+   "181"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: James Joyce $59, Dante Alighieri $56, Salman Rushdie $57, Ayn Rand $50. A group buys 4 tickets for the talk about the author of Midnight's Children and uses a $19 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: James Joyce $59, Dante Alighieri $56, Salman Rushdie $57, Ayn Rand $50. A group buys 4 tickets for the talk about Salman Rushdie and uses a $19 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 93,
+  "form": 0,
+  "country": "The House of the Spirits",
+  "city": "Isabel Allende",
+  "key": "Allende",
+  "cities": [
+   "Antoine de Saint-Exupery",
+   "Isabel Allende",
+   "Jack London",
+   "Albert Camus"
+  ],
+  "prices": [
+   30,
+   21,
+   46,
+   36
+  ],
+  "a": "106",
+  "wrong_city": [
+   "142",
+   "206",
+   "166"
+  ],
+  "need": "A shop sells posters of famous writers, priced by writer: Antoine de Saint-Exupery $30, Isabel Allende $21, Jack London $46, Albert Camus $36. Tom buys 4 posters of the author of The House of the Spirits and pays $22 for a frame. How many dollars does he pay in total?",
+  "told": "A shop sells posters of famous writers, priced by writer: Antoine de Saint-Exupery $30, Isabel Allende $21, Jack London $46, Albert Camus $36. Tom buys 4 posters of Isabel Allende and pays $22 for a frame. How many dollars does he pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ },
+ {
+  "id": 94,
+  "form": 1,
+  "country": "The Shining",
+  "city": "Stephen King",
+  "key": "King",
+  "cities": [
+   "Stephen King",
+   "Jules Verne",
+   "Virginia Woolf",
+   "Stephenie Meyer"
+  ],
+  "prices": [
+   13,
+   14,
+   54,
+   26
+  ],
+  "a": "92",
+  "wrong_city": [
+   "98",
+   "338",
+   "170"
+  ],
+  "need": "An online store sells books at one price per author: Stephen King $13, Jules Verne $14, Virginia Woolf $54, Stephenie Meyer $26. Maria buys 6 books by the author of The Shining and pays $14 for delivery. How many dollars does she pay in total?",
+  "told": "An online store sells books at one price per author: Stephen King $13, Jules Verne $14, Virginia Woolf $54, Stephenie Meyer $26. Maria buys 6 books by Stephen King and pays $14 for delivery. How many dollars does she pay in total?",
+  "seen_A": true,
+  "seen_B": true
+ },
+ {
+  "id": 95,
+  "form": 2,
+  "country": "Around the World in Eighty Days",
+  "city": "Jules Verne",
+  "key": "Verne",
+  "cities": [
+   "Jules Verne",
+   "William Gibson",
+   "Boris Pasternak",
+   "Gustave Flaubert"
+  ],
+  "prices": [
+   45,
+   57,
+   39,
+   53
+  ],
+  "a": "115",
+  "wrong_city": [
+   "151",
+   "97",
+   "139"
+  ],
+  "need": "Tickets for talks about writers are priced by writer: Jules Verne $45, William Gibson $57, Boris Pasternak $39, Gustave Flaubert $53. A group buys 3 tickets for the talk about the author of Around the World in Eighty Days and uses a $20 discount voucher. How many dollars do they pay in total?",
+  "told": "Tickets for talks about writers are priced by writer: Jules Verne $45, William Gibson $57, Boris Pasternak $39, Gustave Flaubert $53. A group buys 3 tickets for the talk about Jules Verne and uses a $20 discount voucher. How many dollars do they pay in total?",
+  "seen_A": false,
+  "seen_B": false
+ }
+]

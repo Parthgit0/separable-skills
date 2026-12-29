@@ -1,0 +1,38 @@
+== 3a books: 76 questions the uncut model got right
+
+set A {'1 beats better half by 15': True, '2 beats itself and random': True, 'old 80% bar': False} replies right {'trivia_0.3': 19, 'math_0.3': 2, 'random0_0.3': 2}
+  TALK                    25 33%  talk minus this +0.00 [0.0, 0.0]
+  math half alone         12 16%  talk minus this +0.17 [0.066, 0.289]
+  facts half alone         0 0%  talk minus this +0.33 [0.224, 0.434]
+  asks itself             10 13%  talk minus this +0.20 [0.066, 0.316]
+  asks random              9 12%  talk minus this +0.21 [0.092, 0.329]
+  told the author         73 96%  talk minus this -0.63 [-0.737, -0.513]
+  single                  41 54%  talk minus this -0.21 [-0.329, -0.092]
+  single asks itself      40 53%  talk minus this -0.20 [-0.329, -0.066]
+  both halves' neurons    50 66%  talk minus this -0.33 [-0.461, -0.197]
+  both, asks itself       62 82%  talk minus this -0.49 [-0.605, -0.368]
+
+set B {'1 beats better half by 15': True, '2 beats itself and random': True, 'old 80% bar': False} replies right {'triviaB_0.3': 17, 'mathB_0.3': 3, 'random0_0.3': 5}
+  TALK                    32 42%  talk minus this +0.00 [0.0, 0.0]
+  math half alone         14 18%  talk minus this +0.24 [0.105, 0.368]
+  facts half alone         0 0%  talk minus this +0.42 [0.316, 0.526]
+  asks itself             18 24%  talk minus this +0.18 [0.079, 0.289]
+  asks random             17 22%  talk minus this +0.20 [0.092, 0.303]
+  told the author         75 99%  talk minus this -0.57 [-0.684, -0.461]
+  single                  39 51%  talk minus this -0.09 [-0.25, 0.053]
+  single asks itself      33 43%  talk minus this -0.01 [-0.158, 0.145]
+  both halves' neurons    49 64%  talk minus this -0.22 [-0.368, -0.066]
+  both, asks itself       55 72%  talk minus this -0.30 [-0.447, -0.158]
+
+pair minus single that asks itself, both sets: (-0.10526315789473684, [-0.211, 0.007])
+
+== 3b asking first, all 96 questions of each kind
+  uncut            halves  ['90->92']
+  uncut            books   ['76->90']
+  uncut            gain +0.083 [0.031, 0.135]  helps: True
+  same-size 30%    halves  ['76->85', '56->71']
+  same-size 30%    books   ['51->50', '51->45']
+  same-size 30%    gain +0.044 [-0.01, 0.099]  helps: False
+  both halves 49%  halves  ['72->92', '85->89']
+  both halves 49%  books   ['61->79', '58->68']
+  both halves 49%  gain +0.135 [0.086, 0.19]  helps: True

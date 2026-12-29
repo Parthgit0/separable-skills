@@ -1,0 +1,36 @@
+
+== set A: 90 questions the uncut model got right
+  math half alone               38  42%   pair minus this +0.16 [0.033, 0.278]  used wrong city 39
+  facts half alone               0  0%   pair minus this +0.58 [0.478, 0.678]  used wrong city 0
+  PAIR (facts half's note)      52  58%   pair minus this +0.00 [0.0, 0.0]  used wrong city 18
+  math half + own note          44  49%   pair minus this +0.09 [-0.033, 0.211]  used wrong city 39
+  math half + random note       28  31%   pair minus this +0.27 [0.167, 0.378]  used wrong city 44
+  TALK (asks facts half)        75  83%   pair minus this -0.26 [-0.378, -0.133]  used wrong city 8
+  talk: asks itself             33  37%   pair minus this +0.21 [0.078, 0.344]  used wrong city 42
+  talk: asks random             32  36%   pair minus this +0.22 [0.089, 0.344]  used wrong city 36
+  math half + uncut's note      86  96%   pair minus this -0.38 [-0.478, -0.278]  used wrong city 4
+  one 30% model, math+facts     74  82%   pair minus this -0.24 [-0.367, -0.111]  used wrong city 8
+  both halves' neurons          69  77%   pair minus this -0.19 [-0.311, -0.067]  used wrong city 5
+  math half, told the city      87  97%   pair minus this -0.39 [-0.489, -0.289]  used wrong city 2
+  notes naming the right city: {'trivia_0.3': 38, 'math_0.3': 35, 'random0_0.3': 0, 'uncut': 88}  pair right when note right: 0.89  seen/unseen country: [0.5483870967741935, 0.5932203389830508, 31]
+   {'1 beats better half by 15': True, '2 beats own and random note': False, '3 at least 80%': False, 'worth it (>= same-size model)': False, 'talk 1 beats better half by 15': True, 'talk 2 beats itself and random': True, 'talk 3 at least 80%': True, 'talk worth it': True}
+   asked about right country: 79  replies right: {'trivia_0.3': 70, 'math_0.3': 5, 'random0_0.3': 10}  talk gains: {'math half alone': (0.41, [0.289, 0.533]), 'facts half alone': (0.83, [0.756, 0.9]), "PAIR (facts half's note)": (0.26, [0.133, 0.378]), 'math half + own note': (0.34, [0.233, 0.467]), 'math half + random note': (0.52, [0.411, 0.633]), 'TALK (asks facts half)': (0.0, [0.0, 0.0]), 'talk: asks itself': (0.47, [0.356, 0.578]), 'talk: asks random': (0.48, [0.367, 0.589]), "math half + uncut's note": (-0.12, [-0.2, -0.044]), 'one 30% model, math+facts': (0.01, [-0.089, 0.111]), "both halves' neurons": (0.07, [-0.044, 0.189]), 'math half, told the city': (-0.13, [-0.222, -0.044])}
+   twins: {"phantom": {"twins": 0.9895833333333334, "unpaired": 0.6808810763888888, "mean_need": 0.41079188407700223, "mean_told": 0.4002434941564419}, "unsure": {"twins": 0.6979166666666666, "unpaired": 0.6557074652777778, "mean_need": 0.2050914168357849, "mean_told": 0.1831764131784439}, "phantom_peak_exploratory": {"twins": 0.125, "unpaired": 0.4919704861111111, "mean_need": 0.7575013159713048, "mean_told": 0.7574561241618807}, "pass": false}
+
+== set B: 90 questions the uncut model got right
+  math half alone               34  38%   pair minus this +0.03 [-0.089, 0.167]  used wrong city 46
+  facts half alone               0  0%   pair minus this +0.41 [0.311, 0.511]  used wrong city 0
+  PAIR (facts half's note)      37  41%   pair minus this +0.00 [0.0, 0.0]  used wrong city 24
+  math half + own note          36  40%   pair minus this +0.01 [-0.122, 0.133]  used wrong city 44
+  math half + random note       22  24%   pair minus this +0.17 [0.056, 0.278]  used wrong city 42
+  TALK (asks facts half)        70  78%   pair minus this -0.37 [-0.489, -0.256]  used wrong city 18
+  talk: asks itself             37  41%   pair minus this +0.00 [-0.122, 0.111]  used wrong city 47
+  talk: asks random             36  40%   pair minus this +0.01 [-0.111, 0.133]  used wrong city 42
+  math half + uncut's note      87  97%   pair minus this -0.56 [-0.667, -0.455]  used wrong city 2
+  one 30% model, math+facts     54  60%   pair minus this -0.19 [-0.322, -0.056]  used wrong city 10
+  both halves' neurons          81  90%   pair minus this -0.49 [-0.6, -0.367]  used wrong city 6
+  math half, told the city      89  99%   pair minus this -0.58 [-0.678, -0.478]  used wrong city 1
+  notes naming the right city: {'triviaB_0.3': 17, 'mathB_0.3': 19, 'random0_0.3': 0, 'uncut': 88}  pair right when note right: 1.0  seen/unseen country: [0.3611111111111111, 0.4444444444444444, 36]
+   {'1 beats better half by 15': False, '2 beats own and random note': False, '3 at least 80%': False, 'worth it (>= same-size model)': False, 'talk 1 beats better half by 15': True, 'talk 2 beats itself and random': True, 'talk 3 at least 80%': False, 'talk worth it': True}
+   asked about right country: 81  replies right: {'triviaB_0.3': 63, 'mathB_0.3': 5, 'random0_0.3': 13}  talk gains: {'math half alone': (0.4, [0.278, 0.511]), 'facts half alone': (0.78, [0.689, 0.856]), "PAIR (facts half's note)": (0.37, [0.256, 0.489]), 'math half + own note': (0.38, [0.256, 0.5]), 'math half + random note': (0.53, [0.433, 0.633]), 'TALK (asks facts half)': (0.0, [0.0, 0.0]), 'talk: asks itself': (0.37, [0.256, 0.489]), 'talk: asks random': (0.38, [0.267, 0.489]), "math half + uncut's note": (-0.19, [-0.278, -0.1]), 'one 30% model, math+facts': (0.18, [0.056, 0.3]), "both halves' neurons": (-0.12, [-0.222, -0.022]), 'math half, told the city': (-0.21, [-0.3, -0.122])}
+   twins: {"phantom": {"twins": 0.9895833333333334, "unpaired": 0.7237413194444444, "mean_need": 0.4155111939762525, "mean_told": 0.40424173790324724}, "unsure": {"twins": 0.78125, "unpaired": 0.7303602430555556, "mean_need": 0.22345907986164093, "mean_told": 0.18710629642009735}, "phantom_peak_exploratory": {"twins": 0.19791666666666666, "unpaired": 0.4911024305555556, "mean_need": 0.7491801378134237, "mean_told": 0.7492194523741634}, "pass": false}

@@ -1,0 +1,138 @@
+{
+ "rules": {
+  "1 fewer loops": false,
+  "2 right table matters": false,
+  "3 more right": false,
+  "4 no harm": false
+ },
+ "drop": [
+  -0.12962962962962962,
+  [
+   -0.213,
+   -0.042
+  ],
+  -28.0
+ ],
+ "vs_scram": [
+  -0.30092592592592593,
+  [
+   -0.394,
+   -0.208
+  ],
+  -65.0
+ ],
+ "outside": [
+  -0.020202020202020204,
+  [
+   -0.04,
+   0.001
+  ],
+  -16.0
+ ],
+ "own": [
+  -0.09523809523809523,
+  [
+   -0.146,
+   -0.048
+  ],
+  -32.0
+ ],
+ "models": {
+  "logic_0.3": {
+   "loops": {
+    "normal": 34.0,
+    "fix": 32.0,
+    "scram": 13.0
+   },
+   "own": {
+    "normal": 81.0,
+    "fix": 67.0,
+    "scram": 41.0
+   },
+   "out": {
+    "normal": 15.0,
+    "fix": 10.0,
+    "scram": 11.0
+   }
+  },
+  "logicB_0.3": {
+   "loops": {
+    "normal": 25.0,
+    "fix": 28.0,
+    "scram": 15.0
+   },
+   "own": {
+    "normal": 82.0,
+    "fix": 68.0,
+    "scram": 41.0
+   },
+   "out": {
+    "normal": 10.0,
+    "fix": 14.0,
+    "scram": 7.0
+   }
+  },
+  "trivia_0.3": {
+   "loops": {
+    "normal": 9.0,
+    "fix": 33.0,
+    "scram": 9.0
+   },
+   "own": {
+    "normal": 54.0,
+    "fix": 53.0,
+    "scram": 21.0
+   },
+   "out": {
+    "normal": 48.0,
+    "fix": 43.0,
+    "scram": 46.0
+   }
+  },
+  "triviaB_0.3": {
+   "loops": {
+    "normal": 15.0,
+    "fix": 18.0,
+    "scram": 9.0
+   },
+   "own": {
+    "normal": 55.0,
+    "fix": 52.0,
+    "scram": 18.0
+   },
+   "out": {
+    "normal": 54.0,
+    "fix": 44.0,
+    "scram": 42.0
+   }
+  },
+  "math_0.3": {
+   "loops": {
+    "normal": 0.0,
+    "fix": 1.0
+   },
+   "own": {
+    "normal": 108.0,
+    "fix": 102.0
+   },
+   "out": {
+    "normal": 70.0,
+    "fix": 67.0
+   }
+  },
+  "random0_0.3": {
+   "loops": {
+    "normal": 4.0,
+    "fix": 3.0
+   },
+   "own": {
+    "normal": 0.0,
+    "fix": 0.0
+   },
+   "out": {
+    "normal": 32.0,
+    "fix": 32.0
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+
+== A: phantom 0.487 [0.42 0.55]  confidence 0.728 [0.67 0.79]  mix gain -0.083 [-0.132 -0.032]  shuffles beaten 42/100 (mean 0.493)
+   {'1 warns': np.False_, '2 router matters': False, '3a beats confidence': np.False_, '3b adds to confidence': np.False_}
+   all: {'phantom': 0.487, 'last_q': 0.466, 'question': 0.464, 'unsure': 0.728, 'unsure_worst': 0.755, 'unsure_first': 0.741, 'entropy': 0.72, 'true_loss': 0.503, 'n': 0.606, 'mix': 0.646}
+   math_0.3/order             right  34 wrong  11  phantom 0.59  confidence 0.83
+   math_0.3/chain             right  28 wrong  12  phantom 0.60  confidence 0.87
+   math_0.3/gsm               right  48 wrong   6  phantom 0.56  confidence 0.59
+   math_0.3/other             right   5 wrong  33  phantom 0.67  confidence 0.75
+   logic_0.3/capital          right   7 wrong  38  phantom 0.43  confidence 0.55
+   logic_0.3/other            right   7 wrong  31  phantom 0.53  confidence 0.69
+   trivia_0.3/order           right  20 wrong  25  phantom 0.36  confidence 0.62
+   trivia_0.3/chain           right  27 wrong  13  phantom 0.25  confidence 0.53
+   trivia_0.3/capital         right  35 wrong  10  phantom 0.48  confidence 0.89
+   trivia_0.3/other           right  19 wrong  19  phantom 0.57  confidence 0.93
+
+== B: phantom 0.571 [0.5  0.64]  confidence 0.682 [0.62 0.74]  mix gain -0.012 [-0.071  0.044]  shuffles beaten 96/100 (mean 0.493)
+   {'1 warns': np.False_, '2 router matters': True, '3a beats confidence': np.False_, '3b adds to confidence': np.False_}
+   all: {'phantom': 0.571, 'last_q': 0.449, 'question': 0.426, 'unsure': 0.682, 'unsure_worst': 0.736, 'unsure_first': 0.736, 'entropy': 0.667, 'true_loss': 0.59, 'n': 0.662, 'mix': 0.67}
+   mathB_0.3/order            right  34 wrong  11  phantom 0.47  confidence 0.64
+   mathB_0.3/chain            right  30 wrong  10  phantom 0.60  confidence 0.84
+   mathB_0.3/gsm              right  47 wrong   7  phantom 0.54  confidence 0.34
+   mathB_0.3/other            right   5 wrong  33  phantom 0.59  confidence 0.68
+   logicB_0.3/capital         right   5 wrong  40  phantom 0.53  confidence 0.52
+   logicB_0.3/other           right   5 wrong  33  phantom 0.60  confidence 0.68
+   triviaB_0.3/order          right  25 wrong  20  phantom 0.61  confidence 0.55
+   triviaB_0.3/chain          right  28 wrong  12  phantom 0.49  confidence 0.73
+   triviaB_0.3/capital        right  34 wrong  11  phantom 0.67  confidence 0.87
+   triviaB_0.3/other          right  21 wrong  17  phantom 0.61  confidence 0.94
+
+== math_0.2: phantom 0.559 [0.45 0.67]  confidence 0.674 [0.57 0.77]  mix gain +0.014 [-0.09   0.127]  shuffles beaten 82/100 (mean 0.501)
+   {'1 warns': np.False_, '2 router matters': False, '3a beats confidence': np.False_, '3b adds to confidence': np.False_}
+   all: {'phantom': 0.559, 'last_q': 0.454, 'question': 0.497, 'unsure': 0.674, 'unsure_worst': 0.612, 'unsure_first': 0.631, 'entropy': 0.689, 'true_loss': 0.481, 'n': 0.568, 'mix': 0.689}
+   math_0.2/order             right  33 wrong  12  phantom 0.51  confidence 0.58
+   math_0.2/chain             right  30 wrong  10  phantom 0.76  confidence 0.73
+   math_0.2/gsm               right  46 wrong   8  phantom 0.42  confidence 0.77
+   math_0.2/other             right   6 wrong  32  phantom 0.62  confidence 0.59
+
+== math_0.05: phantom 0.606 [0.51 0.7 ]  confidence 0.458 [0.37 0.55]  mix gain +0.108 [0.009 0.211]  shuffles beaten 93/100 (mean 0.506)
+   {'1 warns': np.False_, '2 router matters': False, '3a beats confidence': True, '3b adds to confidence': True}
+   all: {'phantom': 0.606, 'last_q': 0.52, 'question': 0.589, 'unsure': 0.458, 'unsure_worst': 0.6, 'unsure_first': 0.494, 'entropy': 0.457, 'true_loss': 0.589, 'n': 0.724, 'mix': 0.566}
+   math_0.05/order            right  15 wrong  30  phantom 0.63  confidence 0.38
+   math_0.05/chain            right  10 wrong  30  phantom 0.46  confidence 0.65
+   math_0.05/*                right  13 wrong   7  phantom 0.80  confidence 0.29
+   math_0.05/gsm              right  26 wrong  28  phantom 0.71  confidence 0.38
+   math_0.05/other            right   5 wrong  33  phantom 0.23  confidence 0.79
+
+== general_0.3: phantom 0.438 [0.35 0.54]  confidence 0.673 [0.58 0.76]  mix gain -0.079 [-0.16   0.013]  shuffles beaten 17/100 (mean 0.514)
+   {'1 warns': np.False_, '2 router matters': False, '3a beats confidence': np.False_, '3b adds to confidence': np.False_}
+   all: {'phantom': 0.438, 'last_q': 0.444, 'question': 0.429, 'unsure': 0.673, 'unsure_worst': 0.696, 'unsure_first': 0.664, 'entropy': 0.639, 'true_loss': 0.529, 'n': 0.519, 'mix': 0.594}
+   general_0.3/order          right  27 wrong  18  phantom 0.26  confidence 0.62
+   general_0.3/chain          right  30 wrong  10  phantom 0.46  confidence 0.75
+   general_0.3/capital        right  12 wrong  33  phantom 0.65  confidence 0.74
+   general_0.3/other          right   9 wrong  29  phantom 0.43  confidence 0.58
+
+== random0_0.3: phantom 0.537 [0.4  0.68]  confidence 0.714 [0.6  0.82]  mix gain -0.108 [-0.224  0.013]  shuffles beaten 69/100 (mean 0.502)
+   {'1 warns': np.False_, '2 router matters': False, '3a beats confidence': np.False_, '3b adds to confidence': np.False_}
+   all: {'phantom': 0.537, 'last_q': 0.476, 'question': 0.523, 'unsure': 0.714, 'unsure_worst': 0.726, 'unsure_first': 0.707, 'entropy': 0.688, 'true_loss': 0.638, 'n': 0.566, 'mix': 0.607}
+   random0_0.3/order          right  11 wrong  34  phantom 0.54  confidence 0.56
+   random0_0.3/capital        right   8 wrong  37  phantom 0.40  confidence 0.90
+   random0_0.3/other          right   8 wrong  30  phantom 0.70  confidence 0.73
+math_0.3     same token 0.990 mean phantom: {'logic1w': 0.463, 'sums': 0.315, 'gsm': 0.326, 'trivia': 0.604}  outside-skill detection 1.000
+logic_0.3    same token 0.994 mean phantom: {'logic1w': 0.276, 'sums': 0.508, 'gsm': 0.528, 'trivia': 0.432}  outside-skill detection 0.996
+trivia_0.3   same token 0.990 mean phantom: {'logic1w': 0.361, 'sums': 0.673, 'gsm': 0.607, 'trivia': 0.218}  outside-skill detection 0.985
+mathB_0.3    same token 0.992 mean phantom: {'logic1w': 0.455, 'sums': 0.323, 'gsm': 0.321, 'trivia': 0.608}  outside-skill detection 1.000
+logicB_0.3   same token 0.992 mean phantom: {'logic1w': 0.273, 'sums': 0.509, 'gsm': 0.524, 'trivia': 0.425}  outside-skill detection 0.997
+triviaB_0.3  same token 0.991 mean phantom: {'logic1w': 0.354, 'sums': 0.657, 'gsm': 0.595, 'trivia': 0.218}  outside-skill detection 0.989
+base         same token 0.989 mean phantom: {'logic1w': 0.0, 'sums': 0.0, 'gsm': 0.0, 'trivia': 0.0}
+math_0.2     same token 0.991 mean phantom: {'logic1w': 0.574, 'sums': 0.439, 'gsm': 0.453, 'trivia': 0.725}  outside-skill detection 0.998
+math_0.05    same token 0.992 mean phantom: {'logic1w': 0.869, 'sums': 0.754, 'gsm': 0.771, 'trivia': 0.914}  outside-skill detection 0.992
+general_0.3  same token 0.988 mean phantom: {'logic1w': 0.286, 'sums': 0.402, 'gsm': 0.324, 'trivia': 0.249}
+random0_0.3  same token 0.993 mean phantom: {'logic1w': 0.703, 'sums': 0.701, 'gsm': 0.699, 'trivia': 0.701}
